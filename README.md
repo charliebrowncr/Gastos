@@ -12,3 +12,12 @@ Estado: `data/correos_procesados.txt` (IDs de Gmail ya procesados) y `data/factu
 ```
 python3 scripts/procesar_facturas.py <dir_descargas> "Copy of Canavida Gastos Ingresos Oficial (2).xlsx" <dir_salida> --tc 459
 ```
+
+Modo incremental (recomendado para la corrida diaria: solo descarga los correos que no están en `data/correos_procesados.txt`):
+
+```
+python3 scripts/procesar_facturas.py <dir_descargas_nuevas> reportes/<último>.xlsx <dir_salida> --tc 459 --previo data/facturas.json
+```
+
+Las facturas nuevas (PDF + XML) se guardan por mes en `facturas/AAAA-MM/`.
+

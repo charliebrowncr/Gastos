@@ -313,6 +313,8 @@ def build_excel(facturas, plantilla, salida, tc):
     row = last + 1
     agregadas = 0
     for r in facturas:
+        if r.get("_previo"):  # ya procesada en una corrida anterior: se conserva su estado
+            continue
         r["en_gastos"] = False
         if r["emitida_por_canavida"] or r["tipo"] == "PreFactura" or r["total"] is None or not r["fecha"]:
             continue
@@ -431,6 +433,8 @@ def build_pdf(facturas, pormes, salida, tc, max_mb=20):
     size = os.path.getsize(tmp)
     incluidas = 0
     for f in facturas:
+        if not os.path.exists(f["pdf"]):  # PDF de una corrida anterior que ya no está en disco
+            continue
         s = os.path.getsize(f["pdf"])
         if size + s > max_mb * 1024 * 1024:
             break
@@ -459,9 +463,20 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("dl"); ap.add_argument("plantilla"); ap.add_argument("out")
     ap.add_argument("--tc", type=float, default=459.0)
+    ap.add_argument("--previo", help="facturas.json de corridas anteriores (modo incremental: la plantilla "
+                                     "debe ser el último Excel generado, que ya tiene esas filas)")
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
     facturas = load(a.dl)
+    if a.previo:
+        previas = json.load(open(a.previo, encoding="utf-8"))
+        for f in previas:
+            f["_previo"] = True
+            f["fecha"] = dt.date.fromisoformat(f["fecha"]) if f.get("fecha") else None
+        claves = {f.get("clave") for f in previas if f.get("clave")}
+        ids = {f["msgid"] for f in previas}
+        nuevas = [f for f in facturas if f["msgid"] not in ids and not (f["clave"] and f["clave"] in claves)]
+        facturas = sorted(previas + nuevas, key=lambda r: (r["fecha"] or dt.date(1900, 1, 1), r["emisor"] or ""))
     hoy = dt.date.today().isoformat()
     xlsx = os.path.join(a.out, f"Canavida_Gastos_Facturas_{hoy}.xlsx")
     pdf = os.path.join(a.out, f"Canavida_Facturas_por_Mes_{hoy}.pdf")
@@ -471,7 +486,9 @@ def main():
            "sin_monto": [os.path.basename(f["pdf"]) for f in facturas if f["total"] is None],
            "por_mes": {f"{MESES[m]} {y}": [len(v), round(sum(usd(f, a.tc) or 0 for f in v if not f['emitida_por_canavida'] and f['tipo'] != 'PreFactura'), 2)]
                        for (y, m), v in sorted(pormes.items()) if y}}
-    json.dump([{k: (str(v) if isinstance(v, dt.date) else v) for k, v in f.items()} for f in facturas],
+    res["nuevas"] = [{k: str(f[k]) for k in ("fecha", "emisor", "consecutivo", "moneda", "total", "medio_pago", "categoria", "detalle", "en_gastos")}
+                     for f in facturas if not f.get("_previo")]
+    json.dump([{k: (str(v) if isinstance(v, dt.date) else v) for k, v in f.items() if k != "_previo"} for f in facturas],
               open(os.path.join(a.out, "facturas.json"), "w"), ensure_ascii=False, indent=1)
     print(json.dumps(res, ensure_ascii=False, indent=1))
 

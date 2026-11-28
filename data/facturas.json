@@ -3078,5 +3078,27 @@
   "categoria": "Imprevistos y otros",
   "emitida_por_canavida": false,
   "en_gastos": true
+ },
+ {
+  "msgid": "1a22298648c638f7",
+  "pdf": "/tmp/claude-0/-home-user-Gastos/a83db4e8-aef0-5e5a-85b2-4d11418660bd/scratchpad/dl/1a22298648c638f7__50628112600310156068000100001010000265982101234567.pdf",
+  "asunto": "RV: Factura Electrónica (00100001010000265982) 50628112600310156068000100001010000265982101234567",
+  "fecha_correo": "2026-11-28T14:38:58Z",
+  "fuente": "XML",
+  "clave": "50628112600310156068000100001010000265982101234567",
+  "consecutivo": "00100001010000265982",
+  "fecha": "2026-11-28",
+  "emisor": "BM DE UVITA S.A.",
+  "emisor_id": "3101560680",
+  "receptor_id": "3102777726",
+  "moneda": "CRC",
+  "tipo_cambio": 1.0,
+  "total": 58280.99989,
+  "medio_pago": "Tarjeta",
+  "detalle": "CLORO CHIKO PRAIS 3  3500 00 ml; PAPAS TOSTADAS UGLIES CHEDDAR Y NATILLA 170 00 g; CHILE HORTI MALLA 1 00 unid",
+  "tipo": "FacturaElectronica",
+  "categoria": "Alimentos y bebidas",
+  "emitida_por_canavida": false,
+  "en_gastos": true
  }
 ]
