@@ -122,7 +122,9 @@ def parse_pdf(path):
         d["clave"] = m.group(1)
     tot = None
     for pat in [r"TOTAL\s+COMPROBANTE[^\d\n]*" + AMT, r"TOTAL\s+(?:A\s+PAGAR|FACTURA|GENERAL)[^\d\n]*" + AMT,
-                r"\bTOTAL\b[^\d\n]{0,60}" + AMT]:
+                r"\bTOTAL\b[^\d\n]{0,60}" + AMT,
+                r"\bTotal\s+[¢₡]\s?" + AMT]:  # p.ej. Factura eléctrica digital del ICE
+
         ms = re.findall(pat, t, re.I)
         if ms:
             tot = to_num(ms[-1])

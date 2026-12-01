@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FacturaElectronica xmlns="https://cdn.comprobanteselectronicos.go.cr/xml-schemas/v4.4/facturaElectronica" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://cdn.comprobanteselectronicos.go.cr/xml-schemas/v4.4/facturaElectronica https://www.hacienda.go.cr/ATV/ComprobanteElectronico/docs/esquemas/2016/v4.4/FacturaElectronica_V4.4.xsd">
+  <Clave>50630112600310279358600100001010000040791103623950</Clave>
+  <ProveedorSistemas>3102956579</ProveedorSistemas>
+  <CodigoActividadEmisor>6920.0</CodigoActividadEmisor>
+  <NumeroConsecutivo>00100001010000040791</NumeroConsecutivo>
+  <FechaEmision>2026-11-30T21:41:16-06:00</FechaEmision>
+  <Emisor>
+    <Nombre>CRC ACCOUNTING GROUP SRL</Nombre>
+    <Identificacion>
+      <Tipo>02</Tipo>
+      <Numero>3102793586</Numero>
+    </Identificacion>
+    <NombreComercial>CR CONTADORES</NombreComercial>
+    <Ubicacion>
+      <Provincia>1</Provincia>
+      <Canton>19</Canton>
+      <Distrito>06</Distrito>
+      <OtrasSenas>300 metros sur de la plaza de deportes</OtrasSenas>
+    </Ubicacion>
+    <Telefono>
+      <CodigoPais>506</CodigoPais>
+      <NumTelefono>40016511</NumTelefono>
+    </Telefono>
+    <CorreoElectronico>info@cr-contadores.com</CorreoElectronico>
+  </Emisor>
+  <Receptor>
+    <Nombre>CANAVIDA SRL</Nombre>
+    <Identificacion>
+      <Tipo>02</Tipo>
+      <Numero>3102777726</Numero>
+    </Identificacion>
+    <CorreoElectronico>factura@canavida.com</CorreoElectronico>
+  </Receptor>
+  <CondicionVenta>01</CondicionVenta>
+  <DetalleServicio>
+    <LineaDetalle>
+      <NumeroLinea>1</NumeroLinea>
+      <CodigoCABYS>8222100000000</CodigoCABYS>
+      <Cantidad>1.000</Cantidad>
+      <UnidadMedida>Sp</UnidadMedida>
+      <Detalle>JONATHANE'S ACCREDITATION IN CORPORATION 3-102-115150</Detalle>
+      <PrecioUnitario>50.00000</PrecioUnitario>
+      <MontoTotal>50.00000</MontoTotal>
+      <SubTotal>50.00000</SubTotal>
+      <BaseImponible>50.00000</BaseImponible>
+      <Impuesto>
+        <Codigo>01</Codigo>
+        <CodigoTarifaIVA>08</CodigoTarifaIVA>
+        <Tarifa>13.00</Tarifa>
+        <Monto>6.50000</Monto>
+      </Impuesto>
+      <ImpuestoAsumidoEmisorFabrica>0</ImpuestoAsumidoEmisorFabrica>
+      <ImpuestoNeto>6.50000</ImpuestoNeto>
+      <MontoTotalLinea>56.50000</MontoTotalLinea>
+    </LineaDetalle>
+  </DetalleServicio>
+  <ResumenFactura>
+    <CodigoTipoMoneda>
+      <CodigoMoneda>USD</CodigoMoneda>
+      <TipoCambio>447.41000</TipoCambio>
+    </CodigoTipoMoneda>
+    <TotalServGravados>50.00000</TotalServGravados>
+    <TotalServExentos>0.00000</TotalServExentos>
+    <TotalServExonerado>0.00000</TotalServExonerado>
+    <TotalMercanciasGravadas>0.00000</TotalMercanciasGravadas>
+    <TotalMercanciasExentas>0.00000</TotalMercanciasExentas>
+    <TotalMercExonerada>0.00000</TotalMercExonerada>
+    <TotalGravado>50.00000</TotalGravado>
+    <TotalExento>0.00000</TotalExento>
+    <TotalExonerado>0.00000</TotalExonerado>
+    <TotalVenta>50.00000</TotalVenta>
+    <TotalDescuentos>0.00000</TotalDescuentos>
+    <TotalVentaNeta>50.00000</TotalVentaNeta>
+    <TotalDesgloseImpuesto>
+      <Codigo>01</Codigo>
+      <CodigoTarifaIVA>08</CodigoTarifaIVA>
+      <TotalMontoImpuesto>6.50000</TotalMontoImpuesto>
+    </TotalDesgloseImpuesto>
+    <TotalImpuesto>6.50000</TotalImpuesto>
+    <TotalImpAsumEmisorFabrica>0</TotalImpAsumEmisorFabrica>
+    <MedioPago>
+      <TipoMedioPago>04</TipoMedioPago>
+      <TotalMedioPago>56.50000</TotalMedioPago>
+    </MedioPago>
+    <TotalComprobante>56.50000</TotalComprobante>
+  </ResumenFactura>
+  <Otros>
+    <OtroTexto>ES: La factura que está recibiendo ya ha sido pagada. No es necesario realizar un pago por esta factura 
+EN: The invoice you are receiving has already been paid. No payment is required for this invoice.</OtroTexto>
+  </Otros>
+<ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Id="Signature-fe187e66-2c42-45ab-80eb-3fb9cfe87f9c"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"></ds:CanonicalizationMethod><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"></ds:SignatureMethod><ds:Reference Id="Reference-8fb4b658-8ca7-4095-b804-438551c794ea" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"></ds:Transform><ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"></ds:Transform></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></ds:DigestMethod><ds:DigestValue>vFZDoAXeUcldTOjzhX1Dq18ZOSXifRHlNVX8qB1sESE=</ds:DigestValue></ds:Reference><ds:Reference Id="SignedPropertiesRef-ea831342-9129-4a6a-bb98-361707f6498c" Type="http://uri.etsi.org/01903#SignedProperties" URI="#SignedProperties-Signature-fe187e66-2c42-45ab-80eb-3fb9cfe87f9c"><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"></ds:Transform></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></ds:DigestMethod><ds:DigestValue>0z7eBlgsv+e125wGjB3WBZ5cvbGqhXkp1j1xw5m50WQ=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>bXU9nZOQmkM56M1WWTsEkM5s1013IgJFmKm7MThMX4yzWfG9PNPQYV0aoycq9tiUF5DP1FEg6GTGjba2CzV0DlLvtYnmMeAoZUdDXDuChsAe9stzABveVeakCPxzJulmZzKMxnJxgNkLpUrSV2OmyiYv37BTuMftGKhNKpX1akh2jrqSjKv3NiXt4jrhznCQLj0kmmDfaU5mrvxoWejtFw6z2nRCRZmwV9xeibZgPxwuP8s4hRRNPW0E8zjGejwUdyZCJtAN5nxf28m8yL+3dPsVWIzZXe38YQQm5hlZQWMUCJbMOOs4EKZ6u2/ImQ+eT/OHk3ke6DA6L1MFlkPD2w==</ds:SignatureValue><ds:KeyInfo Id="KeyInfo-Signature-fe187e66-2c42-45ab-80eb-3fb9cfe87f9c"><ds:X509Data><ds:X509Certificate>MIIFQDCCAyigAwIBAgIGAZ1EzaCxMA0GCSqGSIb3DQEBCwUAMFoxCzAJBgNVBAYTAkNSMR8wHQYDVQQKDBZNSU5JU1RFUklPIERFIEhBQ0lFTkRBMQwwCgYDVQQLDANER1QxHDAaBgNVBAMME0NBIFBFUlNPTkEgSlVSSURJQ0EwHhcNMjYwMzMxMTY1MDE5WhcNMzAwMzMwMTY1MDE5WjCBmjEZMBcGA1UEBRMQQ1BKLTMtMTAyLTc5MzU4NjELMAkGA1UEBhMCQ1IxGTAXBgNVBAoMEFBFUlNPTkEgSlVSSURJQ0ExDDAKBgNVBAsMA0NQSjFHMEUGA1UEAww+Q1JDIEFDQ09VTlRJTkcgR1JPVVAgU09DSUVEQUQgREUgUkVTUE9OU0FCSUxJREFEIExJTUlUQURBIG51bGwwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQCD++pyrcWKXAUorc3VUBeBKcJSXtFvQVxtPc0o/FNEvpFuB+cRgomSgHdj7FHNYRX9rnXPEcj6LcP92RBcPytJfo0aUD+gQ1EJ1bJdYUOUO8nL8FlYz4stDICfVPLQm5mmgm7ZlgUNXp08bOpzpzt+CcPYvv+LMycuYeAzRrCd0E01O8+RTe+pJpbuqbCqSjh5SV8Kla0d2JV/wADigq8KZALvDeKTLzhNHT4ber+W5Tp5UCulYdHdCVnM/wm5B/7905DZi6x9CfnCSojIt5syba/Q63pFsaLGGiUZXZ/NRqo6m1NRzCGm8KLVTSnROr/lyxo8rS5pyu7CScoThDXRAgMBAAGjgcowgccwHwYDVR0jBBgwFoAUO21X9dZ86Z4QAiBB470azM+zTpUwHQYDVR0OBBYEFNZv8YEXgZkEe2LSULrHzfeY0r2uMAsGA1UdDwQEAwIGwDATBgNVHSUEDDAKBggrBgEFBQcDBDBjBggrBgEFBQcBAQRXMFUwUwYIKwYBBQUHMAKGR2h0dHBzOi8vcGtpLmNvbXByb2JhbnRlc2VsZWN0cm9uaWNvcy5nby5jci9wcm9kL2ludGVybWVkaWF0ZS1wai1wZW0uY3J0MA0GCSqGSIb3DQEBCwUAA4ICAQCPTdqTV9kEeL6O0/hoDnHq8/RYz5DuWDuQ+jWqiFLRdaSX5DaWMan1m9CiyQeYhfSfJdnRRpSuQvatbJQq0ZIiyH9L4xbzOunrtNmn4U79LKkF5Lr23qvzbfAmmOVgof+F9vug0pCXX39UNtAne8xKn1BIGISEx27glFdns2qE+nafITWz0z0/CwrcuDkrAAKo2sOpEhyP6m+oh0alxKjjNmvEBLJ0viecRQ8elY+mCvabd1NcVe6iLhM/WpkTQVSAokKdwOa7qcrKW8cWaH8olfrMJcc2SicFYIw2KB11tbdKICqMo6ywqPEcoMg/Rts8rysdSx1Md3rMS0yl+lMpa06hLTGYFXDaNCyggAW2tVxN3jCjoMwzRtcPw+F8NDT+0aMzuTc8wlOZTZmxXC63rBxIgoaZ7YuTBRmrUBjSSbq2PPk5HlXbew009L98wMK8wAbxVdQou8sxxzAZYz4BdnW45zcdp3bAhFohIlRXRZL7lRVR7rE2Sj77QC6NYNutBOsjL1n5YMJESsywRg4FwXTmRWD78wL4Jqvezpv6ou5HBVtivPsU6e2YZwvCjl3YNN8w7zaiRxTlMGUfQDUriEz7AweJivZyildA01+99OOUASDWockf6sgsoefMl/SdKBzUY+WwJ4ZMaQxD9DHJkJd7drwFOck2zJKEG1N3Tg==</ds:X509Certificate></ds:X509Data><ds:KeyValue><ds:RSAKeyValue><ds:Modulus>AIP76nKtxYpcBSitzdVQF4EpwlJe0W9BXG09zSj8U0S+kW4H5xGCiZKAd2PsUc1hFf2udc8RyPotw/3ZEFw/K0l+jRpQP6BDUQnVsl1hQ5Q7ycvwWVjPiy0MgJ9U8tCbmaaCbtmWBQ1enTxs6nOnO34Jw9i+/4szJy5h4DNGsJ3QTTU7z5FN76kmlu6psKpKOHlJXwqVrR3YlX/AAOKCrwpkAu8N4pMvOE0dPht6v5blOnlQK6Vh0d0JWcz/CbkH/v3TkNmLrH0J+cJKiMi3mzJtr9DrekWxosYaJRldn81GqjqbU1HMIabwotVNKdE6v+XLGjytLmnK7sJJyhOENdE=</ds:Modulus><ds:Exponent>AQAB</ds:Exponent></ds:RSAKeyValue></ds:KeyValue></ds:KeyInfo><ds:Object><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Target="#Signature-fe187e66-2c42-45ab-80eb-3fb9cfe87f9c"><xades:SignedProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Id="SignedProperties-Signature-fe187e66-2c42-45ab-80eb-3fb9cfe87f9c"><xades:SignedSignatureProperties><xades:SigningTime>2026-11-30T21:41:17-06:00</xades:SigningTime><xades:SigningCertificate><xades:Cert><xades:CertDigest><ds:DigestMethod xmlns:ds="http://www.w3.org/2000/09/xmldsig#" Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"></ds:DigestMethod><ds:DigestValue xmlns:ds="http://www.w3.org/2000/09/xmldsig#">luNrdmd3/vUyxjNzkVt2gqT5Lw4=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName xmlns:ds="http://www.w3.org/2000/09/xmldsig#">CN=CA PERSONA JURIDICA,OU=DGT,O=MINISTERIO DE HACIENDA,C=CR</ds:X509IssuerName><ds:X509SerialNumber xmlns:ds="http://www.w3.org/2000/09/xmldsig#">1774975819953</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert></xades:SigningCertificate><xades:SignaturePolicyIdentifier><xades:SignaturePolicyId><xades:SigPolicyId><xades:Identifier Qualifier="OIDAsURI">https://tribunet.hacienda.go.cr/docs/esquemas/2016/v4/Resolucion%20Comprobantes%20Electronicos%20%20DGT-R-48-2016.pdf</xades:Identifier></xades:SigPolicyId><xades:SigPolicyHash><ds:DigestMethod xmlns:ds="http://www.w3.org/2000/09/xmldsig#" Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"></ds:DigestMethod><ds:DigestValue xmlns:ds="http://www.w3.org/2000/09/xmldsig#"></ds:DigestValue></xades:SigPolicyHash></xades:SignaturePolicyId></xades:SignaturePolicyIdentifier><xades:SignerRole><xades:ClaimedRoles><xades:ClaimedRole>ObligadoTributario</xades:ClaimedRole></xades:ClaimedRoles></xades:SignerRole></xades:SignedSignatureProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></FacturaElectronica>
