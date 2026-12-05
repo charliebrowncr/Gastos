@@ -123,7 +123,8 @@ def parse_pdf(path):
     tot = None
     for pat in [r"TOTAL\s+COMPROBANTE[^\d\n]*" + AMT, r"TOTAL\s+(?:A\s+PAGAR|FACTURA|GENERAL)[^\d\n]*" + AMT,
                 r"\bTOTAL\b[^\d\n]{0,60}" + AMT,
-                r"\bTotal\s+[¢₡]\s?" + AMT]:  # p.ej. Factura eléctrica digital del ICE
+                r"\bTotal\s+[¢₡]\s?" + AMT,  # p.ej. Factura eléctrica digital del ICE
+                r"\bTotal\s+amount\s+due[^\d\n]*" + AMT]:  # p.ej. Booking.com / facturas en inglés
 
         ms = re.findall(pat, t, re.I)
         if ms:
