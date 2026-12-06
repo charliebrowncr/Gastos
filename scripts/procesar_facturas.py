@@ -27,7 +27,7 @@ MEDIO = {"01": "Efectivo", "02": "Tarjeta", "03": "Transferencia / SINPE", "04":
 # (palabras clave en emisor/descripción) -> categoría de la plantilla
 CATEGORIAS = [
     (r"supermercado|walmart|maxi pali|masxmenos|\bpali\b|automercado|bm |fruta|verdura|carnicer|panader|restaur|soda|burrito|mariscos|pizza|cafe|coffee|licor|spirits|wine|vino|cabernet|sauvignon|bebida|alimento|harina|café del valle", "Alimentos y bebidas"),
-    (r"gasolin|combustible|servicentro|coopeagri|estacion de servicio|\bgs\b|taller|mecanic|repuesto|llanta|transporte|uber", "Combustible y transporte"),
+    (r"gasolin|combustible|servicentro|coopeagri|estaci[oó]n de servicio|diesel|\bgs\b|taller|mecanic|repuesto|llanta|transporte|uber", "Combustible y transporte"),
     (r"ferreter|fixsur|material|construc|acarreo|agregado|piedra|arena|silicon|bisagra|colono|madera|coopemadereros|el lagar|\bepa\b|pintura|thinner|primer|diluyente|lijable|puerta|ventana|reparaci|mantenimiento|bambu|bambú|electric|plomer|cemento|vidrio", "Mantenimiento y reparaciones"),
     (r"ministerio de ambiente|direcci[oó]n de agua|\bice\b|instituto costarricense de electricidad|kolbi|telefon|celular|internet|cnfl|aya|acueducto|agua|energ|electricidad|liberty|claro|tigo|wireless", "Servicios públicos e internet"),
     (r"instituto nacional de seguros|\bins\b|seguro|poliza|póliza|assa|mapfre", "Seguros"),
