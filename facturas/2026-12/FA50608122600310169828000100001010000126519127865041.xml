@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FacturaElectronica xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="https://cdn.comprobanteselectronicos.go.cr/xml-schemas/v4.4/facturaElectronica">
+  <Clave>50608122600310169828000100001010000126519127865041</Clave>
+  <ProveedorSistemas>3101698280</ProveedorSistemas>
+  <CodigoActividadEmisor>4752.1</CodigoActividadEmisor>
+  <CodigoActividadReceptor>5510.1</CodigoActividadReceptor>
+  <NumeroConsecutivo>00100001010000126519</NumeroConsecutivo>
+  <FechaEmision>2026-12-08T10:12:19-06:00</FechaEmision>
+  <Emisor>
+    <Nombre>MATERIALES LA COSTA, S.A.</Nombre>
+    <Identificacion>
+      <Tipo>02</Tipo>
+      <Numero>3101698280</Numero>
+    </Identificacion>
+    <NombreComercial>MATERIALES LA COSTA</NombreComercial>
+    <Ubicacion>
+      <Provincia>6</Provincia>
+      <Canton>05</Canton>
+      <Distrito>04</Distrito>
+      <Barrio>OJOCHAL CENTRO</Barrio>
+      <OtrasSenas>OJOCHAL, 200 METROS NORTE DEL HOTEL VILLAS GAIA</OtrasSenas>
+    </Ubicacion>
+    <Telefono>
+      <CodigoPais>506</CodigoPais>
+      <NumTelefono>27865041</NumTelefono>
+    </Telefono>
+    <CorreoElectronico>fe_mlc@grupomateriales.com</CorreoElectronico>
+  </Emisor>
+  <Receptor>
+    <Nombre>CANAVIDA SRL</Nombre>
+    <Identificacion>
+      <Tipo>02</Tipo>
+      <Numero>3102777726</Numero>
+    </Identificacion>
+    <NombreComercial>CANAVIDA SRL</NombreComercial>
+    <Ubicacion>
+      <Provincia>6</Provincia>
+      <Canton>05</Canton>
+      <Distrito>04</Distrito>
+      <Barrio>UVITA</Barrio>
+      <OtrasSenas>300 METROS NORTE DE SELVA ARMONIA CALLE LA UNION UVITA </OtrasSenas>
+    </Ubicacion>
+    <Telefono>
+      <CodigoPais>506</CodigoPais>
+      <NumTelefono>87562911</NumTelefono>
+    </Telefono>
+    <CorreoElectronico>factura@canavida.com</CorreoElectronico>
+  </Receptor>
+  <CondicionVenta>02</CondicionVenta>
+  <PlazoCredito>30</PlazoCredito>
+  <DetalleServicio>
+    <LineaDetalle>
+      <NumeroLinea>1</NumeroLinea>
+      <CodigoCABYS>4324002039900</CodigoCABYS>
+      <CodigoComercial>
+        <Tipo>04</Tipo>
+        <Codigo>001020949</Codigo>
+      </CodigoComercial>
+      <Cantidad>2.000</Cantidad>
+      <UnidadMedida>Unid</UnidadMedida>
+      <UnidadMedidaComercial>Unid</UnidadMedidaComercial>
+      <Detalle>TOSCANA LLAVE MEZCLA LAVAMANOS NEGRO MB978</Detalle>
+      <PrecioUnitario>25000.00000</PrecioUnitario>
+      <MontoTotal>50000.00000</MontoTotal>
+      <SubTotal>50000.00000</SubTotal>
+      <BaseImponible>50000.00000</BaseImponible>
+      <Impuesto>
+        <Codigo>01</Codigo>
+        <CodigoTarifaIVA>08</CodigoTarifaIVA>
+        <Tarifa>13.0</Tarifa>
+        <Monto>6500.00000</Monto>
+      </Impuesto>
+      <ImpuestoAsumidoEmisorFabrica>0.00</ImpuestoAsumidoEmisorFabrica>
+      <ImpuestoNeto>6500.00000</ImpuestoNeto>
+      <MontoTotalLinea>56500.00000</MontoTotalLinea>
+    </LineaDetalle>
+    <LineaDetalle>
+      <NumeroLinea>2</NumeroLinea>
+      <CodigoCABYS>3511004000100</CodigoCABYS>
+      <CodigoComercial>
+        <Tipo>04</Tipo>
+        <Codigo>002012369</Codigo>
+      </CodigoComercial>
+      <Cantidad>10.000</Cantidad>
+      <UnidadMedida>Unid</UnidadMedida>
+      <UnidadMedidaComercial>Unid</UnidadMedidaComercial>
+      <Detalle>DURETAN BLANCO 300ML</Detalle>
+      <PrecioUnitario>5193.50000</PrecioUnitario>
+      <MontoTotal>51935.00000</MontoTotal>
+      <SubTotal>51935.00000</SubTotal>
+      <BaseImponible>51935.00000</BaseImponible>
+      <Impuesto>
+        <Codigo>01</Codigo>
+        <CodigoTarifaIVA>08</CodigoTarifaIVA>
+        <Tarifa>13.0</Tarifa>
+        <Monto>6751.55000</Monto>
+      </Impuesto>
+      <ImpuestoAsumidoEmisorFabrica>0.00</ImpuestoAsumidoEmisorFabrica>
+      <ImpuestoNeto>6751.55000</ImpuestoNeto>
+      <MontoTotalLinea>58686.55000</MontoTotalLinea>
+    </LineaDetalle>
+  </DetalleServicio>
+  <ResumenFactura>
+  <CodigoTipoMoneda>
+    <CodigoMoneda>CRC</CodigoMoneda>
+    <TipoCambio>1.00</TipoCambio>
+  </CodigoTipoMoneda>
+    <TotalServGravados>0.00000</TotalServGravados>
+    <TotalServExentos>0.00000</TotalServExentos>
+    <TotalServExonerado>0.00000</TotalServExonerado>
+    <TotalServNoSujeto>0.00000</TotalServNoSujeto>
+    <TotalMercanciasGravadas>101935.00000</TotalMercanciasGravadas>
+    <TotalMercanciasExentas>0.00000</TotalMercanciasExentas>
+    <TotalMercExonerada>0.00000</TotalMercExonerada>
+    <TotalMercNoSujeta>0.00000</TotalMercNoSujeta>
+    <TotalGravado>101935.00000</TotalGravado>
+    <TotalExento>0.00000</TotalExento>
+    <TotalExonerado>0.00000</TotalExonerado>
+    <TotalNoSujeto>0.00000</TotalNoSujeto>
+    <TotalVenta>101935.00000</TotalVenta>
+    <TotalDescuentos>0.00000</TotalDescuentos>
+    <TotalVentaNeta>101935.00000</TotalVentaNeta>
+    <TotalDesgloseImpuesto>
+    	<Codigo>01</Codigo>
+    	<CodigoTarifaIVA>08</CodigoTarifaIVA>
+    	<TotalMontoImpuesto>13251.55000</TotalMontoImpuesto>
+    </TotalDesgloseImpuesto>
+    <TotalImpuesto>13251.55000</TotalImpuesto>
+    <TotalIVADevuelto>0.00000</TotalIVADevuelto>
+    <TotalOtrosCargos>0.00000</TotalOtrosCargos>
+    <MedioPago>
+    	<TipoMedioPago>01</TipoMedioPago>
+    	<TotalMedioPago>126056.55042</TotalMedioPago>
+    </MedioPago>
+    <TotalComprobante>115186.55000</TotalComprobante>
+  </ResumenFactura>
+<ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#" Id="Signature-9a8d4bdb-cd5f-448f-9ead-b4322868db90"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256" /><ds:Reference Id="Reference-93370159-c544-4e14-9078-475531519190" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>QC8FQqkUWd53Mn/0aZLcrqsiLgxxOyVu23n767NA8wI=</ds:DigestValue></ds:Reference><ds:Reference Id="ReferenceKeyInfo" URI="#KeyInfoId-Signature-9a8d4bdb-cd5f-448f-9ead-b4322868db90"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>yp6/eAwsdsq4PTpaBa8S0mxvAC9ZLKxTkjY5gFNU7Ks=</ds:DigestValue></ds:Reference><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#SignedProperties-Signature-9a8d4bdb-cd5f-448f-9ead-b4322868db90"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>Q+yS8stusMSn8Sh7fxQ9Dcc3Cegz+RHn2z1qzLe4kP4=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="SignatureValue-9a8d4bdb-cd5f-448f-9ead-b4322868db90">maw1/afMxabUUf4OoIRhCfR6C2nxi3nVydZBq7poUZ0hF7PTrr1JqYT59HScJ2D7wyVKqlkhK2lbudeIw97pIHq+2ulPRE8YwbuFyhQwH8Gumu4sI/GQFRKmIqQJariYocykiuKegoTs7uRdsT79mxPNFYvbdeJjSl3UQpqhkuF2ve/GjfU40Ogk76cpuXaB1mF2u68WkqrA9+UmJ5ud86vp0+mh31NSuaSI6rxLfiUzjcj6qm0y8GRlwr/mYZgLxIOLsE0H1A3n0dYIZAyhnhDNnUotYUFk77pt71FAkxaiZVIENc3km6GdBHfaMnp7QAYdLDjqPVxz+ZpduvQNrw==</ds:SignatureValue><ds:KeyInfo Id="KeyInfoId-Signature-9a8d4bdb-cd5f-448f-9ead-b4322868db90"><ds:X509Data><ds:X509Certificate>MIIFJjCCAw6gAwIBAgIGAZ/t8+4sMA0GCSqGSIb3DQEBCwUAMFoxCzAJBgNVBAYTAkNSMR8wHQYDVQQKDBZNSU5JU1RFUklPIERFIEhBQ0lFTkRBMQwwCgYDVQQLDANER1QxHDAaBgNVBAMME0NBIFBFUlNPTkEgSlVSSURJQ0EwHhcNMjYwODEwMjMxMzM0WhcNMzAwODA5MjMxMzM0WjCBgDEZMBcGA1UEBRMQQ1BKLTMtMTAxLTY5ODI4MDELMAkGA1UEBhMCQ1IxGTAXBgNVBAoMEFBFUlNPTkEgSlVSSURJQ0ExDDAKBgNVBAsMA0NQSjEtMCsGA1UEAwwkTUFURVJJQUxFUyBMQSBDT1NUQSBTT0NJRURBRCBBTk9OSU1BMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0RRYcQ72CZx98WQ7NfVlsdLRuSdMv8clsNRe44qCMoWvlX0giYNWQdvxeCYMkcza/zmsS72Hf824QFQmCEJgmffRvD69XPsWbh7vcjz/Srfc46U3KN6XWDuHYhMkhr95UwNPrnZu6TVUC8VerrpAda8Jr6lbML3pcrKPpAAYApB9ZId8AJzfBzUsTxUiQQHgPcH5KoARzTIvbqaRRIYYFYkWDdIxBGf2+TnsuAaa6ABjJxpQYKGkPt1prsA+Z62OF9Jyma3L+V5McwVjG7TuhIOliV7repQWNYqjYKnBHvDXI6uxcya/DLW/JJ4rpM9vRo1UiVrIBBhc5Mc/3cPb6wIDAQABo4HKMIHHMB8GA1UdIwQYMBaAFDttV/XWfOmeEAIgQeO9GszPs06VMB0GA1UdDgQWBBQHA42r+JjifY95zZat4RPUmx6ueDALBgNVHQ8EBAMCBsAwEwYDVR0lBAwwCgYIKwYBBQUHAwQwYwYIKwYBBQUHAQEEVzBVMFMGCCsGAQUFBzAChkdodHRwczovL3BraS5jb21wcm9iYW50ZXNlbGVjdHJvbmljb3MuZ28uY3IvcHJvZC9pbnRlcm1lZGlhdGUtcGotcGVtLmNydDANBgkqhkiG9w0BAQsFAAOCAgEAJ7S4ltRcgddy7G5a4KmyVXXN0RoVJTRHooYrZI+OK2MfkdhkAmCC28jPPj/wXMLGNUUWl22Y0sGXdgaBlrevKiYDv5rOcHr7ZvQNgb6t4mKqR49E4PCehmnQe6IsprTUsBTEKjfei8M1/+WiA4ime3zwwT+8zj462wjgp0tl7bX5lbeLpVDitU31xwOOCWIkjiqhLcAdsamKOiLONw3Xg8PxSxzEgYw4bdubpyokIQbRDQuIBedx4dELhUZmGEgsNEzv6vruFNkDZeVjETBDskZZ2KBZdKvgdwW0v2qjiijCh+/zsvFrbHT5FJyUFeG7k/MNUmw3LIk6Ho5AwP+yrMXlYC5MCjMHXbkP8EOYFIdp23REHfpvN78JGP2EpzfNq2qXhQbPAARsyf6ztw9azO0euQrh+bWA+6VGlchLLOLZbty49jIq0X0CVDFT7Az971dCNOti9uSnP1yR1Vmhtl70GuT5jswb/9Ws07Y5aAlI6HMRxrkAA10C8GILhDJs8TNFnVnMbUjf76yxDwr5w3+o8jN5elwj1gsiVcY4M9BUhwqd16qfCQo6V6kudwn7AbRc2kmDJX/df9FPQRjcr+BWeE+GaExEi3WOAx09Eme9iiEZHZKUtp9BArRqUFU4yVVOMvsFrMhdI/O0IOtJ15npTIczDNombCwd2BrgxXw=</ds:X509Certificate></ds:X509Data><ds:KeyValue><ds:RSAKeyValue><ds:Modulus>0RRYcQ72CZx98WQ7NfVlsdLRuSdMv8clsNRe44qCMoWvlX0giYNWQdvxeCYMkcza/zmsS72Hf824QFQmCEJgmffRvD69XPsWbh7vcjz/Srfc46U3KN6XWDuHYhMkhr95UwNPrnZu6TVUC8VerrpAda8Jr6lbML3pcrKPpAAYApB9ZId8AJzfBzUsTxUiQQHgPcH5KoARzTIvbqaRRIYYFYkWDdIxBGf2+TnsuAaa6ABjJxpQYKGkPt1prsA+Z62OF9Jyma3L+V5McwVjG7TuhIOliV7repQWNYqjYKnBHvDXI6uxcya/DLW/JJ4rpM9vRo1UiVrIBBhc5Mc/3cPb6w==</ds:Modulus><ds:Exponent>AQAB</ds:Exponent></ds:RSAKeyValue></ds:KeyValue></ds:KeyInfo><ds:Object Id="XadesObjectId-6813f7aa-f06c-4669-91af-a326fae90d50"><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Id="QualifyingProperties-38b415b2-051f-40b7-ac1b-9001b414af2c" Target="#Signature-9a8d4bdb-cd5f-448f-9ead-b4322868db90"><xades:SignedProperties Id="SignedProperties-Signature-9a8d4bdb-cd5f-448f-9ead-b4322868db90"><xades:SignedSignatureProperties><xades:SigningTime>2026-12-08T10:15:25-06:00</xades:SigningTime><xades:SigningCertificate><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>Vk7U4rJxst4bC3XSCQJrrsVkD+33O79B9wl9hnjazf0=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName>CN=CA PERSONA JURIDICA, OU=DGT, O=MINISTERIO DE HACIENDA, C=CR</ds:X509IssuerName><ds:X509SerialNumber>1786403614252</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert></xades:SigningCertificate><xades:SignaturePolicyIdentifier><xades:SignaturePolicyId><xades:SigPolicyId><xades:Identifier>https://tribunet.hacienda.go.cr/docs/esquemas/2016/v4.1/Resolucion_Comprobantes_Electronicos_DGT-R-48-2016.pdf</xades:Identifier><xades:Description /></xades:SigPolicyId><xades:SigPolicyHash><ds:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" /><ds:DigestValue>Ohixl6upD6av8N7pEvDABhEL6hM=</ds:DigestValue></xades:SigPolicyHash></xades:SignaturePolicyId></xades:SignaturePolicyIdentifier></xades:SignedSignatureProperties><xades:SignedDataObjectProperties><xades:DataObjectFormat ObjectReference="#Reference-93370159-c544-4e14-9078-475531519190"><xades:MimeType>text/xml</xades:MimeType><xades:Encoding>UTF-8</xades:Encoding></xades:DataObjectFormat></xades:SignedDataObjectProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></FacturaElectronica>

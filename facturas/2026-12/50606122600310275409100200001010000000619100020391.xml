@@ -1,0 +1,214 @@
+<?xml version="1.0" encoding="utf-8"?>
+                    <FacturaElectronica xmlns="https://cdn.comprobanteselectronicos.go.cr/xml-schemas/v4.4/facturaElectronica" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<Clave>50606122600310275409100200001010000000619100020391</Clave>
+                    <ProveedorSistemas>3101335356</ProveedorSistemas>
+                    <CodigoActividadEmisor>5610.0</CodigoActividadEmisor>
+                    <CodigoActividadReceptor>7830.0</CodigoActividadReceptor>
+                    
+                    <NumeroConsecutivo>00200001010000000619</NumeroConsecutivo>
+                    <FechaEmision>2026-12-06T12:24:03</FechaEmision>
+                    <Emisor>
+                        <Nombre>EL BURRITO DE BELEN SRL </Nombre>
+                        <Identificacion>
+                            <Tipo>02</Tipo>
+                            <Numero>3102754091</Numero>
+                        </Identificacion><NombreComercial>ZAIKA COCINA INDIA BELEN</NombreComercial><Ubicacion>
+                            <Provincia>4</Provincia>
+                            <Canton>07</Canton>
+                            <Distrito>02</Distrito>
+                            <OtrasSenas>BELEN, HEREDIA</OtrasSenas>
+                        </Ubicacion><Telefono>
+                            <CodigoPais>506</CodigoPais>
+                            <NumTelefono>88007707</NumTelefono>
+                        </Telefono><CorreoElectronico>curryntamarindo@gmail.com</CorreoElectronico></Emisor><Receptor><Nombre>Canavida SLR</Nombre><Identificacion>
+                            <Tipo>02</Tipo>
+                            <Numero>3102777726</Numero>
+                        </Identificacion><NombreComercial>Canavida SLR</NombreComercial><Telefono>
+                                <CodigoPais>506</CodigoPais>
+                                <NumTelefono>88888888</NumTelefono>
+                            </Telefono><CorreoElectronico>factura@canavida.com</CorreoElectronico></Receptor><CondicionVenta>01</CondicionVenta><PlazoCredito>0</PlazoCredito><DetalleServicio><LineaDetalle>
+                             <NumeroLinea>1</NumeroLinea>
+                             <CodigoCABYS>6331000000000</CodigoCABYS><CodigoComercial>
+                                 <Tipo>02</Tipo> 
+                                 <Codigo>E23</Codigo>
+                             </CodigoComercial><Cantidad>1.000</Cantidad>
+                         <UnidadMedida>Unid</UnidadMedida><Detalle>CHICKEN COCONUT CURRY</Detalle>
+                             <PrecioUnitario>8900.00000</PrecioUnitario>
+                             <MontoTotal>8900.00000</MontoTotal><Descuento>                                 
+                                 <MontoDescuento>1335.00000</MontoDescuento> 
+                                 <CodigoDescuento>07</CodigoDescuento> 
+                                 <NaturalezaDescuento>OFERTA</NaturalezaDescuento>  
+                                
+                             </Descuento><SubTotal>7565.00000</SubTotal><BaseImponible>7565.00000</BaseImponible><Impuesto>
+                            <Codigo>01</Codigo>
+                            <CodigoTarifaIVA>08</CodigoTarifaIVA>
+                            <Tarifa>13</Tarifa><Monto>983.45000</Monto></Impuesto><ImpuestoAsumidoEmisorFabrica>0</ImpuestoAsumidoEmisorFabrica><ImpuestoNeto>983.45000</ImpuestoNeto><MontoTotalLinea>8548.45000</MontoTotalLinea></LineaDetalle><LineaDetalle>
+                             <NumeroLinea>2</NumeroLinea>
+                             <CodigoCABYS>6331000000000</CodigoCABYS><CodigoComercial>
+                                 <Tipo>02</Tipo> 
+                                 <Codigo>E49</Codigo>
+                             </CodigoComercial><Cantidad>1.000</Cantidad>
+                         <UnidadMedida>Unid</UnidadMedida><Detalle>GARLIC BUTTER NAAN</Detalle>
+                             <PrecioUnitario>2450.00000</PrecioUnitario>
+                             <MontoTotal>2450.00000</MontoTotal><Descuento>                                 
+                                 <MontoDescuento>367.50000</MontoDescuento> 
+                                 <CodigoDescuento>07</CodigoDescuento> 
+                                 <NaturalezaDescuento>OFERTA</NaturalezaDescuento>  
+                                
+                             </Descuento><SubTotal>2082.50000</SubTotal><BaseImponible>2082.50000</BaseImponible><Impuesto>
+                            <Codigo>01</Codigo>
+                            <CodigoTarifaIVA>08</CodigoTarifaIVA>
+                            <Tarifa>13</Tarifa><Monto>270.73000</Monto></Impuesto><ImpuestoAsumidoEmisorFabrica>0</ImpuestoAsumidoEmisorFabrica><ImpuestoNeto>270.73000</ImpuestoNeto><MontoTotalLinea>2353.23000</MontoTotalLinea></LineaDetalle><LineaDetalle>
+                             <NumeroLinea>3</NumeroLinea>
+                             <CodigoCABYS>6331000000000</CodigoCABYS><CodigoComercial>
+                                 <Tipo>02</Tipo> 
+                                 <Codigo>E57</Codigo>
+                             </CodigoComercial><Cantidad>1.000</Cantidad>
+                         <UnidadMedida>Unid</UnidadMedida><Detalle>WHITE (STEAMED) RICE</Detalle>
+                             <PrecioUnitario>2100.00000</PrecioUnitario>
+                             <MontoTotal>2100.00000</MontoTotal><Descuento>                                 
+                                 <MontoDescuento>315.00000</MontoDescuento> 
+                                 <CodigoDescuento>07</CodigoDescuento> 
+                                 <NaturalezaDescuento>OFERTA</NaturalezaDescuento>  
+                                
+                             </Descuento><SubTotal>1785.00000</SubTotal><BaseImponible>1785.00000</BaseImponible><Impuesto>
+                            <Codigo>01</Codigo>
+                            <CodigoTarifaIVA>08</CodigoTarifaIVA>
+                            <Tarifa>13</Tarifa><Monto>232.05000</Monto></Impuesto><ImpuestoAsumidoEmisorFabrica>0</ImpuestoAsumidoEmisorFabrica><ImpuestoNeto>232.05000</ImpuestoNeto><MontoTotalLinea>2017.05000</MontoTotalLinea></LineaDetalle><LineaDetalle>
+                             <NumeroLinea>4</NumeroLinea>
+                             <CodigoCABYS>6331000000000</CodigoCABYS><CodigoComercial>
+                                 <Tipo>02</Tipo> 
+                                 <Codigo>E45</Codigo>
+                             </CodigoComercial><Cantidad>1.000</Cantidad>
+                         <UnidadMedida>Unid</UnidadMedida><Detalle>LAMB ROGAN JOSH</Detalle>
+                             <PrecioUnitario>10500.00000</PrecioUnitario>
+                             <MontoTotal>10500.00000</MontoTotal><Descuento>                                 
+                                 <MontoDescuento>1575.00000</MontoDescuento> 
+                                 <CodigoDescuento>07</CodigoDescuento> 
+                                 <NaturalezaDescuento>OFERTA</NaturalezaDescuento>  
+                                
+                             </Descuento><SubTotal>8925.00000</SubTotal><BaseImponible>8925.00000</BaseImponible><Impuesto>
+                            <Codigo>01</Codigo>
+                            <CodigoTarifaIVA>08</CodigoTarifaIVA>
+                            <Tarifa>13</Tarifa><Monto>1160.25000</Monto></Impuesto><ImpuestoAsumidoEmisorFabrica>0</ImpuestoAsumidoEmisorFabrica><ImpuestoNeto>1160.25000</ImpuestoNeto><MontoTotalLinea>10085.25000</MontoTotalLinea></LineaDetalle><LineaDetalle>
+                             <NumeroLinea>5</NumeroLinea>
+                             <CodigoCABYS>6331000000000</CodigoCABYS><CodigoComercial>
+                                 <Tipo>02</Tipo> 
+                                 <Codigo>E60</Codigo>
+                             </CodigoComercial><Cantidad>1.000</Cantidad>
+                         <UnidadMedida>Unid</UnidadMedida><Detalle>COCONUT RICE</Detalle>
+                             <PrecioUnitario>2450.00000</PrecioUnitario>
+                             <MontoTotal>2450.00000</MontoTotal><Descuento>                                 
+                                 <MontoDescuento>367.50000</MontoDescuento> 
+                                 <CodigoDescuento>07</CodigoDescuento> 
+                                 <NaturalezaDescuento>OFERTA</NaturalezaDescuento>  
+                                
+                             </Descuento><SubTotal>2082.50000</SubTotal><BaseImponible>2082.50000</BaseImponible><Impuesto>
+                            <Codigo>01</Codigo>
+                            <CodigoTarifaIVA>08</CodigoTarifaIVA>
+                            <Tarifa>13</Tarifa><Monto>270.73000</Monto></Impuesto><ImpuestoAsumidoEmisorFabrica>0</ImpuestoAsumidoEmisorFabrica><ImpuestoNeto>270.73000</ImpuestoNeto><MontoTotalLinea>2353.23000</MontoTotalLinea></LineaDetalle><LineaDetalle>
+                             <NumeroLinea>6</NumeroLinea>
+                             <CodigoCABYS>6331000000000</CodigoCABYS><CodigoComercial>
+                                 <Tipo>02</Tipo> 
+                                 <Codigo>E49</Codigo>
+                             </CodigoComercial><Cantidad>1.000</Cantidad>
+                         <UnidadMedida>Unid</UnidadMedida><Detalle>GARLIC BUTTER NAAN</Detalle>
+                             <PrecioUnitario>2450.00000</PrecioUnitario>
+                             <MontoTotal>2450.00000</MontoTotal><Descuento>                                 
+                                 <MontoDescuento>367.50000</MontoDescuento> 
+                                 <CodigoDescuento>07</CodigoDescuento> 
+                                 <NaturalezaDescuento>OFERTA</NaturalezaDescuento>  
+                                
+                             </Descuento><SubTotal>2082.50000</SubTotal><BaseImponible>2082.50000</BaseImponible><Impuesto>
+                            <Codigo>01</Codigo>
+                            <CodigoTarifaIVA>08</CodigoTarifaIVA>
+                            <Tarifa>13</Tarifa><Monto>270.73000</Monto></Impuesto><ImpuestoAsumidoEmisorFabrica>0</ImpuestoAsumidoEmisorFabrica><ImpuestoNeto>270.73000</ImpuestoNeto><MontoTotalLinea>2353.23000</MontoTotalLinea></LineaDetalle><LineaDetalle>
+                             <NumeroLinea>7</NumeroLinea>
+                             <CodigoCABYS>6331000000000</CodigoCABYS><CodigoComercial>
+                                 <Tipo>02</Tipo> 
+                                 <Codigo>E51</Codigo>
+                             </CodigoComercial><Cantidad>1.000</Cantidad>
+                         <UnidadMedida>Unid</UnidadMedida><Detalle>CHEESE NAAN</Detalle>
+                             <PrecioUnitario>3500.00000</PrecioUnitario>
+                             <MontoTotal>3500.00000</MontoTotal><Descuento>                                 
+                                 <MontoDescuento>525.00000</MontoDescuento> 
+                                 <CodigoDescuento>07</CodigoDescuento> 
+                                 <NaturalezaDescuento>OFERTA</NaturalezaDescuento>  
+                                
+                             </Descuento><SubTotal>2975.00000</SubTotal><BaseImponible>2975.00000</BaseImponible><Impuesto>
+                            <Codigo>01</Codigo>
+                            <CodigoTarifaIVA>08</CodigoTarifaIVA>
+                            <Tarifa>13</Tarifa><Monto>386.75000</Monto></Impuesto><ImpuestoAsumidoEmisorFabrica>0</ImpuestoAsumidoEmisorFabrica><ImpuestoNeto>386.75000</ImpuestoNeto><MontoTotalLinea>3361.75000</MontoTotalLinea></LineaDetalle><LineaDetalle>
+                             <NumeroLinea>8</NumeroLinea>
+                             <CodigoCABYS>6331000000000</CodigoCABYS><CodigoComercial>
+                                 <Tipo>02</Tipo> 
+                                 <Codigo>E57</Codigo>
+                             </CodigoComercial><Cantidad>1.000</Cantidad>
+                         <UnidadMedida>Unid</UnidadMedida><Detalle>WHITE (STEAMED) RICE</Detalle>
+                             <PrecioUnitario>2100.00000</PrecioUnitario>
+                             <MontoTotal>2100.00000</MontoTotal><Descuento>                                 
+                                 <MontoDescuento>315.00000</MontoDescuento> 
+                                 <CodigoDescuento>07</CodigoDescuento> 
+                                 <NaturalezaDescuento>OFERTA</NaturalezaDescuento>  
+                                
+                             </Descuento><SubTotal>1785.00000</SubTotal><BaseImponible>1785.00000</BaseImponible><Impuesto>
+                            <Codigo>01</Codigo>
+                            <CodigoTarifaIVA>08</CodigoTarifaIVA>
+                            <Tarifa>13</Tarifa><Monto>232.05000</Monto></Impuesto><ImpuestoAsumidoEmisorFabrica>0</ImpuestoAsumidoEmisorFabrica><ImpuestoNeto>232.05000</ImpuestoNeto><MontoTotalLinea>2017.05000</MontoTotalLinea></LineaDetalle><LineaDetalle>
+                             <NumeroLinea>9</NumeroLinea>
+                             <CodigoCABYS>6331000000000</CodigoCABYS><CodigoComercial>
+                                 <Tipo>02</Tipo> 
+                                 <Codigo>E37</Codigo>
+                             </CodigoComercial><Cantidad>1.000</Cantidad>
+                         <UnidadMedida>Unid</UnidadMedida><Detalle>SHRIMPS IN COCONUT CURRY</Detalle>
+                             <PrecioUnitario>10600.00000</PrecioUnitario>
+                             <MontoTotal>10600.00000</MontoTotal><Descuento>                                 
+                                 <MontoDescuento>1590.00000</MontoDescuento> 
+                                 <CodigoDescuento>07</CodigoDescuento> 
+                                 <NaturalezaDescuento>OFERTA</NaturalezaDescuento>  
+                                
+                             </Descuento><SubTotal>9010.00000</SubTotal><BaseImponible>9010.00000</BaseImponible><Impuesto>
+                            <Codigo>01</Codigo>
+                            <CodigoTarifaIVA>08</CodigoTarifaIVA>
+                            <Tarifa>13</Tarifa><Monto>1171.30000</Monto></Impuesto><ImpuestoAsumidoEmisorFabrica>0</ImpuestoAsumidoEmisorFabrica><ImpuestoNeto>1171.30000</ImpuestoNeto><MontoTotalLinea>10181.30000</MontoTotalLinea></LineaDetalle><LineaDetalle>
+                             <NumeroLinea>10</NumeroLinea>
+                             <CodigoCABYS>6331000000000</CodigoCABYS><CodigoComercial>
+                                 <Tipo>02</Tipo> 
+                                 <Codigo>F13-B</Codigo>
+                             </CodigoComercial><Cantidad>1.000</Cantidad>
+                         <UnidadMedida>Unid</UnidadMedida><Detalle>VEGETABLE NOODLES WITH CHICKEN</Detalle>
+                             <PrecioUnitario>5900.00000</PrecioUnitario>
+                             <MontoTotal>5900.00000</MontoTotal><Descuento>                                 
+                                 <MontoDescuento>885.00000</MontoDescuento> 
+                                 <CodigoDescuento>07</CodigoDescuento> 
+                                 <NaturalezaDescuento>OFERTA</NaturalezaDescuento>  
+                                
+                             </Descuento><SubTotal>5015.00000</SubTotal><BaseImponible>5015.00000</BaseImponible><Impuesto>
+                            <Codigo>01</Codigo>
+                            <CodigoTarifaIVA>08</CodigoTarifaIVA>
+                            <Tarifa>13</Tarifa><Monto>651.95000</Monto></Impuesto><ImpuestoAsumidoEmisorFabrica>0</ImpuestoAsumidoEmisorFabrica><ImpuestoNeto>651.95000</ImpuestoNeto><MontoTotalLinea>5666.95000</MontoTotalLinea></LineaDetalle></DetalleServicio> <OtrosCargos>
+                     <TipoDocumentoOC>06</TipoDocumentoOC>
+                     <Detalle>Servicio Restaurante</Detalle>
+                     <PorcentajeOC>11.76</PorcentajeOC>
+                     <MontoCargo>4330.75</MontoCargo>
+                    </OtrosCargos><ResumenFactura><CodigoTipoMoneda>
+                             <CodigoMoneda>CRC</CodigoMoneda>
+                             <TipoCambio>1</TipoCambio>
+                         </CodigoTipoMoneda><TotalServGravados>50950.0000</TotalServGravados>
+                         <TotalServExentos>0</TotalServExentos>
+                         <TotalServExonerado>0.00000</TotalServExonerado>
+                         <TotalServNoSujeto>0.0000</TotalServNoSujeto>
+                         <TotalMercanciasGravadas>0.0000</TotalMercanciasGravadas>
+                         <TotalMercanciasExentas>0</TotalMercanciasExentas>
+                         <TotalMercExonerada>0.00000</TotalMercExonerada>
+                         <TotalMercNoSujeta>0.0000</TotalMercNoSujeta>
+                         <TotalGravado>50950.0000</TotalGravado>
+                         <TotalExento>0</TotalExento>
+                         <TotalExonerado>0.00000</TotalExonerado>
+                         <TotalNoSujeto>0.0000</TotalNoSujeto>
+                         <TotalVenta>50950.00000</TotalVenta>
+                         <TotalDescuentos>7642.50000</TotalDescuentos>
+                         <TotalVentaNeta>43307.50000</TotalVentaNeta><TotalDesgloseImpuesto><Codigo>01</Codigo><CodigoTarifaIVA>08</CodigoTarifaIVA><TotalMontoImpuesto>5629.9900</TotalMontoImpuesto></TotalDesgloseImpuesto><TotalImpuesto>5629.99000</TotalImpuesto><TotalImpAsumEmisorFabrica>0</TotalImpAsumEmisorFabrica><TotalOtrosCargos>4330.75</TotalOtrosCargos><MedioPago>
+                 <TipoMedioPago>01</TipoMedioPago>
+                 <TotalMedioPago>53268.24000</TotalMedioPago>
+                 </MedioPago><TotalComprobante>53268.24000</TotalComprobante></ResumenFactura><ds:Signature Id="id-29340b274e8d" xmlns:ds="http://www.w3.org/2000/09/xmldsig#"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><ds:Reference Id="Reference-46a62847-a9e6-4eb1-a124-e35dcd6f10c2" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>H2Lc+ckgkxfjr9R2qO4JtioZn95GRPxJnFVu90ohQ5I=</ds:DigestValue></ds:Reference><ds:Reference URI="#xades-id-29340b274e8d" Type="http://uri.etsi.org/01903#SignedProperties"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>c45VpP1LtS1OchJr9EPFHH8gx5VKxCVzXliaDlEK5PY=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue>aqmhG6RwXvl4IE6ggPiqT5g/IoC9NTsCL4weUzuSoKki2Kry5+HES9YdpaiKKBcR6F1PPCZw3fH6DIULbyAdUTx4ueuDS3Q4S5n1fx4ZXnvGbF9ZMp9/cmZ9+sZYlF7AZTQq2fjg3NLzNq6SMKF7nRj4nOXtRWSpxcZWiAG59qrD4CKCam8a8V41zj3E9BflnhH860z+6Ii1eIGqh9wdiU4FY8MpCKN1vQ4mhYWksEwpJV5cT5zPw2+vZ+468G8GhohtPeMue/wLFVox24yWWxXMG4qIdDvMOeLLwOH2Vd3YW+JhvZdEt86UmjPoyit9vmdS3da/K86Oaxx8Lp/DzA==</ds:SignatureValue><ds:KeyInfo><ds:KeyValue><ds:RSAKeyValue><ds:Modulus>xuCbE3/ycWs0DsWxil5lKJiqS4pOPFFQqs4Xg7qoCu+mwxYiOpJcjAG7hJwS8TQOphnWifsZ+3FG7/Zu6p0QA8WKRHlN2iqOlEGK9PRvT1AJyd7Je5k+gNFt36ybsHdUShvHAKBpIfx7T/DoAraw4SKauOoEzYlbA8RIUzIuEAu/AsUp6MV0Y1ZLZtMsDqC5fmO+F8JwXxHkrFn33yk8DDvID0HyAG+HwpkXoXAmO9UoVsntIIR7CpaP5Wb/bS9XUycu9YCD/y74GvCO2phWRSPVD9eekrUMWLK91FNNffDmImXR+uXN8ljWKmRG0dKpSpkL34CLiCsYfxX+WDu3iQ==</ds:Modulus><ds:Exponent>AQAB</ds:Exponent></ds:RSAKeyValue></ds:KeyValue><ds:X509Data><ds:X509Certificate>MIIFOjCCAyKgAwIBAgIGAaAqc5KJMA0GCSqGSIb3DQEBCwUAMFoxCzAJBgNVBAYTAkNSMR8wHQYDVQQKDBZNSU5JU1RFUklPIERFIEhBQ0lFTkRBMQwwCgYDVQQLDANER1QxHDAaBgNVBAMME0NBIFBFUlNPTkEgSlVSSURJQ0EwHhcNMjYwODIyMTcxMDEyWhcNMzAwODIxMTcxMDEyWjCBlDEZMBcGA1UEBRMQQ1BKLTMtMTAyLTc1NDA5MTELMAkGA1UEBhMCQ1IxGTAXBgNVBAoMEFBFUlNPTkEgSlVSSURJQ0ExDDAKBgNVBAsMA0NQSjFBMD8GA1UEAww4RUwgQlVSUklUTyBERSBCRUxFTiBTT0NJRURBRCBERSBSRVNQT05TQUJJTElEQUQgTElNSVRBREEwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQDG4JsTf/JxazQOxbGKXmUomKpLik48UVCqzheDuqgK76bDFiI6klyMAbuEnBLxNA6mGdaJ+xn7cUbv9m7qnRADxYpEeU3aKo6UQYr09G9PUAnJ3sl7mT6A0W3frJuwd1RKG8cAoGkh/HtP8OgCtrDhIpq46gTNiVsDxEhTMi4QC78CxSnoxXRjVktm0ywOoLl+Y74XwnBfEeSsWfffKTwMO8gPQfIAb4fCmRehcCY71ShWye0ghHsKlo/lZv9tL1dTJy71gIP/Lvga8I7amFZFI9UP156StQxYsr3UU0198OYiZdH65c3yWNYqZEbR0qlKmQvfgIuIKxh/Ff5YO7eJAgMBAAGjgcowgccwHwYDVR0jBBgwFoAUO21X9dZ86Z4QAiBB470azM+zTpUwHQYDVR0OBBYEFGs+4cbVwhmkCLiBU/pikwA5PHpBMAsGA1UdDwQEAwIGwDATBgNVHSUEDDAKBggrBgEFBQcDBDBjBggrBgEFBQcBAQRXMFUwUwYIKwYBBQUHMAKGR2h0dHBzOi8vcGtpLmNvbXByb2JhbnRlc2VsZWN0cm9uaWNvcy5nby5jci9wcm9kL2ludGVybWVkaWF0ZS1wai1wZW0uY3J0MA0GCSqGSIb3DQEBCwUAA4ICAQAjhZi7jD/msZNjjP2sLHZWYjsIUjb6kyLzApzhkgghNny9OrgPZbAtiDIHJ1ZYZvQCJSJjk14gnPFrnYnAQ5jfetziHt1Lug6MiDlHkeLaKzdVX952hoitcczjaMdPtfg7vKyYHMGK2rqIcu1LhbHXtGj3R0cyo3Gl++lQveFKpwHqW6aB2CBo9T8kSVejMEg8mWyjbtEZqmjQtpSAXvm3brCFatoxPQufA5ihVUHA16Ec8Hl6w+nd+LOM3xjSKFQuf71j7QySkffYXGlbVMyR6cxHa74x/mjoWm9qnvt7aHVCJKENj52KgJJKGD+h/JPJL2Tl+TJTnSbKGJo8eawgPSj82BPI1d6H0qvseMa8VkM3ZZQKjKGgg1hvZn0TpSNzaGrL2l0PPMNDiKzXQDSJWP8b24JePS3vpaG36oQOXTcQ+Qld+TrT8cfUuiAIVq/aoPQma3pnkaPl2oTEcZZ2w3OvhbJ8VDfGOwhvbJcEsSekaxiSoir4y1N5VOZ3T91o4pYekNuyxmG2LcBK7+UlJyuYtxOmvqKP3m9V3i4tjWHHHUjFcjQfHo2XZAy9X1FgoxiL43pI8YlAkdIMPtOGdtQcf36jytGUyKRpHNtqaZKSN980bj56U+pkPuHjQwEr3HEbQhdx2iIk4UAInbFePXCS42pZB4ro7xZMBLAZ/A==</ds:X509Certificate></ds:X509Data></ds:KeyInfo><ds:Object><xades:QualifyingProperties Target="#id-29340b274e8d" xmlns:xades="http://uri.etsi.org/01903/v1.3.2#"><xades:SignedProperties Id="xades-id-29340b274e8d"><xades:SignedSignatureProperties><xades:SigningTime>2026-12-07T18:28:55.993Z</xades:SigningTime><xades:SigningCertificate><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>GEhqg92fUseAW4lnBf61z3Vp5EM7t5W1bfMuVyssk4s=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName>C=CR, O=MINISTERIO DE HACIENDA, OU=DGT, CN=CA PERSONA JURIDICA</ds:X509IssuerName><ds:X509SerialNumber>1787418612361</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert></xades:SigningCertificate><xades:SignaturePolicyIdentifier><xades:SignaturePolicyId><xades:SigPolicyId><xades:Identifier Qualifier="OIDAsURI">https://tribunet.hacienda.go.cr/docs/esquemas/2016/v4/Resolucion%20Comprobantes%20Electronicos%20%20DGT-R-48-2016.pdf</xades:Identifier></xades:SigPolicyId><xades:SigPolicyHash><ds:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><ds:DigestValue>XP3WH17Ax7dgban74dCDMegMDyw=</ds:DigestValue></xades:SigPolicyHash></xades:SignaturePolicyId></xades:SignaturePolicyIdentifier><xades:SignerRole><xades:ClaimedRoles><xades:ClaimedRole>ObligadoTributario</xades:ClaimedRole></xades:ClaimedRoles></xades:SignerRole></xades:SignedSignatureProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></FacturaElectronica>

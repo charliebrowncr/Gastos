@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FacturaElectronica xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="https://cdn.comprobanteselectronicos.go.cr/xml-schemas/v4.4/facturaElectronica" xsi:schemaLocation="https://cdn.comprobanteselectronicos.go.cr/xml-schemas/v4.4/facturaElectronica https://cdn.comprobanteselectronicos.go.cr/xml-schemas/v4.4/facturaElectronica.xsd">
+  <Clave>50609122600310290739500100001010000000192130337947</Clave>
+  <ProveedorSistemas>3101225890</ProveedorSistemas>
+  <CodigoActividadEmisor>4312.0</CodigoActividadEmisor>
+  <NumeroConsecutivo>00100001010000000192</NumeroConsecutivo>
+  <FechaEmision>2026-12-09T16:40:01-06:00</FechaEmision>
+  <Emisor>
+    <Nombre>3102907395 SRL</Nombre>
+    <Identificacion>
+      <Tipo>02</Tipo>
+      <Numero>3102907395</Numero>
+    </Identificacion>
+    <NombreComercial>MONCAVEL</NombreComercial>
+    <Ubicacion>
+      <Provincia>1</Provincia>
+      <Canton>19</Canton>
+      <Distrito>01</Distrito>
+      <Barrio>Pocito</Barrio>
+      <OtrasSenas>100 METROS AL OESTE DE ABASTECEDOR MARTA CASA GRIS MANO DERECHA</OtrasSenas>
+    </Ubicacion>
+    <Telefono>
+      <CodigoPais>506</CodigoPais>
+      <NumTelefono>83286205</NumTelefono>
+    </Telefono>
+    <CorreoElectronico>moncaveldelsur2022@gmail.com</CorreoElectronico>
+  </Emisor>
+  <Receptor>
+    <Nombre>CANAVIDA SRL</Nombre>
+    <Identificacion>
+      <Tipo>02</Tipo>
+      <Numero>3102777726</Numero>
+    </Identificacion>
+    <Ubicacion>
+      <Provincia>6</Provincia>
+      <Canton>05</Canton>
+      <Distrito>04</Distrito>
+      <OtrasSenas>Uvita de Osa</OtrasSenas>
+    </Ubicacion>
+    <CorreoElectronico>factura@canavida.com</CorreoElectronico>
+  </Receptor>
+  <CondicionVenta>01</CondicionVenta>
+  <DetalleServicio>
+    <LineaDetalle>
+      <NumeroLinea>1</NumeroLinea>
+      <CodigoCABYS>6511700009900</CodigoCABYS>
+      <CodigoComercial>
+        <Tipo>01</Tipo>
+        <Codigo>C25</Codigo>
+      </CodigoComercial>
+      <Cantidad>1.00</Cantidad>
+      <UnidadMedida>Unid</UnidadMedida>
+      <Detalle>SERVICIO ACARREO MATERIAL *TIERRA NEGRA*</Detalle>
+      <PrecioUnitario>250000.00</PrecioUnitario>
+      <MontoTotal>250000.00</MontoTotal>
+      <SubTotal>250000.00</SubTotal>
+      <BaseImponible>250000.00</BaseImponible>
+      <Impuesto>
+        <Codigo>01</Codigo>
+        <CodigoTarifaIVA>08</CodigoTarifaIVA>
+        <Tarifa>13.00</Tarifa>
+        <Monto>32500.00</Monto>
+      </Impuesto>
+      <ImpuestoAsumidoEmisorFabrica>0</ImpuestoAsumidoEmisorFabrica>
+      <ImpuestoNeto>32500.00</ImpuestoNeto>
+      <MontoTotalLinea>282500.00</MontoTotalLinea>
+    </LineaDetalle>
+    <LineaDetalle>
+      <NumeroLinea>2</NumeroLinea>
+      <CodigoCABYS>6511700009900</CodigoCABYS>
+      <CodigoComercial>
+        <Tipo>01</Tipo>
+        <Codigo>C27</Codigo>
+      </CodigoComercial>
+      <Cantidad>1.00</Cantidad>
+      <UnidadMedida>Unid</UnidadMedida>
+      <Detalle>SERVICIO ACARREO - AGREGADOS- ( Piedra Base )</Detalle>
+      <PrecioUnitario>260000.00</PrecioUnitario>
+      <MontoTotal>260000.00</MontoTotal>
+      <SubTotal>260000.00</SubTotal>
+      <BaseImponible>260000.00</BaseImponible>
+      <Impuesto>
+        <Codigo>01</Codigo>
+        <CodigoTarifaIVA>08</CodigoTarifaIVA>
+        <Tarifa>13.00</Tarifa>
+        <Monto>33800.00</Monto>
+      </Impuesto>
+      <ImpuestoAsumidoEmisorFabrica>0</ImpuestoAsumidoEmisorFabrica>
+      <ImpuestoNeto>33800.00</ImpuestoNeto>
+      <MontoTotalLinea>293800.00</MontoTotalLinea>
+    </LineaDetalle>
+  </DetalleServicio>
+  <ResumenFactura>
+    <CodigoTipoMoneda>
+      <CodigoMoneda>CRC</CodigoMoneda>
+      <TipoCambio>1</TipoCambio>
+    </CodigoTipoMoneda>
+    <TotalServGravados>510000.00</TotalServGravados>
+    <TotalServExentos>0</TotalServExentos>
+    <TotalServExonerado>0</TotalServExonerado>
+    <TotalServNoSujeto>0</TotalServNoSujeto>
+    <TotalMercanciasGravadas>0</TotalMercanciasGravadas>
+    <TotalMercanciasExentas>0</TotalMercanciasExentas>
+    <TotalMercExonerada>0</TotalMercExonerada>
+    <TotalMercNoSujeta>0</TotalMercNoSujeta>
+    <TotalGravado>510000.00</TotalGravado>
+    <TotalExento>0</TotalExento>
+    <TotalExonerado>0</TotalExonerado>
+    <TotalVenta>510000.00</TotalVenta>
+    <TotalDescuentos>0</TotalDescuentos>
+    <TotalVentaNeta>510000.00</TotalVentaNeta>
+    <TotalDesgloseImpuesto>
+      <Codigo>01</Codigo>
+      <CodigoTarifaIVA>08</CodigoTarifaIVA>
+      <TotalMontoImpuesto>66300.00</TotalMontoImpuesto>
+    </TotalDesgloseImpuesto>
+    <TotalImpuesto>66300.00</TotalImpuesto>
+    <TotalImpAsumEmisorFabrica>0</TotalImpAsumEmisorFabrica>
+    <TotalIVADevuelto>0</TotalIVADevuelto>
+    <MedioPago>
+      <TipoMedioPago>04</TipoMedioPago>
+      <TotalMedioPago>576300.00</TotalMedioPago>
+    </MedioPago>
+    <TotalComprobante>576300.00</TotalComprobante>
+  </ResumenFactura>
+  <Otros>
+    <OtroTexto>Realizado los días 07-08 diciembre 2026
+---
+Para realizar sus pagos favor utilizar las siguientes cuentas.
+ 
+A nombre de: 3-102- 907395 SRL
+BAC COLONES CR76010200009658587235
+BAC DÓLARES CR86010200009658587152
+
+Enviar comprobante de pago a info.moncavel@gmail.com</OtroTexto>
+  </Otros>
+<ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#" Id="Signature-33d5ed1e-d39e-47e9-8df5-ae4763931647"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256" /><ds:Reference Id="Reference-1d828810-5a9a-43e0-a8a2-5753b03483c0" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>tE3+b0WvMibqc3WTlDqpKDhh54qe3sykoBf/24pQSaY=</ds:DigestValue></ds:Reference><ds:Reference Id="ReferenceKeyInfo" URI="#KeyInfoId-Signature-33d5ed1e-d39e-47e9-8df5-ae4763931647"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>jvmIuZnQggOwyU8cuKSbjTuZHm7QwpxOCqplfW/eBSk=</ds:DigestValue></ds:Reference><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#SignedProperties-Signature-33d5ed1e-d39e-47e9-8df5-ae4763931647"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>T2pQV6fj2m5P/xMaLpDCh6JYjBwgtq6W2Lot1ixL9/Q=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="SignatureValue-33d5ed1e-d39e-47e9-8df5-ae4763931647">TKZ/5+t3vR2DIPacOA/a59MbOH4f28PJEql2nfPOXbrOm/TJMaDEnMEI57YzGiVvcFL5t318uHegt/Wo/yb0pbanCnRAGizhhvFt/S64CNAnUOETAOOT34Zj0TDUiEI8oyfQCNSP1hVKrBwJnGNPb+JrhhBmDBcv6PTFVZvfDkhJFMrJuun+PVfi1Tta7jR2nb3+1S9vsifCi7cofi9k7hCjzobHs4Xj8DaGs2ONNUnVbDR+IErsdmlymTzLO7Q6rzj0R23QA1+M+xZoYPptvskNfshWpJ6o0yy+r4veSOifCjZC7Dt26lamr1cp16MZdDtaR1Rky/gKRnHW0nvL2g==</ds:SignatureValue><ds:KeyInfo Id="KeyInfoId-Signature-33d5ed1e-d39e-47e9-8df5-ae4763931647"><ds:X509Data><ds:X509Certificate>MIIFMzCCAxugAwIBAgIGAZZEfw4PMA0GCSqGSIb3DQEBCwUAMFoxCzAJBgNVBAYTAkNSMR8wHQYDVQQKDBZNSU5JU1RFUklPIERFIEhBQ0lFTkRBMQwwCgYDVQQLDANER1QxHDAaBgNVBAMME0NBIFBFUlNPTkEgSlVSSURJQ0EwHhcNMjUwNDE3MTYwNDU5WhcNMjkwNDE2MTYwNDU5WjCBjTEZMBcGA1UEBRMQQ1BKLTMtMTAyLTkwNzM5NTELMAkGA1UEBhMCQ1IxGTAXBgNVBAoMEFBFUlNPTkEgSlVSSURJQ0ExDDAKBgNVBAsMA0NQSjE6MDgGA1UEAwwxMy0xMDItOTA3Mzk1IFNPQ0lFREFEIERFIFJFU1BPTlNBQklMSURBRCBMSU1JVEFEQTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAIXXKhXdf5vOivji28ZP2Iq8yHf93CUi148hH1n3sXmJkne/idig0a6DwkVEDNtSY8onGNkP9WzJ1v00tMeXOs94zHVQU7t/50mLNhWM1lmx+IqvxFCj3fvY52RW4J+K77elz0i0lCVsUFUZmdwFbBXaj8dPGFyipj8dmdzjxr0RQ2pOkdjRiDqCTMHk8O62g+LAPgIh7UnaNTLXIwhJpFi3tAgLP5a/LeswhUb39Q+DwjGFHo4G5eDJ6eafsUhhGfuNWEO534C2u628ioMcmBPjfnQ4pCS3QBH0Xy7gev2eynAruyAtoVa8kalkqqIZRAMIhzlDzDqtszimSQ1yj5kCAwEAAaOByjCBxzAfBgNVHSMEGDAWgBQ7bVf11nzpnhACIEHjvRrMz7NOlTAdBgNVHQ4EFgQUjiVoqNN8/C39hOUTs5N3u5RycwUwCwYDVR0PBAQDAgbAMBMGA1UdJQQMMAoGCCsGAQUFBwMEMGMGCCsGAQUFBwEBBFcwVTBTBggrBgEFBQcwAoZHaHR0cHM6Ly9wa2kuY29tcHJvYmFudGVzZWxlY3Ryb25pY29zLmdvLmNyL3Byb2QvaW50ZXJtZWRpYXRlLXBqLXBlbS5jcnQwDQYJKoZIhvcNAQELBQADggIBAJ7H9UuxQtjK2wenpXtzZ+8B3LxN8bXeQHhFHOJynJbH+pvoe5vScltKyYxB5xnzn2vpDEr1Itjnu37RXt+Ihh02pcI09EyVAk9NUncUc5a6m6RI8bT4/sqf0MH7dJBQoECNyUQMYYooJohaJDDgqQxh/C1WZK3IEPOhH5DjTwN7YaFVQfXqZUYHzOvpUmDVjmcLsoWLz6A4xNQmfq1dHrysgeKuUaH8MCEykimARsZKYIe1Sn9jkSo1GZaLD8D6GanyZj7vbOaMM31xzNCRqyKaAT7RJcqrMKtJ6ea+GfXCk5GfA6HqcUraQAj4jCTrkchyCz7ZJfjeTX0WhfOBoq8Hu/SZiFnh//a+SwFq/inqwADa5NIj+t3GbQ8UHnlaxRUiftT+ChVh1zNmD6YEbILK628kfBO7V2RPt6EEdiK9S258z5Y15b0FlqhD6GcSBCEE4t8P8XpSXhDdd9pRGuZIkpWNPt5MR8mE4h5//9laSpG3zW65/9bGjlzKn47W0enHBsjlzuVcSsLZwFA/BlgOUIvERvWd+dQVJCebrqxja1P0xL3YrKkvnHr0c17I8GiE6+7o5eVWgJIM9T8SLHExuns/MVAPpzKMjvAS4jlMBdIn24n4sgWIm2I2Su+T0nJX2+GHaXnzrcRCbVRkY4BQ7DSIx8lCDztGOpAr85M9</ds:X509Certificate></ds:X509Data><ds:KeyValue><ds:RSAKeyValue><ds:Modulus>hdcqFd1/m86K+OLbxk/YirzId/3cJSLXjyEfWfexeYmSd7+J2KDRroPCRUQM21JjyicY2Q/1bMnW/TS0x5c6z3jMdVBTu3/nSYs2FYzWWbH4iq/EUKPd+9jnZFbgn4rvt6XPSLSUJWxQVRmZ3AVsFdqPx08YXKKmPx2Z3OPGvRFDak6R2NGIOoJMweTw7raD4sA+AiHtSdo1MtcjCEmkWLe0CAs/lr8t6zCFRvf1D4PCMYUejgbl4Mnp5p+xSGEZ+41YQ7nfgLa7rbyKgxyYE+N+dDikJLdAEfRfLuB6/Z7KcCu7IC2hVryRqWSqohlEAwiHOUPMOq2zOKZJDXKPmQ==</ds:Modulus><ds:Exponent>AQAB</ds:Exponent></ds:RSAKeyValue></ds:KeyValue></ds:KeyInfo><ds:Object Id="XadesObjectId-f97227c2-a2cd-45ba-95e6-febb808ade28"><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Id="QualifyingProperties-c8ed2d8d-66bb-4064-9a20-6d4eed6774de" Target="#Signature-33d5ed1e-d39e-47e9-8df5-ae4763931647"><xades:SignedProperties Id="SignedProperties-Signature-33d5ed1e-d39e-47e9-8df5-ae4763931647"><xades:SignedSignatureProperties><xades:SigningTime>2026-12-09T16:40:03-06:00</xades:SigningTime><xades:SigningCertificate><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>jzMzY2Xx2yIyAAz3Jgu/gTSLCTnxheTesNAUGK2n4S4=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName>CN=CA PERSONA JURIDICA, OU=DGT, O=MINISTERIO DE HACIENDA, C=CR</ds:X509IssuerName><ds:X509SerialNumber>1744905899535</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert></xades:SigningCertificate><xades:SignaturePolicyIdentifier><xades:SignaturePolicyId><xades:SigPolicyId><xades:Identifier>https://cdn.comprobanteselectronicos.go.cr/xml-schemas/v4.4/facturaElectronica</xades:Identifier><xades:Description /></xades:SigPolicyId><xades:SigPolicyHash><ds:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" /><ds:DigestValue>Ohixl6upD6av8N7pEvDABhEL6hM=</ds:DigestValue></xades:SigPolicyHash></xades:SignaturePolicyId></xades:SignaturePolicyIdentifier><xades:SignerRole><xades:ClaimedRoles><xades:ClaimedRole>ObligadoTributario</xades:ClaimedRole></xades:ClaimedRoles></xades:SignerRole></xades:SignedSignatureProperties><xades:SignedDataObjectProperties><xades:DataObjectFormat ObjectReference="#Reference-1d828810-5a9a-43e0-a8a2-5753b03483c0"><xades:MimeType>text/xml</xades:MimeType><xades:Encoding>UTF-8</xades:Encoding></xades:DataObjectFormat></xades:SignedDataObjectProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></FacturaElectronica>
