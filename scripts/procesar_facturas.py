@@ -382,7 +382,7 @@ def build_excel(facturas, plantilla, salida, tc):
             vals = [f["fecha"], f["emisor"], f["categoria"], f["detalle"], f["medio_pago"], f["moneda"], f["total"], usd(f, tc),
                     f["consecutivo"], ("Emitida por Canavida" if f["emitida_por_canavida"] else f["tipo"]),
                     {True: "Agregada", False: "No", "ya registrada": "Ya estaba"}[f.get("en_gastos", False)],
-                    os.path.basename(f["pdf"]).split("__", 1)[1]]
+                    os.path.basename(f["pdf"]).split("__", 1)[-1]]
             for c, v in enumerate(vals, 1):
                 cell = fs.cell(r_i, c, v)
                 if c == 1:

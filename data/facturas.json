@@ -1,7 +1,7 @@
 [
  {
   "msgid": "1a1a75a640be744c",
-  "pdf": "1a1a75a640be744c__FV__00100001010000000060.pdf",
+  "pdf": "facturas/FV__00100001010000000060.pdf",
   "asunto": "RV: Factura Electronica No00100001010000000060",
   "fecha_correo": "2026-11-04T16:17:57Z",
   "fuente": "XML",
@@ -23,7 +23,7 @@
  },
  {
   "msgid": "1a1a75a63e705e97",
-  "pdf": "1a1a75a63e705e97__FV__00100001010000000061.pdf",
+  "pdf": "facturas/FV__00100001010000000061.pdf",
   "asunto": "RV: Factura Electronica No00100001010000000061",
   "fecha_correo": "2026-11-04T16:17:57Z",
   "fuente": "XML",
@@ -45,7 +45,7 @@
  },
  {
   "msgid": "1a1a75a687044cc3",
-  "pdf": "1a1a75a687044cc3__FV__00100001010000000065.pdf",
+  "pdf": "facturas/FV__00100001010000000065.pdf",
   "asunto": "RV: Factura Electronica No00100001010000000065",
   "fecha_correo": "2026-11-04T16:18:01Z",
   "fuente": "XML",
@@ -67,7 +67,7 @@
  },
  {
   "msgid": "1a1a75a7e27b402c",
-  "pdf": "1a1a75a7e27b402c__FV__00100001010000000067.pdf",
+  "pdf": "facturas/FV__00100001010000000067.pdf",
   "asunto": "RV: Factura Electronica No00100001010000000067",
   "fecha_correo": "2026-11-04T16:18:06Z",
   "fuente": "XML",
@@ -89,7 +89,7 @@
  },
  {
   "msgid": "1a1930c7e6ec1f43",
-  "pdf": "1a1930c7e6ec1f43__50614102600310274744200100090010000090990109512219.pdf",
+  "pdf": "facturas/50614102600310274744200100090010000090990109512219.pdf",
   "asunto": "factoc",
   "fecha_correo": "2026-10-31T17:40:26Z",
   "fuente": "XML",
@@ -111,7 +111,7 @@
  },
  {
   "msgid": "1a1efcf861dcdcbd",
-  "pdf": "1a1efcf861dcdcbd__factura1.pdf",
+  "pdf": "facturas/factura1.pdf",
   "asunto": "RV: Facturación Trimestral de la Dirección de Agua.",
   "fecha_correo": "2026-11-18T17:58:33Z",
   "fuente": "PDF",
@@ -133,7 +133,7 @@
  },
  {
   "msgid": "1a1930c7e6ec1f43",
-  "pdf": "1a1930c7e6ec1f43__000110690289-FE-00100001010000020687.pdf",
+  "pdf": "facturas/000110690289-FE-00100001010000020687.pdf",
   "asunto": "factoc",
   "fecha_correo": "2026-10-31T17:40:26Z",
   "fuente": "XML",
@@ -155,7 +155,7 @@
  },
  {
   "msgid": "1a193111d9721a32",
-  "pdf": "1a193111d9721a32__FE-50625102600310136283000100001010000062996131160000.pdf",
+  "pdf": "facturas/FE-50625102600310136283000100001010000062996131160000.pdf",
   "asunto": "fac",
   "fecha_correo": "2026-10-31T17:45:25Z",
   "fuente": "XML",
@@ -177,7 +177,7 @@
  },
  {
   "msgid": "1a1930c7e6ec1f43",
-  "pdf": "1a1930c7e6ec1f43__000110690289-FE-00100001010000020713.pdf",
+  "pdf": "facturas/000110690289-FE-00100001010000020713.pdf",
   "asunto": "factoc",
   "fecha_correo": "2026-10-31T17:40:26Z",
   "fuente": "XML",
@@ -199,7 +199,7 @@
  },
  {
   "msgid": "1a193111d9721a32",
-  "pdf": "1a193111d9721a32__50626102600310156068000100001010000261059101234567.pdf",
+  "pdf": "facturas/50626102600310156068000100001010000261059101234567.pdf",
   "asunto": "fac",
   "fecha_correo": "2026-10-31T17:45:25Z",
   "fuente": "XML",
@@ -221,7 +221,7 @@
  },
  {
   "msgid": "1a193111d9721a32",
-  "pdf": "1a193111d9721a32__50626102600310156068000100001010000261079101234567.pdf",
+  "pdf": "facturas/50626102600310156068000100001010000261079101234567.pdf",
   "asunto": "fac",
   "fecha_correo": "2026-10-31T17:45:25Z",
   "fuente": "XML",
@@ -243,7 +243,7 @@
  },
  {
   "msgid": "1a193111d9721a32",
-  "pdf": "1a193111d9721a32__50626102600310156068000100001010000261058101234567.pdf",
+  "pdf": "facturas/50626102600310156068000100001010000261058101234567.pdf",
   "asunto": "fac",
   "fecha_correo": "2026-10-31T17:45:25Z",
   "fuente": "XML",
@@ -265,7 +265,7 @@
  },
  {
   "msgid": "1a193111d9721a32",
-  "pdf": "1a193111d9721a32__50626102600310147633904400002010000148602199999999.pdf",
+  "pdf": "facturas/50626102600310147633904400002010000148602199999999.pdf",
   "asunto": "fac",
   "fecha_correo": "2026-10-31T17:45:25Z",
   "fuente": "XML",
@@ -287,7 +287,7 @@
  },
  {
   "msgid": "1a193111d9721a32",
-  "pdf": "1a193111d9721a32__50626102600010752080300100001010000001193100036124.pdf",
+  "pdf": "facturas/50626102600010752080300100001010000001193100036124.pdf",
   "asunto": "fac",
   "fecha_correo": "2026-10-31T17:45:25Z",
   "fuente": "XML",
@@ -309,7 +309,7 @@
  },
  {
   "msgid": "1a193111d9721a32",
-  "pdf": "1a193111d9721a32__50626102600400000190200100131012600101422138500438.pdf",
+  "pdf": "facturas/50626102600400000190200100131012600101422138500438.pdf",
   "asunto": "fac",
   "fecha_correo": "2026-10-31T17:45:25Z",
   "fuente": "XML",
@@ -331,7 +331,7 @@
  },
  {
   "msgid": "1a193111d9721a32",
-  "pdf": "1a193111d9721a32__FA50626102600310169828000100001010000124404127865041.pdf",
+  "pdf": "facturas/FA50626102600310169828000100001010000124404127865041.pdf",
   "asunto": "fac",
   "fecha_correo": "2026-10-31T17:45:25Z",
   "fuente": "XML",
@@ -353,7 +353,7 @@
  },
  {
   "msgid": "1a193111d9721a32",
-  "pdf": "1a193111d9721a32__50626102600310200722333500001010000013386100000000.pdf",
+  "pdf": "facturas/50626102600310200722333500001010000013386100000000.pdf",
   "asunto": "fac",
   "fecha_correo": "2026-10-31T17:45:25Z",
   "fuente": "XML",
@@ -375,7 +375,7 @@
  },
  {
   "msgid": "1a193111d9721a32",
-  "pdf": "1a193111d9721a32__50626102600310200722333500001010000013387100000000.pdf",
+  "pdf": "facturas/50626102600310200722333500001010000013387100000000.pdf",
   "asunto": "fac",
   "fecha_correo": "2026-10-31T17:45:25Z",
   "fuente": "XML",
@@ -397,7 +397,7 @@
  },
  {
   "msgid": "1a193111d9721a32",
-  "pdf": "1a193111d9721a32__50626102600310292668100100001010000003064100040294.pdf",
+  "pdf": "facturas/50626102600310292668100100001010000003064100040294.pdf",
   "asunto": "fac",
   "fecha_correo": "2026-10-31T17:45:25Z",
   "fuente": "XML",
@@ -419,7 +419,7 @@
  },
  {
   "msgid": "1a193111d9721a32",
-  "pdf": "1a193111d9721a32__50626102600310292668100100001010000003059100040294.pdf",
+  "pdf": "facturas/50626102600310292668100100001010000003059100040294.pdf",
   "asunto": "fac",
   "fecha_correo": "2026-10-31T17:45:25Z",
   "fuente": "XML",
@@ -441,7 +441,7 @@
  },
  {
   "msgid": "1a193111d9721a32",
-  "pdf": "1a193111d9721a32__50626102600310102243500400070011000020655199999999.pdf",
+  "pdf": "facturas/50626102600310102243500400070011000020655199999999.pdf",
   "asunto": "fac",
   "fecha_correo": "2026-10-31T17:45:25Z",
   "fuente": "XML",
@@ -463,7 +463,7 @@
  },
  {
   "msgid": "1a193111d9721a32",
-  "pdf": "1a193111d9721a32__50628102600310275409100200001010000000599100020068.pdf",
+  "pdf": "facturas/50628102600310275409100200001010000000599100020068.pdf",
   "asunto": "fac",
   "fecha_correo": "2026-10-31T17:45:25Z",
   "fuente": "XML",
@@ -485,7 +485,7 @@
  },
  {
   "msgid": "1a193111d9721a32",
-  "pdf": "1a193111d9721a32__FE-00300006010000000325-BAMBU TICO DE PARAMO SA.pdf",
+  "pdf": "facturas/FE-00300006010000000325-BAMBU TICO DE PARAMO SA.pdf",
   "asunto": "fac",
   "fecha_correo": "2026-10-31T17:45:25Z",
   "fuente": "XML",
@@ -507,7 +507,7 @@
  },
  {
   "msgid": "1a193111d9721a32",
-  "pdf": "1a193111d9721a32__50629102600310156068000100001010000261511101234567.pdf",
+  "pdf": "facturas/50629102600310156068000100001010000261511101234567.pdf",
   "asunto": "fac",
   "fecha_correo": "2026-10-31T17:45:25Z",
   "fuente": "XML",
@@ -529,7 +529,7 @@
  },
  {
   "msgid": "1a193111d9721a32",
-  "pdf": "1a193111d9721a32__FE-50629102600310279358600100001010000040463141270424.pdf",
+  "pdf": "facturas/FE-50629102600310279358600100001010000040463141270424.pdf",
   "asunto": "fac",
   "fecha_correo": "2026-10-31T17:45:25Z",
   "fuente": "XML",
@@ -551,7 +551,7 @@
  },
  {
   "msgid": "1a193111d9721a32",
-  "pdf": "1a193111d9721a32__FE-50629102600310279358600100001010000040698147746378.pdf",
+  "pdf": "facturas/FE-50629102600310279358600100001010000040698147746378.pdf",
   "asunto": "fac",
   "fecha_correo": "2026-10-31T17:45:25Z",
   "fuente": "XML",
@@ -573,7 +573,7 @@
  },
  {
   "msgid": "1a193111d9721a32",
-  "pdf": "1a193111d9721a32__FE-50629102600310279358600100001010000040701154149439.pdf",
+  "pdf": "facturas/FE-50629102600310279358600100001010000040701154149439.pdf",
   "asunto": "fac",
   "fecha_correo": "2026-10-31T17:45:25Z",
   "fuente": "XML",
@@ -595,7 +595,7 @@
  },
  {
   "msgid": "1a193111d9721a32",
-  "pdf": "1a193111d9721a32__FE_50629102600310118196400400001010000029808147031437.pdf",
+  "pdf": "facturas/FE_50629102600310118196400400001010000029808147031437.pdf",
   "asunto": "fac",
   "fecha_correo": "2026-10-31T17:45:25Z",
   "fuente": "XML",
@@ -617,7 +617,7 @@
  },
  {
   "msgid": "1a193111d9721a32",
-  "pdf": "1a193111d9721a32__FE-50629102600060272058100100001010000000017100000017.pdf",
+  "pdf": "facturas/FE-50629102600060272058100100001010000000017100000017.pdf",
   "asunto": "fac",
   "fecha_correo": "2026-10-31T17:45:25Z",
   "fuente": "XML",
@@ -639,7 +639,7 @@
  },
  {
   "msgid": "1a193111d9721a32",
-  "pdf": "1a193111d9721a32__50629102600310102243500400070011000020692199999999.pdf",
+  "pdf": "facturas/50629102600310102243500400070011000020692199999999.pdf",
   "asunto": "fac",
   "fecha_correo": "2026-10-31T17:45:25Z",
   "fuente": "XML",
@@ -661,7 +661,7 @@
  },
  {
   "msgid": "1a193111d9721a32",
-  "pdf": "1a193111d9721a32__50630102600310284686400110101010000001696130102601.pdf",
+  "pdf": "facturas/50630102600310284686400110101010000001696130102601.pdf",
   "asunto": "fac",
   "fecha_correo": "2026-10-31T17:45:25Z",
   "fuente": "XML",
@@ -683,7 +683,7 @@
  },
  {
   "msgid": "1a193111d9721a32",
-  "pdf": "1a193111d9721a32__FV__00100001010000000087.pdf",
+  "pdf": "facturas/FV__00100001010000000087.pdf",
   "asunto": "fac",
   "fecha_correo": "2026-10-31T17:45:25Z",
   "fuente": "XML",
@@ -705,7 +705,7 @@
  },
  {
   "msgid": "1a193111d9721a32",
-  "pdf": "1a193111d9721a32__FE-50630102600310290739500100001010000000177162869268.pdf",
+  "pdf": "facturas/FE-50630102600310290739500100001010000000177162869268.pdf",
   "asunto": "fac",
   "fecha_correo": "2026-10-31T17:45:25Z",
   "fuente": "XML",
@@ -727,7 +727,7 @@
  },
  {
   "msgid": "1a193a48abe4c1c7",
-  "pdf": "1a193a48abe4c1c7__50631102600310156068000100001010000261797101234567.pdf",
+  "pdf": "facturas/50631102600310156068000100001010000261797101234567.pdf",
   "asunto": "RV: Factura Electrónica (00100001010000261797) 50631102600310156068000100001010000261797101234567",
   "fecha_correo": "2026-10-31T20:26:33Z",
   "fuente": "XML",
@@ -749,7 +749,7 @@
  },
  {
   "msgid": "1a193111d9721a32",
-  "pdf": "1a193111d9721a32__JESSICA SEGUIN 44004.pdf",
+  "pdf": "facturas/JESSICA SEGUIN 44004.pdf",
   "asunto": "fac",
   "fecha_correo": "2026-10-31T17:45:25Z",
   "fuente": "PDF",
@@ -771,7 +771,7 @@
  },
  {
   "msgid": "1a199333febddc78",
-  "pdf": "1a199333febddc78__50601112600310156068000100001010000261941101234567.pdf",
+  "pdf": "facturas/50601112600310156068000100001010000261941101234567.pdf",
   "asunto": "RV: Factura Electrónica (00100001010000261941) 50601112600310156068000100001010000261941101234567",
   "fecha_correo": "2026-11-01T22:20:31Z",
   "fuente": "XML",
@@ -793,7 +793,7 @@
  },
  {
   "msgid": "1a1a2958d25b8597",
-  "pdf": "1a1a2958d25b8597__50602112600310156068000100001010000261988301234567.pdf",
+  "pdf": "facturas/50602112600310156068000100001010000261988301234567.pdf",
   "asunto": "RV: Factura Electrónica (00100001010000261988) 50602112600310156068000100001010000261988301234567",
   "fecha_correo": "2026-11-03T18:04:28Z",
   "fuente": "XML",
@@ -815,7 +815,7 @@
  },
  {
   "msgid": "1a19cc55ef09fcdd",
-  "pdf": "1a19cc55ef09fcdd__50602112600310147633904400001010000301998199999999.pdf",
+  "pdf": "facturas/50602112600310147633904400001010000301998199999999.pdf",
   "asunto": "RV: 04400001010000301998",
   "fecha_correo": "2026-11-02T14:58:58Z",
   "fuente": "XML",
@@ -837,7 +837,7 @@
  },
  {
   "msgid": "1a19cf7f627ce167",
-  "pdf": "1a19cf7f627ce167__50602112600010752080300100001010000001205100036124.pdf",
+  "pdf": "facturas/50602112600010752080300100001010000001205100036124.pdf",
   "asunto": "RV: FACTURA ELECTRÓNICA",
   "fecha_correo": "2026-11-02T15:54:14Z",
   "fuente": "XML",
@@ -859,7 +859,7 @@
  },
  {
   "msgid": "1a1a22f34d4df107",
-  "pdf": "1a1a22f34d4df107__FE_50602112600310118196400400001010000029917139792371.pdf",
+  "pdf": "facturas/FE_50602112600310118196400400001010000029917139792371.pdf",
   "asunto": "RV: Factura Electrónica: 00400001010000029917, Emisor: Ferretería Palmares, S.A",
   "fecha_correo": "2026-11-03T16:12:41Z",
   "fuente": "XML",
@@ -881,7 +881,7 @@
  },
  {
   "msgid": "1a19cb0ab8ef03ba",
-  "pdf": "1a19cb0ab8ef03ba__50602112600310200722333500002010000010265100000000.pdf",
+  "pdf": "facturas/50602112600310200722333500002010000010265100000000.pdf",
   "asunto": "RV: Factura Electrónica número 10265 del 02/11/2026 emitida por CORPORACION SUPERMERCADOS UNIDOS S.R.L. para CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA",
   "fecha_correo": "2026-11-02T14:36:22Z",
   "fuente": "XML",
@@ -903,7 +903,7 @@
  },
  {
   "msgid": "1a19c6bb6d6747eb",
-  "pdf": "1a19c6bb6d6747eb__FE-50602112600310168709300100001010000090969128000000.pdf",
+  "pdf": "facturas/FE-50602112600310168709300100001010000090969128000000.pdf",
   "asunto": "RV: Envío de la venta #00100001010000090969",
   "fecha_correo": "2026-11-02T13:21:03Z",
   "fuente": "XML",
@@ -925,7 +925,7 @@
  },
  {
   "msgid": "1a19cac6c30b51a3",
-  "pdf": "1a19cac6c30b51a3__50602112600310102243500400070012000029642199999999.pdf",
+  "pdf": "facturas/50602112600310102243500400070012000029642199999999.pdf",
   "asunto": "RV: FACTURA ELECTRÓNICA:50602112600310102243500400070012000029642199999999",
   "fecha_correo": "2026-11-02T14:31:45Z",
   "fuente": "XML",
@@ -947,7 +947,7 @@
  },
  {
   "msgid": "1a19d023a4714b24",
-  "pdf": "1a19d023a4714b24__50602112600011354036000200001010000004828100015146.pdf",
+  "pdf": "facturas/50602112600011354036000200001010000004828100015146.pdf",
   "asunto": "RV: FACTURA ELECTRÓNICA",
   "fecha_correo": "2026-11-02T16:05:28Z",
   "fuente": "XML",
@@ -969,7 +969,7 @@
  },
  {
   "msgid": "1a1a263edf60467a",
-  "pdf": "1a1a263edf60467a__documento_N1123.pdf",
+  "pdf": "facturas/documento_N1123.pdf",
   "asunto": "RV: Factura No.1123 - CANAVIDA SRL",
   "fecha_correo": "2026-11-03T17:10:14Z",
   "fuente": "XML",
@@ -991,7 +991,7 @@
  },
  {
   "msgid": "1a1a26404268ff04",
-  "pdf": "1a1a26404268ff04__documento_N940.pdf",
+  "pdf": "facturas/documento_N940.pdf",
   "asunto": "RV: Factura No.940 - 3102115150 SRL",
   "fecha_correo": "2026-11-03T17:10:24Z",
   "fuente": "XML",
@@ -1013,7 +1013,7 @@
  },
  {
   "msgid": "1a1a34893e8119db",
-  "pdf": "1a1a34893e8119db__50603112600310156068000100001010000262181101234567.pdf",
+  "pdf": "facturas/50603112600310156068000100001010000262181101234567.pdf",
   "asunto": "RV: Factura Electrónica (00100001010000262181) 50603112600310156068000100001010000262181101234567",
   "fecha_correo": "2026-11-03T21:20:00Z",
   "fuente": "XML",
@@ -1035,7 +1035,7 @@
  },
  {
   "msgid": "1a1a2425f162d6cb",
-  "pdf": "1a1a2425f162d6cb__Comprobante_Electronico_50603112600310289912800100001010000000898172392381.pdf",
+  "pdf": "facturas/Comprobante_Electronico_50603112600310289912800100001010000000898172392381.pdf",
   "asunto": "RV: Factura Electrónica 00100001010000000898-CANAVIDA",
   "fecha_correo": "2026-11-03T16:33:37Z",
   "fuente": "XML",
@@ -1057,7 +1057,7 @@
  },
  {
   "msgid": "1a1a80af21d9b58e",
-  "pdf": "1a1a80af21d9b58e__FE_50604112600310118196400400001010000029998111619275.pdf",
+  "pdf": "facturas/FE_50604112600310118196400400001010000029998111619275.pdf",
   "asunto": "RV: Factura Electrónica: 00400001010000029998, Emisor: Ferretería Palmares, S.A",
   "fecha_correo": "2026-11-04T19:30:48Z",
   "fuente": "XML",
@@ -1079,7 +1079,7 @@
  },
  {
   "msgid": "1a1a80b6a5fa479c",
-  "pdf": "1a1a80b6a5fa479c__NC_50604112600310118196400400002030000000446150092378.pdf",
+  "pdf": "facturas/NC_50604112600310118196400400002030000000446150092378.pdf",
   "asunto": "RV: Nota de Crédito Electrónica: 00400002030000000446, Emisor: Ferretería Palmares, S.A",
   "fecha_correo": "2026-11-04T19:31:20Z",
   "fuente": "XML",
@@ -1101,7 +1101,7 @@
  },
  {
   "msgid": "1a1a8ffd747b3f23",
-  "pdf": "1a1a8ffd747b3f23__FE-50604112600310277241100100001010000000125143181187.pdf",
+  "pdf": "facturas/FE-50604112600310277241100100001010000000125143181187.pdf",
   "asunto": "RV: Factura Electronica Num 00100001010000000125 del Emisor: LIFE PROJECT EDUCATION SOCIEDAD DE RESPONSABILIDAD LIMITADA Notificacion#:122647135",
   "fecha_correo": "2026-11-04T23:58:19Z",
   "fuente": "XML",
@@ -1123,7 +1123,7 @@
  },
  {
   "msgid": "1a1a81d72a1faf80",
-  "pdf": "1a1a81d72a1faf80__FA50604112600310169828000100001010000124878127865041.pdf",
+  "pdf": "facturas/FA50604112600310169828000100001010000124878127865041.pdf",
   "asunto": "RV: Materiales La Costa - Comprobantes de Factura Electrónica: 00100001010000124878",
   "fecha_correo": "2026-11-04T19:51:00Z",
   "fuente": "XML",
@@ -1145,7 +1145,7 @@
  },
  {
   "msgid": "1a1acf16f6f13a3b",
-  "pdf": "1a1acf16f6f13a3b__001000820111100.pdf",
+  "pdf": "facturas/001000820111100.pdf",
   "asunto": "RV: Comprobante electrónico No. 001000820111100 - 3101622925 S.A",
   "fecha_correo": "2026-11-05T18:21:03Z",
   "fuente": "XML",
@@ -1167,7 +1167,7 @@
  },
  {
   "msgid": "1a1ad8ba709eb326",
-  "pdf": "1a1ad8ba709eb326__50605112600310156068000100001010000262456101234567.pdf",
+  "pdf": "facturas/50605112600310156068000100001010000262456101234567.pdf",
   "asunto": "RV: Factura Electrónica (00100001010000262456) 50605112600310156068000100001010000262456101234567",
   "fecha_correo": "2026-11-05T21:09:28Z",
   "fuente": "XML",
@@ -1189,7 +1189,7 @@
  },
  {
   "msgid": "1a1abfb4297a3bfd",
-  "pdf": "1a1abfb4297a3bfd__50605112600300404509901400001010000002414166757491.pdf",
+  "pdf": "facturas/50605112600300404509901400001010000002414166757491.pdf",
   "asunto": "RV: Factura electrónica 01400001010000002414",
   "fecha_correo": "2026-11-05T13:52:08Z",
   "fuente": "XML",
@@ -1211,7 +1211,7 @@
  },
  {
   "msgid": "1a1b2147a1cad4cc",
-  "pdf": "1a1b2147a1cad4cc__50606112600300406170900100002010000422315106112615.pdf",
+  "pdf": "facturas/50606112600300406170900100002010000422315106112615.pdf",
   "asunto": "RV: Factura electrónica COOPEMADEREROS S.R.L 00100002010000422315",
   "fecha_correo": "2026-11-06T18:17:24Z",
   "fuente": "XML",
@@ -1233,7 +1233,7 @@
  },
  {
   "msgid": "1a1b17c1174d4601",
-  "pdf": "1a1b17c1174d4601__50606112600310153367000200001010000327292100000000.pdf",
+  "pdf": "facturas/50606112600310153367000200001010000327292100000000.pdf",
   "asunto": "RV: Comprobante Electr?nico",
   "fecha_correo": "2026-11-06T15:30:56Z",
   "fuente": "XML",
@@ -1255,7 +1255,7 @@
  },
  {
   "msgid": "1a1b1380debace0d",
-  "pdf": "1a1b1380debace0d__50606112600300404509901400001010000002416171716596.pdf",
+  "pdf": "facturas/50606112600300404509901400001010000002416171716596.pdf",
   "asunto": "RV: Factura electrónica 01400001010000002416",
   "fecha_correo": "2026-11-06T14:16:38Z",
   "fuente": "XML",
@@ -1277,7 +1277,7 @@
  },
  {
   "msgid": "1a1b25ab8ff6c965",
-  "pdf": "1a1b25ab8ff6c965__003101289929-FC-01701708010000009081.PDF",
+  "pdf": "facturas/003101289929-FC-01701708010000009081.PDF",
   "asunto": "RV: Documento Electrónico 01701708010000009081-CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA",
   "fecha_correo": "2026-11-06T19:34:08Z",
   "fuente": "XML",
@@ -1299,7 +1299,7 @@
  },
  {
   "msgid": "1a1b30a19f253538",
-  "pdf": "1a1b30a19f253538__50606112600300404509903500002010000008858120647059.pdf",
+  "pdf": "facturas/50606112600300404509903500002010000008858120647059.pdf",
   "asunto": "RV: Factura electrónica 03500002010000008858",
   "fecha_correo": "2026-11-06T22:45:42Z",
   "fuente": "XML",
@@ -1321,7 +1321,7 @@
  },
  {
   "msgid": "1a1b4d6e0651d77d",
-  "pdf": "1a1b4d6e0651d77d__50606112600310200722329300006010000026505300000000.pdf",
+  "pdf": "facturas/50606112600310200722329300006010000026505300000000.pdf",
   "asunto": "RV: Factura Electrónica número 26505 del 06/11/2026 emitida por CORPORACION SUPERMERCADOS UNIDOS S.R.L. para CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA",
   "fecha_correo": "2026-11-07T07:08:57Z",
   "fuente": "XML",
@@ -1343,7 +1343,7 @@
  },
  {
   "msgid": "1a1b4f308879e70a",
-  "pdf": "1a1b4f308879e70a__50606112600310200722329300006010000026506100000000.pdf",
+  "pdf": "facturas/50606112600310200722329300006010000026506100000000.pdf",
   "asunto": "RV: Factura Electrónica número 26506 del 06/11/2026 emitida por CORPORACION SUPERMERCADOS UNIDOS S.R.L. para CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA",
   "fecha_correo": "2026-11-07T07:39:42Z",
   "fuente": "XML",
@@ -1365,7 +1365,7 @@
  },
  {
   "msgid": "1a1b6f8b52efe731",
-  "pdf": "1a1b6f8b52efe731__50607112600310156068000100001010000262737101234567.pdf",
+  "pdf": "facturas/50607112600310156068000100001010000262737101234567.pdf",
   "asunto": "RV: Factura Electrónica (00100001010000262737) 50607112600310156068000100001010000262737101234567",
   "fecha_correo": "2026-11-07T17:05:10Z",
   "fuente": "XML",
@@ -1387,7 +1387,7 @@
  },
  {
   "msgid": "1a1b4e18b4ff92a4",
-  "pdf": "1a1b4e18b4ff92a4__Factura Electronica No 00100031010000709532.pdf",
+  "pdf": "facturas/Factura Electronica No 00100031010000709532.pdf",
   "asunto": "RV: Factura Electronica No 00100031010000709532",
   "fecha_correo": "2026-11-07T07:20:38Z",
   "fuente": "XML",
@@ -1409,7 +1409,7 @@
  },
  {
   "msgid": "1a1c651912c24d39",
-  "pdf": "1a1c651912c24d39__50609112600310156068000100001010000262958301234567.pdf",
+  "pdf": "facturas/50609112600310156068000100001010000262958301234567.pdf",
   "asunto": "RV: Factura Electrónica (00100001010000262958) 50609112600310156068000100001010000262958301234567",
   "fecha_correo": "2026-11-10T16:36:32Z",
   "fuente": "XML",
@@ -1431,7 +1431,7 @@
  },
  {
   "msgid": "1a1c652feee9c04f",
-  "pdf": "1a1c652feee9c04f__50609112600310156068000100001010000263038301234567.pdf",
+  "pdf": "facturas/50609112600310156068000100001010000263038301234567.pdf",
   "asunto": "RV: Factura Electrónica (00100001010000263038) 50609112600310156068000100001010000263038301234567",
   "fecha_correo": "2026-11-10T16:38:03Z",
   "fuente": "XML",
@@ -1453,7 +1453,7 @@
  },
  {
   "msgid": "1a1c0ac4ccf0bc25",
-  "pdf": "1a1c0ac4ccf0bc25__50609112600310147633904400002010000148887199999999.pdf",
+  "pdf": "facturas/50609112600310147633904400002010000148887199999999.pdf",
   "asunto": "RV: 04400002010000148887",
   "fecha_correo": "2026-11-09T14:17:56Z",
   "fuente": "XML",
@@ -1475,7 +1475,7 @@
  },
  {
   "msgid": "1a1c1719d07c243d",
-  "pdf": "1a1c1719d07c243d__50609112600010752080300100001010000001219100036124.pdf",
+  "pdf": "facturas/50609112600010752080300100001010000001219100036124.pdf",
   "asunto": "RV: FACTURA ELECTRÓNICA",
   "fecha_correo": "2026-11-09T17:53:27Z",
   "fuente": "XML",
@@ -1497,7 +1497,7 @@
  },
  {
   "msgid": "1a1c0bd0564c4c8d",
-  "pdf": "1a1c0bd0564c4c8d__50609112600310200722333500002010000010332100000000.pdf",
+  "pdf": "facturas/50609112600310200722333500002010000010332100000000.pdf",
   "asunto": "RV: Factura Electrónica número 10332 del 09/11/2026 emitida por CORPORACION SUPERMERCADOS UNIDOS S.R.L. para CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA",
   "fecha_correo": "2026-11-09T14:36:09Z",
   "fuente": "XML",
@@ -1519,7 +1519,7 @@
  },
  {
   "msgid": "1a1c26ee1d47352d",
-  "pdf": "1a1c26ee1d47352d__50609112600310292668100100001010000003204100040294.pdf",
+  "pdf": "facturas/50609112600310292668100100001010000003204100040294.pdf",
   "asunto": "RV: FACTURA ELECTRÓNICA",
   "fecha_correo": "2026-11-09T22:30:04Z",
   "fuente": "XML",
@@ -1541,7 +1541,7 @@
  },
  {
   "msgid": "1a1dc57ce5a68bc9",
-  "pdf": "1a1dc57ce5a68bc9__50610112600400004213900290094010107507526101115887.pdf",
+  "pdf": "facturas/50610112600400004213900290094010107507526101115887.pdf",
   "asunto": "RV: Factura Tel: 8756-2911 - OCTUBRE 2026",
   "fecha_correo": "2026-11-14T23:15:00Z",
   "fuente": "XML",
@@ -1563,7 +1563,7 @@
  },
  {
   "msgid": "1a1cb523d322f51f",
-  "pdf": "1a1cb523d322f51f__000110690289-FE-00100001010000020845.pdf",
+  "pdf": "facturas/000110690289-FE-00100001010000020845.pdf",
   "asunto": "RV: Factura Electrónica N° 00100001010000020845 a nombre de CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA",
   "fecha_correo": "2026-11-11T15:55:23Z",
   "fuente": "XML",
@@ -1585,7 +1585,7 @@
  },
  {
   "msgid": "1a1cb4c118d832bd",
-  "pdf": "1a1cb4c118d832bd__50611112600310156068000100001010000263252101234567.pdf",
+  "pdf": "facturas/50611112600310156068000100001010000263252101234567.pdf",
   "asunto": "RV: Factura Electrónica (00100001010000263252) 50611112600310156068000100001010000263252101234567",
   "fecha_correo": "2026-11-11T15:48:38Z",
   "fuente": "XML",
@@ -1607,7 +1607,7 @@
  },
  {
   "msgid": "1a1cb6cd22d2d1a5",
-  "pdf": "1a1cb6cd22d2d1a5__50611112600310147633904400002010000148952199999999.pdf",
+  "pdf": "facturas/50611112600310147633904400002010000148952199999999.pdf",
   "asunto": "RV: 04400002010000148952",
   "fecha_correo": "2026-11-11T16:24:27Z",
   "fuente": "XML",
@@ -1629,7 +1629,7 @@
  },
  {
   "msgid": "1a1cb5f2b944fc64",
-  "pdf": "1a1cb5f2b944fc64__50611112600310153367000200003010000278347100000000.pdf",
+  "pdf": "facturas/50611112600310153367000200003010000278347100000000.pdf",
   "asunto": "RV: Comprobante Electr?nico",
   "fecha_correo": "2026-11-11T16:09:29Z",
   "fuente": "XML",
@@ -1651,7 +1651,7 @@
  },
  {
   "msgid": "1a1cb6621879a776",
-  "pdf": "1a1cb6621879a776__50611112600310153367000200001030000014235100000000.pdf",
+  "pdf": "facturas/50611112600310153367000200001030000014235100000000.pdf",
   "asunto": "RV: Comprobante Electr?nico",
   "fecha_correo": "2026-11-11T16:17:08Z",
   "fuente": "XML",
@@ -1673,7 +1673,7 @@
  },
  {
   "msgid": "1a1cb681f10d46af",
-  "pdf": "1a1cb681f10d46af__50611112600310153367000200003010000278351100000000.pdf",
+  "pdf": "facturas/50611112600310153367000200003010000278351100000000.pdf",
   "asunto": "RV: Comprobante Electr?nico",
   "fecha_correo": "2026-11-11T16:19:17Z",
   "fuente": "XML",
@@ -1695,7 +1695,7 @@
  },
  {
   "msgid": "1a1cbbc3f35607e4",
-  "pdf": "1a1cbbc3f35607e4__FA50611112600310169828000100001010000125196127865041.pdf",
+  "pdf": "facturas/FA50611112600310169828000100001010000125196127865041.pdf",
   "asunto": "RV: Materiales La Costa - Comprobantes de Factura Electrónica: 00100001010000125196",
   "fecha_correo": "2026-11-11T17:51:09Z",
   "fuente": "XML",
@@ -1717,7 +1717,7 @@
  },
  {
   "msgid": "1a1cc254b965dbc6",
-  "pdf": "1a1cc254b965dbc6__FE-50611112600310290739500100001010000000180185544087.pdf",
+  "pdf": "facturas/FE-50611112600310290739500100001010000000180185544087.pdf",
   "asunto": "RV: Factura Electronica Num 00100001010000000180 del Emisor: 3102907395 SRL Notificacion#:123301120",
   "fecha_correo": "2026-11-11T19:45:53Z",
   "fuente": "XML",
@@ -1739,7 +1739,7 @@
  },
  {
   "msgid": "1a1cb827ecdb33d6",
-  "pdf": "1a1cb827ecdb33d6__50611112600300404509901600002010000151817120936844.pdf",
+  "pdf": "facturas/50611112600300404509901600002010000151817120936844.pdf",
   "asunto": "RV: Factura electrónica 01600002010000151817",
   "fecha_correo": "2026-11-11T16:48:08Z",
   "fuente": "XML",
@@ -1761,7 +1761,7 @@
  },
  {
   "msgid": "1a1cb7d4dba10bd1",
-  "pdf": "1a1cb7d4dba10bd1__50611112600310102243500400027011000026995199999999.pdf",
+  "pdf": "facturas/50611112600310102243500400027011000026995199999999.pdf",
   "asunto": "RV: FACTURA ELECTRÓNICA:50611112600310102243500400027011000026995199999999",
   "fecha_correo": "2026-11-11T16:42:25Z",
   "fuente": "XML",
@@ -1783,7 +1783,7 @@
  },
  {
   "msgid": "1a1d580d1bd4aaa2",
-  "pdf": "1a1d580d1bd4aaa2__50612112600310147633904400002010000148992199999999.pdf",
+  "pdf": "facturas/50612112600310147633904400002010000148992199999999.pdf",
   "asunto": "RV: 04400002010000148992",
   "fecha_correo": "2026-11-13T15:22:28Z",
   "fuente": "XML",
@@ -1805,7 +1805,7 @@
  },
  {
   "msgid": "1a1d338fd1d65d44",
-  "pdf": "1a1d338fd1d65d44__SiReTT_eFAC_50612112600011385020300100001010000001735100021207.pdf",
+  "pdf": "facturas/SiReTT_eFAC_50612112600011385020300100001010000001735100021207.pdf",
   "asunto": "RV: SiReTT_eFAC_50612112600011385020300100001010000001735100021207",
   "fecha_correo": "2026-11-13T04:41:26Z",
   "fuente": "XML",
@@ -1827,7 +1827,7 @@
  },
  {
   "msgid": "1a1dc02b2fb46baa",
-  "pdf": "1a1dc02b2fb46baa__FE_50613112600310118196400400001010000030347160570979.pdf",
+  "pdf": "facturas/FE_50613112600310118196400400001010000030347160570979.pdf",
   "asunto": "RV: Factura Electrónica: 00400001010000030347, Emisor: Ferretería Palmares, S.A",
   "fecha_correo": "2026-11-14T21:42:03Z",
   "fuente": "XML",
@@ -1849,7 +1849,7 @@
  },
  {
   "msgid": "1a1d7a4aa8487368",
-  "pdf": "1a1d7a4aa8487368__MFS_50613112600310176064500100002010000003436196555232.pdf",
+  "pdf": "facturas/MFS_50613112600310176064500100002010000003436196555232.pdf",
   "asunto": "RV: Documento Electrónico 50613112600310176064500100002010000003436196555232",
   "fecha_correo": "2026-11-14T01:20:52Z",
   "fuente": "XML",
@@ -1871,7 +1871,7 @@
  },
  {
   "msgid": "1a1db28355c90d08",
-  "pdf": "1a1db28355c90d08__FA00100001010000151308.pdf",
+  "pdf": "facturas/FA00100001010000151308.pdf",
   "asunto": "RV: Facturas Electronicas Los Andes",
   "fecha_correo": "2026-11-14T17:43:18Z",
   "fuente": "XML",
@@ -1893,7 +1893,7 @@
  },
  {
   "msgid": "1a1dc49d64bceeb9",
-  "pdf": "1a1dc49d64bceeb9__FE-50614112600310127572800100001010000002050193712086.pdf",
+  "pdf": "facturas/FE-50614112600310127572800100001010000002050193712086.pdf",
   "asunto": "RV: Factura Electronica Num 00100001010000002050 del Emisor: Motochopper s.a. Notificacion#:123573714",
   "fecha_correo": "2026-11-14T22:59:43Z",
   "fuente": "XML",
@@ -1915,7 +1915,7 @@
  },
  {
   "msgid": "1a1d9d1789711780",
-  "pdf": "1a1d9d1789711780__Factura Electronica No 00100100010000033049.pdf",
+  "pdf": "facturas/Factura Electronica No 00100100010000033049.pdf",
   "asunto": "RV: Factura Electronica No 00100100010000033049",
   "fecha_correo": "2026-11-14T11:29:02Z",
   "fuente": "XML",
@@ -1937,7 +1937,7 @@
  },
  {
   "msgid": "1a1dd0b4a7b9b998",
-  "pdf": "1a1dd0b4a7b9b998__Factura Electronica No 00100100010000033148.pdf",
+  "pdf": "facturas/Factura Electronica No 00100100010000033148.pdf",
   "asunto": "RV: Factura Electronica No 00100100010000033148",
   "fecha_correo": "2026-11-15T02:30:57Z",
   "fuente": "XML",
@@ -1959,7 +1959,7 @@
  },
  {
   "msgid": "1a1e14d936ab334f",
-  "pdf": "1a1e14d936ab334f__50615112600310156068000100001010000263956101234567.pdf",
+  "pdf": "facturas/50615112600310156068000100001010000263956101234567.pdf",
   "asunto": "RV: Factura Electrónica (00100001010000263956) 50615112600310156068000100001010000263956101234567",
   "fecha_correo": "2026-11-15T22:21:56Z",
   "fuente": "XML",
@@ -1981,7 +1981,7 @@
  },
  {
   "msgid": "1a1e4b8756e51189",
-  "pdf": "1a1e4b8756e51189__50616112600310156068000100001010000264002101234567.pdf",
+  "pdf": "facturas/50616112600310156068000100001010000264002101234567.pdf",
   "asunto": "RV: Factura Electrónica (00100001010000264002) 50616112600310156068000100001010000264002101234567",
   "fecha_correo": "2026-11-16T14:17:32Z",
   "fuente": "XML",
@@ -2003,7 +2003,7 @@
  },
  {
   "msgid": "1a1e4b94de943fb2",
-  "pdf": "1a1e4b94de943fb2__50616112600310147633904400002010000149041199999999.pdf",
+  "pdf": "facturas/50616112600310147633904400002010000149041199999999.pdf",
   "asunto": "RV: 04400002010000149041",
   "fecha_correo": "2026-11-16T14:18:29Z",
   "fuente": "XML",
@@ -2025,7 +2025,7 @@
  },
  {
   "msgid": "1a1e541d76d086c2",
-  "pdf": "1a1e541d76d086c2__50616112600310147633904400002010000149049199999999.pdf",
+  "pdf": "facturas/50616112600310147633904400002010000149049199999999.pdf",
   "asunto": "RV: 04400002010000149049",
   "fecha_correo": "2026-11-16T16:47:35Z",
   "fuente": "XML",
@@ -2047,7 +2047,7 @@
  },
  {
   "msgid": "1a1e683aecd58d79",
-  "pdf": "1a1e683aecd58d79__50616112600010752080300100001010000001232100036124.pdf",
+  "pdf": "facturas/50616112600010752080300100001010000001232100036124.pdf",
   "asunto": "RV: FACTURA ELECTRÓNICA",
   "fecha_correo": "2026-11-16T22:39:08Z",
   "fuente": "XML",
@@ -2069,7 +2069,7 @@
  },
  {
   "msgid": "1a1eb397b465a531",
-  "pdf": "1a1eb397b465a531__FE_50616112600310118196400400001010000030398167451479.pdf",
+  "pdf": "facturas/FE_50616112600310118196400400001010000030398167451479.pdf",
   "asunto": "RV: Factura Electrónica: 00400001010000030398, Emisor: Ferretería Palmares, S.A",
   "fecha_correo": "2026-11-17T20:36:10Z",
   "fuente": "XML",
@@ -2091,7 +2091,7 @@
  },
  {
   "msgid": "1a1e4f4d5c82cc05",
-  "pdf": "1a1e4f4d5c82cc05__Comprobante_Electronico_50616112600011556099200100001010000011911106259205.pdf",
+  "pdf": "facturas/Comprobante_Electronico_50616112600011556099200100001010000011911106259205.pdf",
   "asunto": "RV: Factura Electrónica 00100001010000011911-CANAVIDA S.R.L- Mensaje de Respuesta: ACEPTADO",
   "fecha_correo": "2026-11-16T15:23:29Z",
   "fuente": "XML",
@@ -2113,7 +2113,7 @@
  },
  {
   "msgid": "1a1e4a4692538f12",
-  "pdf": "1a1e4a4692538f12__50616112600310200722333500001010000013691100000000.pdf",
+  "pdf": "facturas/50616112600310200722333500001010000013691100000000.pdf",
   "asunto": "RV: Factura Electrónica número 13691 del 16/11/2026 emitida por CORPORACION SUPERMERCADOS UNIDOS S.R.L. para CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA",
   "fecha_correo": "2026-11-16T13:55:38Z",
   "fuente": "XML",
@@ -2135,7 +2135,7 @@
  },
  {
   "msgid": "1a1e6602d3794b17",
-  "pdf": "1a1e6602d3794b17__50616112600310292668100100001010000003250100040294.pdf",
+  "pdf": "facturas/50616112600310292668100100001010000003250100040294.pdf",
   "asunto": "RV: FACTURA ELECTRÓNICA",
   "fecha_correo": "2026-11-16T22:00:21Z",
   "fuente": "XML",
@@ -2157,7 +2157,7 @@
  },
  {
   "msgid": "1a1eaaaae997658a",
-  "pdf": "1a1eaaaae997658a__documento_N1124.pdf",
+  "pdf": "facturas/documento_N1124.pdf",
   "asunto": "RV: Factura No.1124 - CANAVIDA SRL",
   "fecha_correo": "2026-11-17T18:00:12Z",
   "fuente": "XML",
@@ -2179,7 +2179,7 @@
  },
  {
   "msgid": "1a1e8abd69235f01",
-  "pdf": "1a1e8abd69235f01__Factura_45341_de_CRC_ACCOUNTING_GROUP_SRL.pdf",
+  "pdf": "facturas/Factura_45341_de_CRC_ACCOUNTING_GROUP_SRL.pdf",
   "asunto": "RV: Pre-Factura 45341 de CRC ACCOUNTING GROUP SRL - [Nombre]",
   "fecha_correo": "2026-11-17T08:42:14Z",
   "fuente": "PDF",
@@ -2201,7 +2201,7 @@
  },
  {
   "msgid": "1a1ea1e94a68f257",
-  "pdf": "1a1ea1e94a68f257__50617112600310147633904400001010000303565199999999.pdf",
+  "pdf": "facturas/50617112600310147633904400001010000303565199999999.pdf",
   "asunto": "RV: 04400001010000303565",
   "fecha_correo": "2026-11-17T15:27:11Z",
   "fuente": "XML",
@@ -2223,7 +2223,7 @@
  },
  {
   "msgid": "1a1ea35cf57e93e4",
-  "pdf": "1a1ea35cf57e93e4__FE_50617112600310118196400400001010000030446163707489.pdf",
+  "pdf": "facturas/FE_50617112600310118196400400001010000030446163707489.pdf",
   "asunto": "RV: Factura Electrónica: 00400001010000030446, Emisor: Ferretería Palmares, S.A",
   "fecha_correo": "2026-11-17T15:52:33Z",
   "fuente": "XML",
@@ -2245,7 +2245,7 @@
  },
  {
   "msgid": "1a1eb1d7d308c045",
-  "pdf": "1a1eb1d7d308c045__FE_50617112600310118196400400002010000003958167331890.pdf",
+  "pdf": "facturas/FE_50617112600310118196400400002010000003958167331890.pdf",
   "asunto": "RV: Factura Electrónica: 00400002010000003958, Emisor: Ferretería Palmares, S.A",
   "fecha_correo": "2026-11-17T20:05:37Z",
   "fuente": "XML",
@@ -2267,7 +2267,7 @@
  },
  {
   "msgid": "1a1ebf7d3b912859",
-  "pdf": "1a1ebf7d3b912859__Factura # 00100001010000002607.pdf",
+  "pdf": "facturas/Factura # 00100001010000002607.pdf",
   "asunto": "RV: Documento Electrónico",
   "fecha_correo": "2026-11-18T00:04:05Z",
   "fuente": "XML",
@@ -2289,7 +2289,7 @@
  },
  {
   "msgid": "1a1f02937c05ee23",
-  "pdf": "1a1f02937c05ee23__Dynamic Pricing Invoice.pdf",
+  "pdf": "facturas/Dynamic Pricing Invoice.pdf",
   "asunto": "RV: PriceLabs - Your recurring payment for Dynamic Pricing was successful",
   "fecha_correo": "2026-11-18T19:36:32Z",
   "fuente": "PDF",
@@ -2311,7 +2311,7 @@
  },
  {
   "msgid": "1a1f5e58617abf81",
-  "pdf": "1a1f5e58617abf81__documento_N1125.pdf",
+  "pdf": "facturas/documento_N1125.pdf",
   "asunto": "RV: Factura No.1125 - CR CANAVIDA RENTALS SRL",
   "fecha_correo": "2026-11-19T22:20:18Z",
   "fuente": "XML",
@@ -2333,7 +2333,7 @@
  },
  {
   "msgid": "1a1f6469a7a6c943",
-  "pdf": "1a1f6469a7a6c943__50619112600310156068000100001010000264629101234567.pdf",
+  "pdf": "facturas/50619112600310156068000100001010000264629101234567.pdf",
   "asunto": "RV: Factura Electrónica (00100001010000264629) 50619112600310156068000100001010000264629101234567",
   "fecha_correo": "2026-11-20T00:06:21Z",
   "fuente": "XML",
@@ -2355,7 +2355,7 @@
  },
  {
   "msgid": "1a1f4f2609141ab3",
-  "pdf": "1a1f4f2609141ab3__Factura # 00100001010000004835.pdf",
+  "pdf": "facturas/Factura # 00100001010000004835.pdf",
   "asunto": "RV: Documento Electrónico",
   "fecha_correo": "2026-11-19T17:54:44Z",
   "fuente": "XML",
@@ -2377,7 +2377,7 @@
  },
  {
   "msgid": "1a1f4d93fa8f641a",
-  "pdf": "1a1f4d93fa8f641a__ATV-Comprobante-Electrónico-50619112600310290051400100001010000000601175308130.pdf",
+  "pdf": "facturas/ATV-Comprobante-Electrónico-50619112600310290051400100001010000000601175308130.pdf",
   "asunto": "RV: Documentos Hacienda (Factura) de UVITA URGENT CARE - CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA",
   "fecha_correo": "2026-11-19T17:27:17Z",
   "fuente": "XML",
@@ -2399,7 +2399,7 @@
  },
  {
   "msgid": "1a1f55754b14f86a",
-  "pdf": "1a1f55754b14f86a__Factura_45527_de_CRC_ACCOUNTING_GROUP_SRL.pdf",
+  "pdf": "facturas/Factura_45527_de_CRC_ACCOUNTING_GROUP_SRL.pdf",
   "asunto": "RV: Pre-Factura 45527 de CRC ACCOUNTING GROUP SRL - [Nombre]",
   "fecha_correo": "2026-11-19T19:45:00Z",
   "fuente": "PDF",
@@ -2421,7 +2421,7 @@
  },
  {
   "msgid": "1a204592e6036a34",
-  "pdf": "1a204592e6036a34__FE_50619112600310118196400400001010000030531162742453.pdf",
+  "pdf": "facturas/FE_50619112600310118196400400001010000030531162742453.pdf",
   "asunto": "RV: Factura Electrónica: 00400001010000030531, Emisor: Ferretería Palmares, S.A",
   "fecha_correo": "2026-11-22T17:41:19Z",
   "fuente": "XML",
@@ -2443,7 +2443,7 @@
  },
  {
   "msgid": "1a200a9eda064e6d",
-  "pdf": "1a200a9eda064e6d__50619112600400004213900290094010107604972118308093.pdf",
+  "pdf": "facturas/50619112600400004213900290094010107604972118308093.pdf",
   "asunto": "RV: Factura Tel: 8635-2262 - OCTUBRE 2026",
   "fecha_correo": "2026-11-22T00:31:03Z",
   "fuente": "XML",
@@ -2465,7 +2465,7 @@
  },
  {
   "msgid": "1a200a9eed7c1d53",
-  "pdf": "1a200a9eed7c1d53__50619112600400004213900290094010107604249169909972.pdf",
+  "pdf": "facturas/50619112600400004213900290094010107604249169909972.pdf",
   "asunto": "RV: Factura Tel: 8463-2201 - OCTUBRE 2026",
   "fecha_correo": "2026-11-22T00:31:02Z",
   "fuente": "XML",
@@ -2487,7 +2487,7 @@
  },
  {
   "msgid": "1a200a9f0b3b903b",
-  "pdf": "1a200a9f0b3b903b__50619112600400004213900290094010107594368101818492.pdf",
+  "pdf": "facturas/50619112600400004213900290094010107594368101818492.pdf",
   "asunto": "RV: Factura Tel: 8794-2201 - OCTUBRE 2026",
   "fecha_correo": "2026-11-22T00:31:05Z",
   "fuente": "XML",
@@ -2509,7 +2509,7 @@
  },
  {
   "msgid": "1a200aa194ccfea1",
-  "pdf": "1a200aa194ccfea1__50619112600400004213900290094010107604155193942083.pdf",
+  "pdf": "facturas/50619112600400004213900290094010107604155193942083.pdf",
   "asunto": "RV: Factura Tel: 8585-2262 - OCTUBRE 2026",
   "fecha_correo": "2026-11-22T00:31:14Z",
   "fuente": "XML",
@@ -2531,7 +2531,7 @@
  },
  {
   "msgid": "1a200aa23c7111e5",
-  "pdf": "1a200aa23c7111e5__50619112600400004213900290094010107604446101767406.pdf",
+  "pdf": "facturas/50619112600400004213900290094010107604446101767406.pdf",
   "asunto": "RV: Factura Tel: 8743-0910 - OCTUBRE 2026",
   "fecha_correo": "2026-11-22T00:31:17Z",
   "fuente": "XML",
@@ -2553,7 +2553,7 @@
  },
  {
   "msgid": "1a1f4e313cd591b2",
-  "pdf": "1a1f4e313cd591b2__50619112600310160712610000001010000018352171912132.pdf",
+  "pdf": "facturas/50619112600310160712610000001010000018352171912132.pdf",
   "asunto": "RV: Comprobante electrónico N°. 50619112600310160712610000001010000018352171912132",
   "fecha_correo": "2026-11-19T17:38:00Z",
   "fuente": "XML",
@@ -2575,7 +2575,7 @@
  },
  {
   "msgid": "1a1fa8a8d15f1f35",
-  "pdf": "1a1fa8a8d15f1f35__FE-50620112600011262001500100001010000000860119581016.pdf",
+  "pdf": "facturas/FE-50620112600011262001500100001010000000860119581016.pdf",
   "asunto": "RV: Factura Electronica Num 00100001010000000860 del Emisor: LUIS ANTONIO ARIAS LOPEZ Notificacion#:124104146",
   "fecha_correo": "2026-11-20T19:59:02Z",
   "fuente": "XML",
@@ -2597,7 +2597,7 @@
  },
  {
   "msgid": "1a1fad55f8765e23",
-  "pdf": "1a1fad55f8765e23__FE-50620112600310290739500100001010000000184193750408.pdf",
+  "pdf": "facturas/FE-50620112600310290739500100001010000000184193750408.pdf",
   "asunto": "RV: Factura Electronica Num 00100001010000000184 del Emisor: 3102907395 SRL Notificacion#:124115855",
   "fecha_correo": "2026-11-20T21:20:46Z",
   "fuente": "XML",
@@ -2619,7 +2619,7 @@
  },
  {
   "msgid": "1a1fbb1313b7910c",
-  "pdf": "1a1fbb1313b7910c__50620112600310274744200100090010000091012109512219.pdf",
+  "pdf": "facturas/50620112600310274744200100090010000091012109512219.pdf",
   "asunto": "RV: Factura electronica N° 00100090010000091012",
   "fecha_correo": "2026-11-21T01:20:51Z",
   "fuente": "XML",
@@ -2641,7 +2641,7 @@
  },
  {
   "msgid": "1a1fe69ef3aa33ef",
-  "pdf": "1a1fe69ef3aa33ef__50621112600310156068000100001010000264838101234567.pdf",
+  "pdf": "facturas/50621112600310156068000100001010000264838101234567.pdf",
   "asunto": "RV: Factura Electrónica (00100001010000264838) 50621112600310156068000100001010000264838101234567",
   "fecha_correo": "2026-11-21T14:01:54Z",
   "fuente": "XML",
@@ -2663,7 +2663,7 @@
  },
  {
   "msgid": "1a1fed0cc2840534",
-  "pdf": "1a1fed0cc2840534__Invoice-3B8EE55B-0048.pdf",
+  "pdf": "facturas/Invoice-3B8EE55B-0048.pdf",
   "asunto": "RV: Your receipt from Quo #2901-5806",
   "fecha_correo": "2026-11-21T15:54:15Z",
   "fuente": "PDF",
@@ -2685,7 +2685,7 @@
  },
  {
   "msgid": "1a1ffd1b02faa0eb",
-  "pdf": "1a1ffd1b02faa0eb__50621112600300404509903500002010000010189121153551.pdf",
+  "pdf": "facturas/50621112600300404509903500002010000010189121153551.pdf",
   "asunto": "RV: Factura electrónica 03500002010000010189",
   "fecha_correo": "2026-11-21T20:34:50Z",
   "fuente": "XML",
@@ -2707,7 +2707,7 @@
  },
  {
   "msgid": "1a2050df4c29cc0c",
-  "pdf": "1a2050df4c29cc0c__50622112600310156068000100001010000265067101234567.pdf",
+  "pdf": "facturas/50622112600310156068000100001010000265067101234567.pdf",
   "asunto": "RV: Factura Electrónica (00100001010000265067) 50622112600310156068000100001010000265067101234567",
   "fecha_correo": "2026-11-22T20:58:47Z",
   "fuente": "XML",
@@ -2729,7 +2729,7 @@
  },
  {
   "msgid": "1a20f2da6b61344b",
-  "pdf": "1a20f2da6b61344b__50622112600310275409100200001010000000611100020264.pdf",
+  "pdf": "facturas/50622112600310275409100200001010000000611100020264.pdf",
   "asunto": "RV: Comprobante Electrónico N°. 00200001010000000611 (EL BURRITO DE BELEN SRL ) - Aceptado por el Ministerio de Hacienda.",
   "fecha_correo": "2026-11-24T20:09:36Z",
   "fuente": "XML",
@@ -2751,7 +2751,7 @@
  },
  {
   "msgid": "1a208cdfada1470c",
-  "pdf": "1a208cdfada1470c__50623112600310156068000100001010000265132101234567.pdf",
+  "pdf": "facturas/50623112600310156068000100001010000265132101234567.pdf",
   "asunto": "RV: Factura Electrónica (00100001010000265132) 50623112600310156068000100001010000265132101234567",
   "fecha_correo": "2026-11-23T14:27:23Z",
   "fuente": "XML",
@@ -2773,7 +2773,7 @@
  },
  {
   "msgid": "1a20a4654df1290e",
-  "pdf": "1a20a4654df1290e__FE_50623112600310118196400400002010000004003129331372.pdf",
+  "pdf": "facturas/FE_50623112600310118196400400002010000004003129331372.pdf",
   "asunto": "RV: Factura Electrónica: 00400002010000004003, Emisor: Ferretería Palmares, S.A",
   "fecha_correo": "2026-11-23T21:18:27Z",
   "fuente": "XML",
@@ -2795,7 +2795,7 @@
  },
  {
   "msgid": "1a20f544f3dc61c1",
-  "pdf": "1a20f544f3dc61c1__50624112600310156068000100001010000265375101234567.pdf",
+  "pdf": "facturas/50624112600310156068000100001010000265375101234567.pdf",
   "asunto": "RV: Factura Electrónica (00100001010000265375) 50624112600310156068000100001010000265375101234567",
   "fecha_correo": "2026-11-24T20:51:49Z",
   "fuente": "XML",
@@ -2817,7 +2817,7 @@
  },
  {
   "msgid": "1a22488e28dba2b4",
-  "pdf": "1a22488e28dba2b4__Factura_00100001010000004862.pdf",
+  "pdf": "facturas/Factura_00100001010000004862.pdf",
   "asunto": "RV: Documento Electrónico",
   "fecha_correo": "2026-11-29T00:00:00Z",
   "fuente": "XML",
@@ -2839,7 +2839,7 @@
  },
  {
   "msgid": "1a20f71e52b17574",
-  "pdf": "1a20f71e52b17574__FE_00300001010000000607.pdf",
+  "pdf": "facturas/FE_00300001010000000607.pdf",
   "asunto": "RV: FACTURA ELECTRÓNICA #00300001010000000607 - MOTO REPUESTOS RAMIREZ UVITA",
   "fecha_correo": "2026-11-24T21:24:08Z",
   "fuente": "XML",
@@ -2861,7 +2861,7 @@
  },
  {
   "msgid": "1a20f3eb1bf8ce3b",
-  "pdf": "1a20f3eb1bf8ce3b__50624112600310200722333500001010000013830100000000.pdf",
+  "pdf": "facturas/50624112600310200722333500001010000013830100000000.pdf",
   "asunto": "RV: Factura Electrónica número 13830 del 24/11/2026 emitida por CORPORACION SUPERMERCADOS UNIDOS S.R.L. para CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA",
   "fecha_correo": "2026-11-24T20:28:12Z",
   "fuente": "XML",
@@ -2883,7 +2883,7 @@
  },
  {
   "msgid": "1a21459fa9bd5fe1",
-  "pdf": "1a21459fa9bd5fe1__001000820111223.pdf",
+  "pdf": "facturas/001000820111223.pdf",
   "asunto": "RV: Comprobante electrónico No. 001000820111223 - 3101622925 S.A",
   "fecha_correo": "2026-11-25T20:16:09Z",
   "fuente": "XML",
@@ -2905,7 +2905,7 @@
  },
  {
   "msgid": "1a2149eb9503efb0",
-  "pdf": "1a2149eb9503efb0__50625112600310156068000100001010000265551101234567.pdf",
+  "pdf": "facturas/50625112600310156068000100001010000265551101234567.pdf",
   "asunto": "RV: Factura Electrónica (00100001010000265551) 50625112600310156068000100001010000265551101234567",
   "fecha_correo": "2026-11-25T21:31:12Z",
   "fuente": "XML",
@@ -2927,7 +2927,7 @@
  },
  {
   "msgid": "1a21455eae1992af",
-  "pdf": "1a21455eae1992af__50625112600010752080300100001010000001244100036124.pdf",
+  "pdf": "facturas/50625112600010752080300100001010000001244100036124.pdf",
   "asunto": "RV: FACTURA ELECTRÓNICA",
   "fecha_correo": "2026-11-25T20:11:40Z",
   "fuente": "XML",
@@ -2949,7 +2949,7 @@
  },
  {
   "msgid": "1a2158a267b58165",
-  "pdf": "1a2158a267b58165__FE-50625112600310136283000100001010000063350152687000.pdf",
+  "pdf": "facturas/FE-50625112600310136283000100001010000063350152687000.pdf",
   "asunto": "RV: Sistemas de Tiempo ¡Has recibido tu factura! 00100001010000063350!",
   "fecha_correo": "2026-11-26T01:48:22Z",
   "fuente": "XML",
@@ -2971,7 +2971,7 @@
  },
  {
   "msgid": "1a2182874ed5af1c",
-  "pdf": "1a2182874ed5af1c__50626112600400000190200100131012600116812189983708.pdf",
+  "pdf": "facturas/50626112600400000190200100131012600116812189983708.pdf",
   "asunto": "RV: Instituto Nacional de Seguros - Factura Electrónica - Número de Póliza 0220GFL001306802",
   "fecha_correo": "2026-11-26T14:00:30Z",
   "fuente": "XML",
@@ -2993,7 +2993,7 @@
  },
  {
   "msgid": "1a217df54b3f0efd",
-  "pdf": "1a217df54b3f0efd__FA50626112600310169828000100001010000125911127865041.pdf",
+  "pdf": "facturas/FA50626112600310169828000100001010000125911127865041.pdf",
   "asunto": "RV: Materiales La Costa - Comprobantes de Factura Electrónica: 00100001010000125911",
   "fecha_correo": "2026-11-26T12:40:37Z",
   "fuente": "XML",
@@ -3015,7 +3015,7 @@
  },
  {
   "msgid": "1a21ee0528fd01c2",
-  "pdf": "1a21ee0528fd01c2__50627112600300204559100300001010000261402127112026.pdf",
+  "pdf": "facturas/50627112600300204559100300001010000261402127112026.pdf",
   "asunto": "RV: Asociación Camara de Productores de Caña de la Zona Sur - FE",
   "fecha_correo": "2026-11-27T21:19:03Z",
   "fuente": "XML",
@@ -3037,7 +3037,7 @@
  },
  {
   "msgid": "1a21ece2adea80e1",
-  "pdf": "1a21ece2adea80e1__50627112600310153367000200002010000314675100000000.pdf",
+  "pdf": "facturas/50627112600310153367000200002010000314675100000000.pdf",
   "asunto": "RV: Comprobante Electr?nico",
   "fecha_correo": "2026-11-27T20:59:13Z",
   "fuente": "XML",
@@ -3059,7 +3059,7 @@
  },
  {
   "msgid": "1a21eb68150ae3c4",
-  "pdf": "1a21eb68150ae3c4__50627112600310109313300900002010000005861199999999.pdf",
+  "pdf": "facturas/50627112600310109313300900002010000005861199999999.pdf",
   "asunto": "RV: XML 00900002010000005861 - MADERAS CULTIVADAS DE COSTA RICA MCC SOCIEDAD ANONIMA",
   "fecha_correo": "2026-11-27T20:33:22Z",
   "fuente": "XML",
@@ -3081,7 +3081,7 @@
  },
  {
   "msgid": "1a21ee88f2f69c02",
-  "pdf": "1a21ee88f2f69c02__FE50627112600310139155700200001010000085868137525735.pdf",
+  "pdf": "facturas/FE50627112600310139155700200001010000085868137525735.pdf",
   "asunto": "RV: Comprobante electrónico FE 50627112600310139155700200001010000085868137525735",
   "fecha_correo": "2026-11-27T21:28:04Z",
   "fuente": "XML",
@@ -3103,7 +3103,7 @@
  },
  {
   "msgid": "1a22298648c638f7",
-  "pdf": "1a22298648c638f7__50628112600310156068000100001010000265982101234567.pdf",
+  "pdf": "facturas/50628112600310156068000100001010000265982101234567.pdf",
   "asunto": "RV: Factura Electrónica (00100001010000265982) 50628112600310156068000100001010000265982101234567",
   "fecha_correo": "2026-11-28T14:38:58Z",
   "fuente": "XML",
@@ -3125,7 +3125,7 @@
  },
  {
   "msgid": "1a238625a0b9ead0",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/e602fde8-bd1b-5b69-b83f-a3cf6006e43f/scratchpad/dl/1a238625a0b9ead0__FE_50628112600310118196400400001010000030769191177879.pdf",
+  "pdf": "facturas/FE_50628112600310118196400400001010000030769191177879.pdf",
   "asunto": "RV: Factura Electrónica: 00400001010000030769, Emisor: Ferretería Palmares, S.A",
   "fecha_correo": "2026-12-02T20:11:37Z",
   "fuente": "XML",
@@ -3147,7 +3147,7 @@
  },
  {
   "msgid": "1a23862bcbfcc722",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/e602fde8-bd1b-5b69-b83f-a3cf6006e43f/scratchpad/dl/1a23862bcbfcc722__FE_50628112600310118196400400001010000030770122664392.pdf",
+  "pdf": "facturas/FE_50628112600310118196400400001010000030770122664392.pdf",
   "asunto": "RV: Factura Electrónica: 00400001010000030770, Emisor: Ferretería Palmares, S.A",
   "fecha_correo": "2026-12-02T20:12:01Z",
   "fuente": "XML",
@@ -3169,7 +3169,7 @@
  },
  {
   "msgid": "1a2252061c603877",
-  "pdf": "1a2252061c603877__FE-50628112600310266924900100001010000044409374988866.pdf",
+  "pdf": "facturas/FE-50628112600310266924900100001010000044409374988866.pdf",
   "asunto": "RV: Factura Electronica Num 00100001010000044409 del Emisor: OMLP OPERACIONES MERCANTILES LA PARCELA LIMITADA Notificacion#:124834740",
   "fecha_correo": "2026-11-29T00:00:00Z",
   "fuente": "XML",
@@ -3191,7 +3191,7 @@
  },
  {
   "msgid": "1a2253b670b6500c",
-  "pdf": "1a2253b670b6500c__50628112600310159278308008001010000000328128112601.pdf",
+  "pdf": "facturas/50628112600310159278308008001010000000328128112601.pdf",
   "asunto": "RV: Comprobante Electronico NORTH PACIFIC WATER S.A",
   "fecha_correo": "2026-11-29T00:00:00Z",
   "fuente": "XML",
@@ -3213,7 +3213,7 @@
  },
  {
   "msgid": "1a22de4fb4d1bc21",
-  "pdf": "1a22de4fb4d1bc21__50630112600310156068000100001010000266229301234567.pdf",
+  "pdf": "facturas/50630112600310156068000100001010000266229301234567.pdf",
   "asunto": "RV: Factura Electrónica (00100001010000266229) 50630112600310156068000100001010000266229301234567",
   "fecha_correo": "2026-11-30T19:18:27Z",
   "fuente": "XML",
@@ -3235,7 +3235,7 @@
  },
  {
   "msgid": "1a22fb42d2e33983",
-  "pdf": "1a22fb42d2e33983__FE-50630112600310279358600100001010000040790144014897.pdf",
+  "pdf": "facturas/FE-50630112600310279358600100001010000040790144014897.pdf",
   "asunto": "RV: Factura Electrónica 00100001010000040790 - CRC ACCOUNTING GROUP SRL",
   "fecha_correo": "2026-12-01T03:44:22Z",
   "fuente": "XML",
@@ -3257,7 +3257,7 @@
  },
  {
   "msgid": "1a22fb42f5c6675a",
-  "pdf": "1a22fb42f5c6675a__FE-50630112600310279358600100001010000040791103623950.pdf",
+  "pdf": "facturas/FE-50630112600310279358600100001010000040791103623950.pdf",
   "asunto": "RV: Factura Electrónica 00100001010000040791 - CRC ACCOUNTING GROUP SRL",
   "fecha_correo": "2026-12-01T03:44:24Z",
   "fuente": "XML",
@@ -3279,7 +3279,7 @@
  },
  {
   "msgid": "1a22df70d38d37b5",
-  "pdf": "1a22df70d38d37b5__50630112600010752080300100001010000001259100036124.pdf",
+  "pdf": "facturas/50630112600010752080300100001010000001259100036124.pdf",
   "asunto": "RV: FACTURA ELECTRÓNICA",
   "fecha_correo": "2026-11-30T19:38:10Z",
   "fuente": "XML",
@@ -3301,7 +3301,7 @@
  },
  {
   "msgid": "1a22d76afc55d373",
-  "pdf": "1a22d76afc55d373__FacturaDigital.pdf",
+  "pdf": "facturas/FacturaDigital.pdf",
   "asunto": "RV: Factura Digital # 26113905522",
   "fecha_correo": "2026-11-30T17:00:00Z",
   "fuente": "PDF",
@@ -3323,7 +3323,7 @@
  },
  {
   "msgid": "1a22d76b2f6de47e",
-  "pdf": "1a22d76b2f6de47e__FacturaDigital.pdf",
+  "pdf": "facturas/FacturaDigital.pdf",
   "asunto": "RV: Factura Digital # 26113905485",
   "fecha_correo": "2026-11-30T17:00:00Z",
   "fuente": "PDF",
@@ -3345,7 +3345,7 @@
  },
  {
   "msgid": "1a22cd5593077550",
-  "pdf": "1a22cd5593077550__50630112600310200722333500002010000010539100000000.pdf",
+  "pdf": "facturas/50630112600310200722333500002010000010539100000000.pdf",
   "asunto": "RV: Factura Electrónica número 10539 del 30/11/2026 emitida por CORPORACION SUPERMERCADOS UNIDOS S.R.L. para CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA",
   "fecha_correo": "2026-11-30T15:00:00Z",
   "fuente": "XML",
@@ -3367,7 +3367,7 @@
  },
  {
   "msgid": "1a232c641ef250de",
-  "pdf": "1a232c641ef250de__50601122600310108296903900001010000234849199999999.pdf",
+  "pdf": "facturas/50601122600310108296903900001010000234849199999999.pdf",
   "asunto": "RV: 03900001010000234849",
   "fecha_correo": "2026-12-01T18:02:59Z",
   "fuente": "XML",
@@ -3389,7 +3389,7 @@
  },
  {
   "msgid": "1a231b8932679571",
-  "pdf": "1a231b8932679571__FV__00100001010000000080.pdf",
+  "pdf": "facturas/FV__00100001010000000080.pdf",
   "asunto": "RV: Factura Electronica No00100001010000000080",
   "fecha_correo": "2026-12-01T12:00:00Z",
   "fuente": "XML",
@@ -3411,7 +3411,7 @@
  },
  {
   "msgid": "1a2339927c78f872",
-  "pdf": "1a2339927c78f872__50601122600310156068000100001010000266469101234567.pdf",
+  "pdf": "facturas/50601122600310156068000100001010000266469101234567.pdf",
   "asunto": "RV: Factura Electrónica (00100001010000266469) 50601122600310156068000100001010000266469101234567",
   "fecha_correo": "2026-12-01T21:53:21Z",
   "fuente": "XML",
@@ -3433,7 +3433,7 @@
  },
  {
   "msgid": "1a23288dd7664b81",
-  "pdf": "1a23288dd7664b81__50601122600310153367000200002010000314824100000000.pdf",
+  "pdf": "facturas/50601122600310153367000200002010000314824100000000.pdf",
   "asunto": "RV: Comprobante Electr?nico",
   "fecha_correo": "2026-12-01T16:55:53Z",
   "fuente": "XML",
@@ -3455,7 +3455,7 @@
  },
  {
   "msgid": "1a2343dd71278db9",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/e602fde8-bd1b-5b69-b83f-a3cf6006e43f/scratchpad/dl/1a2343dd71278db9__003101289929-FC-01701713010000003016.PDF",
+  "pdf": "facturas/003101289929-FC-01701713010000003016.PDF",
   "asunto": "RV: Documento Electrónico 01701713010000003016-CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA",
   "fecha_correo": "2026-12-02T00:53:14Z",
   "fuente": "XML",
@@ -3477,7 +3477,7 @@
  },
  {
   "msgid": "1a233298f8d47d6d",
-  "pdf": "1a233298f8d47d6d__50601122600310200722329300007010000025277100000000.pdf",
+  "pdf": "facturas/50601122600310200722329300007010000025277100000000.pdf",
   "asunto": "RV: Factura Electrónica número 25277 del 01/12/2026 emitida por CORPORACION SUPERMERCADOS UNIDOS S.R.L. para CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA",
   "fecha_correo": "2026-12-01T19:51:27Z",
   "fuente": "XML",
@@ -3499,7 +3499,7 @@
  },
  {
   "msgid": "1a23345de12ebce6",
-  "pdf": "1a23345de12ebce6__50601122600011354036000200001010000004991100015146.pdf",
+  "pdf": "facturas/50601122600011354036000200001010000004991100015146.pdf",
   "asunto": "RV: FACTURA ELECTRÓNICA",
   "fecha_correo": "2026-12-01T20:22:24Z",
   "fuente": "XML",
@@ -3521,7 +3521,7 @@
  },
  {
   "msgid": "1a23786a9a3cd138",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/e602fde8-bd1b-5b69-b83f-a3cf6006e43f/scratchpad/dl/1a23786a9a3cd138__50602122600310147633904400001010000305161199999999.pdf",
+  "pdf": "facturas/50602122600310147633904400001010000305161199999999.pdf",
   "asunto": "RV: 04400001010000305161",
   "fecha_correo": "2026-12-02T16:11:34Z",
   "fuente": "XML",
@@ -3543,7 +3543,7 @@
  },
  {
   "msgid": "1a238baeddc0563b",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/e602fde8-bd1b-5b69-b83f-a3cf6006e43f/scratchpad/dl/1a238baeddc0563b__FA50602122600310169828000100001010000126239127865041.pdf",
+  "pdf": "facturas/FA50602122600310169828000100001010000126239127865041.pdf",
   "asunto": "RV: Materiales La Costa - Comprobantes de Factura Electrónica: 00100001010000126239",
   "fecha_correo": "2026-12-02T21:48:20Z",
   "fuente": "XML",
@@ -3565,7 +3565,7 @@
  },
  {
   "msgid": "1a2398d3f97b6773",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/e602fde8-bd1b-5b69-b83f-a3cf6006e43f/scratchpad/dl/1a2398d3f97b6773__MFS_50602122600310176064500100002010000003503189713557.pdf",
+  "pdf": "facturas/MFS_50602122600310176064500100002010000003503189713557.pdf",
   "asunto": "RV: Documento Electrónico 50602122600310176064500100002010000003503189713557",
   "fecha_correo": "2026-12-03T01:38:03Z",
   "fuente": "XML",
@@ -3587,7 +3587,7 @@
  },
  {
   "msgid": "1a238611662bd7b9",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/e602fde8-bd1b-5b69-b83f-a3cf6006e43f/scratchpad/dl/1a238611662bd7b9__Invoice-EBKS4FH0-0002.pdf",
+  "pdf": "facturas/Invoice-EBKS4FH0-0002.pdf",
   "asunto": "RV: Your receipt from Anthropic, PBC #2961-1838-6370",
   "fecha_correo": "2026-12-02T20:10:12Z",
   "fuente": "PDF",
@@ -3609,7 +3609,7 @@
  },
  {
   "msgid": "1a238611662bd7b9",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/e602fde8-bd1b-5b69-b83f-a3cf6006e43f/scratchpad/dl/1a238611662bd7b9__Receipt-2961-1838-6370.pdf",
+  "pdf": "facturas/Receipt-2961-1838-6370.pdf",
   "asunto": "RV: Your receipt from Anthropic, PBC #2961-1838-6370",
   "fecha_correo": "2026-12-02T20:10:12Z",
   "fuente": "PDF",
@@ -3631,7 +3631,7 @@
  },
  {
   "msgid": "1a23c4fcebcedd7f",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/e602fde8-bd1b-5b69-b83f-a3cf6006e43f/scratchpad/dl/1a23c4fcebcedd7f__000110690289-FE-00100001010000021073.pdf",
+  "pdf": "facturas/000110690289-FE-00100001010000021073.pdf",
   "asunto": "RV: Factura Electrónica N° 00100001010000021073 a nombre de CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA",
   "fecha_correo": "2026-12-03T14:29:49Z",
   "fuente": "XML",
@@ -3653,7 +3653,7 @@
  },
  {
   "msgid": "1a2428da530aa455",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/e602fde8-bd1b-5b69-b83f-a3cf6006e43f/scratchpad/dl/1a2428da530aa455__50603122600310156068000100001010000266757301234567.pdf",
+  "pdf": "facturas/50603122600310156068000100001010000266757301234567.pdf",
   "asunto": "RV: Factura Electrónica (00100001010000266757) 50603122600310156068000100001010000266757301234567",
   "fecha_correo": "2026-12-04T19:34:58Z",
   "fuente": "XML",
@@ -3675,7 +3675,7 @@
  },
  {
   "msgid": "1a23cb4aa7d97635",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/e602fde8-bd1b-5b69-b83f-a3cf6006e43f/scratchpad/dl/1a23cb4aa7d97635__invoice-1668206639.pdf",
+  "pdf": "facturas/invoice-1668206639.pdf",
   "asunto": "RV: Booking.com Invoice 1668206639",
   "fecha_correo": "2026-12-03T16:19:59Z",
   "fuente": "PDF",
@@ -3697,7 +3697,7 @@
  },
  {
   "msgid": "1a23dea6f3fe96c6",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/e602fde8-bd1b-5b69-b83f-a3cf6006e43f/scratchpad/dl/1a23dea6f3fe96c6__50603122600310147633904400002010000149433199999999.pdf",
+  "pdf": "facturas/50603122600310147633904400002010000149433199999999.pdf",
   "asunto": "RV: 04400002010000149433",
   "fecha_correo": "2026-12-03T21:58:20Z",
   "fuente": "XML",
@@ -3719,7 +3719,7 @@
  },
  {
   "msgid": "1a23def1bbe605d0",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/e602fde8-bd1b-5b69-b83f-a3cf6006e43f/scratchpad/dl/1a23def1bbe605d0__50603122600310147633904400002010000149436199999999.pdf",
+  "pdf": "facturas/50603122600310147633904400002010000149436199999999.pdf",
   "asunto": "RV: 04400002010000149436",
   "fecha_correo": "2026-12-03T22:03:26Z",
   "fuente": "XML",
@@ -3741,7 +3741,7 @@
  },
  {
   "msgid": "1a23df0d7e97bb8c",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/e602fde8-bd1b-5b69-b83f-a3cf6006e43f/scratchpad/dl/1a23df0d7e97bb8c__Factura Electronica No 00100100010000059043.pdf",
+  "pdf": "facturas/Factura Electronica No 00100100010000059043.pdf",
   "asunto": "RV: Factura Electronica No 00100100010000059043",
   "fecha_correo": "2026-12-03T22:05:21Z",
   "fuente": "XML",
@@ -3763,7 +3763,7 @@
  },
  {
   "msgid": "1a23e091a6b272bf",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/e602fde8-bd1b-5b69-b83f-a3cf6006e43f/scratchpad/dl/1a23e091a6b272bf__50603122600310102243500400070012000030077199999999.pdf",
+  "pdf": "facturas/50603122600310102243500400070012000030077199999999.pdf",
   "asunto": "RV: FACTURA ELECTRÓNICA:50603122600310102243500400070012000030077199999999",
   "fecha_correo": "2026-12-03T22:31:50Z",
   "fuente": "XML",
@@ -3785,7 +3785,7 @@
  },
  {
   "msgid": "1a2419b4f5ae0fe0",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/e602fde8-bd1b-5b69-b83f-a3cf6006e43f/scratchpad/dl/1a2419b4f5ae0fe0__documento_N1127.pdf",
+  "pdf": "facturas/documento_N1127.pdf",
   "asunto": "RV: Factura No.1127 - CANAVIDA SRL",
   "fecha_correo": "2026-12-04T15:10:15Z",
   "fuente": "XML",
@@ -3807,7 +3807,7 @@
  },
  {
   "msgid": "1a241a45546aebc4",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/e602fde8-bd1b-5b69-b83f-a3cf6006e43f/scratchpad/dl/1a241a45546aebc4__documento_N1128.pdf",
+  "pdf": "facturas/documento_N1128.pdf",
   "asunto": "RV: Factura No.1128 - CANAVIDA SRL",
   "fecha_correo": "2026-12-04T15:20:14Z",
   "fuente": "XML",
@@ -3829,7 +3829,7 @@
  },
  {
   "msgid": "1a241d256620e2bc",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/e602fde8-bd1b-5b69-b83f-a3cf6006e43f/scratchpad/dl/1a241d256620e2bc__documento_N1129.pdf",
+  "pdf": "facturas/documento_N1129.pdf",
   "asunto": "RV: Factura No.1129 - CANAVIDA SRL",
   "fecha_correo": "2026-12-04T16:10:25Z",
   "fuente": "XML",
@@ -3851,7 +3851,7 @@
  },
  {
   "msgid": "1a241e45400bbff4",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/e602fde8-bd1b-5b69-b83f-a3cf6006e43f/scratchpad/dl/1a241e45400bbff4__documento_N75.pdf",
+  "pdf": "facturas/documento_N75.pdf",
   "asunto": "RV: Nota No.75 - CANAVIDA SRL",
   "fecha_correo": "2026-12-04T16:30:09Z",
   "fuente": "XML",
@@ -3873,7 +3873,7 @@
  },
  {
   "msgid": "1a24387197172cf3",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/e602fde8-bd1b-5b69-b83f-a3cf6006e43f/scratchpad/dl/1a24387197172cf3__FacturaElectronica_00100002010000001735.pdf",
+  "pdf": "facturas/FacturaElectronica_00100002010000001735.pdf",
   "asunto": "RV: Comprobante Electronico N° Nº 1735",
   "fecha_correo": "2026-12-05T00:07:33Z",
   "fuente": "XML",
@@ -3895,7 +3895,7 @@
  },
  {
   "msgid": "1a242d75ca0fecff",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/e602fde8-bd1b-5b69-b83f-a3cf6006e43f/scratchpad/dl/1a242d75ca0fecff__FV__00100001010000000090.pdf",
+  "pdf": "facturas/FV__00100001010000000090.pdf",
   "asunto": "RV: Factura Electronica No00100001010000000090",
   "fecha_correo": "2026-12-04T20:55:31Z",
   "fuente": "XML",
@@ -3917,7 +3917,7 @@
  },
  {
   "msgid": "1a241c8b8147893a",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/e602fde8-bd1b-5b69-b83f-a3cf6006e43f/scratchpad/dl/1a241c8b8147893a__03691-0000031725-CANAVIDA SRL-20261204095951.pdf",
+  "pdf": "facturas/03691-0000031725-CANAVIDA SRL-20261204095951.pdf",
   "asunto": "RV: Materiales La Costa - Comprobante recibo de pago de clientes: 0000031725",
   "fecha_correo": "2026-12-04T16:00:00Z",
   "fuente": "PDF",
@@ -3939,7 +3939,7 @@
  },
  {
   "msgid": "1a248839427cafbc",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/783a6bf1-0fba-5c21-a12e-fe5fe17a96a6/scratchpad/dl/1a248839427cafbc__50605122600310156068000100001010000267056101234567.pdf",
+  "pdf": "facturas/50605122600310156068000100001010000267056101234567.pdf",
   "asunto": "RV: Factura Electrónica (00100001010000267056) 50605122600310156068000100001010000267056101234567",
   "fecha_correo": "2026-12-05T23:21:43Z",
   "fuente": "XML",
@@ -3961,7 +3961,7 @@
  },
  {
   "msgid": "1a2488675f502cdb",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/783a6bf1-0fba-5c21-a12e-fe5fe17a96a6/scratchpad/dl/1a2488675f502cdb__Factura Electronica No 00100100010000045339.pdf",
+  "pdf": "facturas/Factura Electronica No 00100100010000045339.pdf",
   "asunto": "RV: Factura Electronica No 00100100010000045339",
   "fecha_correo": "2026-12-05T23:24:59Z",
   "fuente": "XML",
@@ -3983,7 +3983,7 @@
  },
  {
   "msgid": "1a248f0029a4add5",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/783a6bf1-0fba-5c21-a12e-fe5fe17a96a6/scratchpad/dl/1a248f0029a4add5__50605122600310269547000100001010000022752118071233.pdf",
+  "pdf": "facturas/50605122600310269547000100001010000022752118071233.pdf",
   "asunto": "RV: FACTURA ELECTRONICA No. 00100001010000022752 (MAMA TOUCANS/MAMA TOUCANS S.R.L) - Aceptado por el Ministerio de Hacienda.",
   "fecha_correo": "2026-12-06T01:20:15Z",
   "fuente": "XML",
@@ -4005,7 +4005,7 @@
  },
  {
   "msgid": "1a24770bc0994934",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/e602fde8-bd1b-5b69-b83f-a3cf6006e43f/scratchpad/dl/1a24770bc0994934__50605122600310102243500400070012000030093199999999.pdf",
+  "pdf": "facturas/50605122600310102243500400070012000030093199999999.pdf",
   "asunto": "RV: FACTURA ELECTRÓNICA:50605122600310102243500400070012000030093199999999",
   "fecha_correo": "2026-12-05T18:21:37Z",
   "fuente": "XML",
@@ -4027,7 +4027,7 @@
  },
  {
   "msgid": "1a24c58581d14547",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/783a6bf1-0fba-5c21-a12e-fe5fe17a96a6/scratchpad/dl/1a24c58581d14547__50606122600310156068000100001010000267120101234567.pdf",
+  "pdf": "facturas/50606122600310156068000100001010000267120101234567.pdf",
   "asunto": "RV: Factura Electrónica (00100001010000267120) 50606122600310156068000100001010000267120101234567",
   "fecha_correo": "2026-12-06T17:13:04Z",
   "fuente": "XML",
@@ -4049,7 +4049,7 @@
  },
  {
   "msgid": "1a24d57fcb41addd",
-  "pdf": "/tmp/claude-0/-home-user-Gastos/783a6bf1-0fba-5c21-a12e-fe5fe17a96a6/scratchpad/dl/1a24d57fcb41addd__Factura Electronica No 00100100010000059389.pdf",
+  "pdf": "facturas/Factura Electronica No 00100100010000059389.pdf",
   "asunto": "RV: Factura Electronica No 00100100010000059389",
   "fecha_correo": "2026-12-06T21:52:17Z",
   "fuente": "XML",
@@ -4466,6 +4466,28 @@
   "en_gastos": true
  },
  {
+  "msgid": "1a2680a4ee2dd686",
+  "pdf": "facturas/00300002010000009745.pdf",
+  "asunto": "RV: Factura electrónica 00300002010000009745 Por: Restaurante Byblos S.A.",
+  "fecha_correo": "2026-12-12T02:17:12Z",
+  "fuente": "XML",
+  "clave": "50611122600310115036200300002010000009745199999999",
+  "consecutivo": "00300002010000009745",
+  "fecha": "2026-12-11",
+  "emisor": "Bar y Restaurante LUBNAN",
+  "emisor_id": "3101150362",
+  "receptor_id": "3102777726",
+  "moneda": "CRC",
+  "tipo_cambio": 1.0,
+  "total": 109668.8049,
+  "medio_pago": "Efectivo",
+  "detalle": "COMBINACION VEGETARIANA; MIXTURA LUBNAN; KAFTA NAYE",
+  "tipo": "FacturaElectronica",
+  "categoria": "Alimentos y bebidas",
+  "emitida_por_canavida": false,
+  "en_gastos": true
+ },
+ {
   "msgid": "1a2672c8d54e7b0b",
   "pdf": "facturas/FE-50611122600011515025300100001010000001608147146997.pdf",
   "asunto": "RV: Factura Electronica Num 00100001010000001608 del Emisor: CARLOS CASTRO MORALES Notificacion#:126261382",
@@ -4550,6 +4572,50 @@
   "detalle": "ASPIRADORA FLEXIBLE 12 RUEDAS HAYWARD; RECOLECTOR DE BOLSA HAYWARD",
   "tipo": "FacturaElectronica",
   "categoria": "Jardinería y piscinas",
+  "emitida_por_canavida": false,
+  "en_gastos": true
+ },
+ {
+  "msgid": "1a26bf5eb73b3d56",
+  "pdf": "facturas/50612122600310156068000100001010000268032101234567.pdf",
+  "asunto": "RV: Factura Electrónica (00100001010000268032) 50612122600310156068000100001010000268032101234567",
+  "fecha_correo": "2026-12-12T20:33:24Z",
+  "fuente": "XML",
+  "clave": "50612122600310156068000100001010000268032101234567",
+  "consecutivo": "00100001010000268032",
+  "fecha": "2026-12-12",
+  "emisor": "BM DE UVITA S.A.",
+  "emisor_id": "3101560680",
+  "receptor_id": "3102777726",
+  "moneda": "CRC",
+  "tipo_cambio": 1.0,
+  "total": 49933.10501,
+  "medio_pago": "Tarjeta",
+  "detalle": "POLLO KIMBY TORTA 480 00 g; COLITA DE CUADRIL  TERRABA IMPORTADA  1 00 kg; QUESO MEXICANO MEMBER S SELECTION RALLADO 680",
+  "tipo": "FacturaElectronica",
+  "categoria": "Alimentos y bebidas",
+  "emitida_por_canavida": false,
+  "en_gastos": true
+ },
+ {
+  "msgid": "1a26c51c3653e8e2",
+  "pdf": "facturas/50612122600310156068000100001010000268058101234567.pdf",
+  "asunto": "RV: Factura Electrónica (00100001010000268058) 50612122600310156068000100001010000268058101234567",
+  "fecha_correo": "2026-12-12T22:13:43Z",
+  "fuente": "XML",
+  "clave": "50612122600310156068000100001010000268058101234567",
+  "consecutivo": "00100001010000268058",
+  "fecha": "2026-12-12",
+  "emisor": "BM DE UVITA S.A.",
+  "emisor_id": "3101560680",
+  "receptor_id": "3102777726",
+  "moneda": "CRC",
+  "tipo_cambio": 1.0,
+  "total": 59050.75001,
+  "medio_pago": "Tarjeta",
+  "detalle": "LECHUGA HORTI AMERICANA 1 00 unid; PEPINO HORTI MALLA HIDROPONICO 1 00 unid; PI A HORTI 2X1 1 00 unid",
+  "tipo": "FacturaElectronica",
+  "categoria": "Alimentos y bebidas",
   "emitida_por_canavida": false,
   "en_gastos": true
  }
