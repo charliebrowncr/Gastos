@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FacturaElectronica xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="https://cdn.comprobanteselectronicos.go.cr/xml-schemas/v4.4/facturaElectronica">
+  <Clave>50611122600310106434100100001010050007547108139901</Clave>
+  <ProveedorSistemas>3101769529</ProveedorSistemas>
+  <CodigoActividadEmisor>4659.0</CodigoActividadEmisor>
+  <CodigoActividadReceptor>5510.1</CodigoActividadReceptor>
+  <NumeroConsecutivo>00100001010050007547</NumeroConsecutivo>
+  <FechaEmision>2026-12-11T12:29:00</FechaEmision>
+  <Emisor>
+    <Nombre>Zebol S.A.</Nombre>
+    <Identificacion>
+      <Tipo>02</Tipo>
+      <Numero>3101064341</Numero>
+    </Identificacion>
+    <NombreComercial>Zebol S.A.</NombreComercial>
+    <Ubicacion>
+      <Provincia>2</Provincia>
+      <Canton>07</Canton>
+      <Distrito>03</Distrito>
+      <OtrasSenas>350m norte de la entrada a Palmares.</OtrasSenas>
+    </Ubicacion>
+    <Telefono>
+      <CodigoPais>506</CodigoPais>
+      <NumTelefono>24377900</NumTelefono>
+    </Telefono>
+    <CorreoElectronico>serviciocliente@zebol.com</CorreoElectronico>
+  </Emisor>
+  <Receptor>
+    <Nombre>CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA</Nombre>
+    <Identificacion>
+      <Tipo>02</Tipo>
+      <Numero>3102777726</Numero>
+    </Identificacion>
+    <NombreComercial>CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA</NombreComercial>
+    <CorreoElectronico>factura@canavida.com</CorreoElectronico>
+  </Receptor>
+  <CondicionVenta>01</CondicionVenta>
+  <PlazoCredito>1</PlazoCredito>
+  <DetalleServicio>
+    <LineaDetalle>
+      <NumeroLinea>1</NumeroLinea>
+      <CodigoCABYS>4491901990000</CodigoCABYS>
+      <Cantidad>1.000</Cantidad>
+      <UnidadMedida>Unid</UnidadMedida>
+      <UnidadMedidaComercial />
+      <Detalle>ASPIRADORA FLEXIBLE 12 RUEDAS HAYWARD</Detalle>
+      <PrecioUnitario>81.11000</PrecioUnitario>
+      <MontoTotal>81.11000</MontoTotal>
+      <SubTotal>81.11000</SubTotal>
+      <BaseImponible>81.11000</BaseImponible>
+      <Impuesto>
+        <Codigo>01</Codigo>
+        <CodigoTarifaIVA>08</CodigoTarifaIVA>
+        <Tarifa>13.00</Tarifa>
+        <Monto>10.54430</Monto>
+      </Impuesto>
+      <ImpuestoAsumidoEmisorFabrica>0.00000</ImpuestoAsumidoEmisorFabrica>
+      <ImpuestoNeto>10.54430</ImpuestoNeto>
+      <MontoTotalLinea>91.65430</MontoTotalLinea>
+    </LineaDetalle>
+    <LineaDetalle>
+      <NumeroLinea>2</NumeroLinea>
+      <CodigoCABYS>3699099999900</CodigoCABYS>
+      <Cantidad>2.000</Cantidad>
+      <UnidadMedida>Unid</UnidadMedida>
+      <UnidadMedidaComercial />
+      <Detalle>RECOLECTOR DE BOLSA HAYWARD</Detalle>
+      <PrecioUnitario>18.86000</PrecioUnitario>
+      <MontoTotal>37.72000</MontoTotal>
+      <SubTotal>37.72000</SubTotal>
+      <BaseImponible>37.72000</BaseImponible>
+      <Impuesto>
+        <Codigo>01</Codigo>
+        <CodigoTarifaIVA>08</CodigoTarifaIVA>
+        <Tarifa>13.00</Tarifa>
+        <Monto>4.90360</Monto>
+      </Impuesto>
+      <ImpuestoAsumidoEmisorFabrica>0.00000</ImpuestoAsumidoEmisorFabrica>
+      <ImpuestoNeto>4.90360</ImpuestoNeto>
+      <MontoTotalLinea>42.62360</MontoTotalLinea>
+    </LineaDetalle>
+  </DetalleServicio>
+  <ResumenFactura>
+    <CodigoTipoMoneda>
+      <CodigoMoneda>USD</CodigoMoneda>
+      <TipoCambio>445.43000</TipoCambio>
+    </CodigoTipoMoneda>
+    <TotalServGravados>0.00000</TotalServGravados>
+    <TotalServExentos>0.00000</TotalServExentos>
+    <TotalServExonerado>0.00000</TotalServExonerado>
+    <TotalServNoSujeto>0.00000</TotalServNoSujeto>
+    <TotalMercanciasGravadas>118.83000</TotalMercanciasGravadas>
+    <TotalMercanciasExentas>0.00000</TotalMercanciasExentas>
+    <TotalMercExonerada>0.00000</TotalMercExonerada>
+    <TotalMercNoSujeta>0.00000</TotalMercNoSujeta>
+    <TotalGravado>118.83000</TotalGravado>
+    <TotalExento>0.00000</TotalExento>
+    <TotalExonerado>0.00000</TotalExonerado>
+    <TotalNoSujeto>0.00000</TotalNoSujeto>
+    <TotalVenta>118.83000</TotalVenta>
+    <TotalDescuentos>0.00000</TotalDescuentos>
+    <TotalVentaNeta>118.83000</TotalVentaNeta>
+    <TotalDesgloseImpuesto>
+      <Codigo>01</Codigo>
+      <CodigoTarifaIVA>08</CodigoTarifaIVA>
+      <TotalMontoImpuesto>15.44790</TotalMontoImpuesto>
+    </TotalDesgloseImpuesto>
+    <TotalImpuesto>15.44790</TotalImpuesto>
+    <TotalIVADevuelto>0.00000</TotalIVADevuelto>
+    <TotalOtrosCargos>0.00000</TotalOtrosCargos>
+    <MedioPago>
+      <TipoMedioPago>04</TipoMedioPago>
+      <TotalMedioPago>134.27790</TotalMedioPago>
+    </MedioPago>
+    <TotalComprobante>134.27790</TotalComprobante>
+  </ResumenFactura>
+  <Otros>
+    <OtroTexto codigo="OC">contado</OtroTexto>
+  </Otros>
+<ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#" Id="Signature-9cbb4648-a16d-40a4-bed5-f97e1a17e42c"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256" /><ds:Reference Id="Reference-4ebd099b-a0fc-4054-b1aa-7dd334dba806" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>FtEn3FBna0lCPUTiREiTKVVffDU8ahb6kfFylYPpbuA=</ds:DigestValue></ds:Reference><ds:Reference Id="ReferenceKeyInfo" URI="#KeyInfoId-Signature-9cbb4648-a16d-40a4-bed5-f97e1a17e42c"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>1BxyRF+DJvZFQfvh2PO266x2Ds2k44vPZhFkOuvtVnE=</ds:DigestValue></ds:Reference><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#SignedProperties-Signature-9cbb4648-a16d-40a4-bed5-f97e1a17e42c"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>7Y+uPt6f+b5IScJAOLtrewes9+ZLIEiLNxbDtbCqAbU=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="SignatureValue-9cbb4648-a16d-40a4-bed5-f97e1a17e42c">FKqbI/Cndqe4+EOYZThc1N0SWlpmRyKjvu5rzfmAlGeMQhSaXr3F3Eq+GIuNHPU/FPCSXpveJmDffMh9xKgRIttuAXozR49ApJr9GaadRCgGWXU728aXC23agTRWvxLZ1WI3mRQ6EPovfLqy0lMUSxM0hA13GfZRdF00L4geMnYFlZrA7EdTx2LI18fkgCEJgQRcFqryUWtdYCpDid3ZsRnCV5Mxsajn9alK/3MuIlnSCrYBXTwVb17tybAtY1Vy+C0OUBkny/xTCy3xXVDYT1piWW74jLHhmDmJoLHr3w1GO4o7MHXEtvvL4wQN6MaC5O+fwelj4BV77cX9ShLtKA==</ds:SignatureValue><ds:KeyInfo Id="KeyInfoId-Signature-9cbb4648-a16d-40a4-bed5-f97e1a17e42c"><ds:X509Data><ds:X509Certificate>MIIFFzCCAv+gAwIBAgIGAZanWqrYMA0GCSqGSIb3DQEBCwUAMFoxCzAJBgNVBAYTAkNSMR8wHQYDVQQKDBZNSU5JU1RFUklPIERFIEhBQ0lFTkRBMQwwCgYDVQQLDANER1QxHDAaBgNVBAMME0NBIFBFUlNPTkEgSlVSSURJQ0EwHhcNMjUwNTA2MjA0NzM5WhcNMjkwNTA1MjA0NzM5WjByMRkwFwYDVQQFExBDUEotMy0xMDEtMDY0MzQxMQswCQYDVQQGEwJDUjEZMBcGA1UECgwQUEVSU09OQSBKVVJJRElDQTEMMAoGA1UECwwDQ1BKMR8wHQYDVQQDDBZaRUJPTCBTT0NJRURBRCBBTk9OSU1BMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAre//yR+n5ybq8kIN+WONADmtmRmcqkcAj94RhQVtRAVmg9buJ1hdTYfKtPyLAwyxjEmhRW7zrBOmYyWihduOluHLGGGW/LImsv/vUjqdB8Z9ALqzIivuLDh40ye9H2SezFIabJ056yi1iBzxNyr32BzlC4G+KFwmWZ6XQs/mPSlj20/PovA6TNv+8wGEqKYGk3yp9P+v6L75Iu5tB6iqoBY0x0RE0jtL/3jdpHgLHUnK+oPNjxfEi7qnen48MoswwQ/9aqScgD3sJsyo60uurIsFBdnZUN1fBLP17N6jkMrElpymR76q3vvcntR9esQtos88zIMNBXhhOHXHahsLqQIDAQABo4HKMIHHMB8GA1UdIwQYMBaAFDttV/XWfOmeEAIgQeO9GszPs06VMB0GA1UdDgQWBBSF/mFlUB2b+QBepCXSmezhyhwKyDALBgNVHQ8EBAMCBsAwEwYDVR0lBAwwCgYIKwYBBQUHAwQwYwYIKwYBBQUHAQEEVzBVMFMGCCsGAQUFBzAChkdodHRwczovL3BraS5jb21wcm9iYW50ZXNlbGVjdHJvbmljb3MuZ28uY3IvcHJvZC9pbnRlcm1lZGlhdGUtcGotcGVtLmNydDANBgkqhkiG9w0BAQsFAAOCAgEAFwvo9KI0CCr5aVSQqmUqmTIWCprsCDMZka4bNHcykMqyzqqVoGpEuyr+Ht+3GwFcubeM3lTXZ0cNGyoJvahKkNu+gz/17UQ/i1YzauXn6bLAlzy+K5xpK4AVG9umVBVZKk6gtmlhod4R5skJ8HLMB+4DJhlkmq/fTvNVXgqUp3Ai9ehJTFkI2khCtymFCmfzSY2YA4WXwZrR7+GCB+rYgtrcztY2LWGqTX8cMg38om8WwlmSqZCvVnuvarnzjTa7qtyRCx3Mnyw5nkOC5TDGeWnZavUQ8wmdWzhLC56jhja4DAY9kZ/2P3nAtttQfTj0/aZTzkxZ73W2qaNIzoBtkc53EDbCcYmjbszicenlrLAOE+a9Ngm1CVegEiWhTCIrGf0ggwydwfw6488zMrMX5EeTNy3ilFZjm5CZybtdfuPYW3aVyH3/x8K9Txd8PXpovb61lTesIpIroUuqGaaIo9gtfFUcPHB49PvGYRgaWUpYDnaywzBTEtKQVtqeq5IHt3NeiJhuLEQgJgVPtbpXt9W0zVqC9NRTKtedptq31KKjjAwKLQEMPYP7NN1jKvdUm0/kyxUcZYimMeFyyGvvcdyaOGJxMXMjaj7+e434UXwi+g71MkPF+KKWhsHuFiXLzu1uHYgJkSpn1yhtK92z0tmTL7DWzJcXEfjqVu5CVJk=</ds:X509Certificate></ds:X509Data><ds:KeyValue><ds:RSAKeyValue><ds:Modulus>re//yR+n5ybq8kIN+WONADmtmRmcqkcAj94RhQVtRAVmg9buJ1hdTYfKtPyLAwyxjEmhRW7zrBOmYyWihduOluHLGGGW/LImsv/vUjqdB8Z9ALqzIivuLDh40ye9H2SezFIabJ056yi1iBzxNyr32BzlC4G+KFwmWZ6XQs/mPSlj20/PovA6TNv+8wGEqKYGk3yp9P+v6L75Iu5tB6iqoBY0x0RE0jtL/3jdpHgLHUnK+oPNjxfEi7qnen48MoswwQ/9aqScgD3sJsyo60uurIsFBdnZUN1fBLP17N6jkMrElpymR76q3vvcntR9esQtos88zIMNBXhhOHXHahsLqQ==</ds:Modulus><ds:Exponent>AQAB</ds:Exponent></ds:RSAKeyValue></ds:KeyValue></ds:KeyInfo><ds:Object Id="XadesObjectId-d8f22304-4baa-423c-99b1-b48f8bf21c61"><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Id="QualifyingProperties-3c7a3f47-7297-49ab-8e3c-c1ad6aad2252" Target="#Signature-9cbb4648-a16d-40a4-bed5-f97e1a17e42c"><xades:SignedProperties Id="SignedProperties-Signature-9cbb4648-a16d-40a4-bed5-f97e1a17e42c"><xades:SignedSignatureProperties><xades:SigningTime>2026-12-11T12:30:07-06:00</xades:SigningTime><xades:SigningCertificate><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>9Ta4h73eFDb/hse3Kci+FNGKXjw6eF4efSfQ9+vaHic=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName>CN=CA PERSONA JURIDICA, OU=DGT, O=MINISTERIO DE HACIENDA, C=CR</ds:X509IssuerName><ds:X509SerialNumber>1746564459224</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert></xades:SigningCertificate><xades:SignaturePolicyIdentifier><xades:SignaturePolicyId><xades:SigPolicyId><xades:Identifier>https://atv.hacienda.go.cr/ATV/ComprobanteElectronico/docs/esquemas/2024/v4.4/Resoluci%C3%B3n_General_sobre_disposiciones_t%C3%A9cnicas_comprobantes_electr%C3%B3nicos_para_efectos_tributarios.pdf</xades:Identifier><xades:Description /></xades:SigPolicyId><xades:SigPolicyHash><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>DWxin1xWOeI8OuWQXazh4VjLWAaCLAA954em7DMh0h8=</ds:DigestValue></xades:SigPolicyHash></xades:SignaturePolicyId></xades:SignaturePolicyIdentifier><xades:SignerRole><xades:ClaimedRoles><xades:ClaimedRole>emisor</xades:ClaimedRole></xades:ClaimedRoles></xades:SignerRole></xades:SignedSignatureProperties><xades:SignedDataObjectProperties><xades:DataObjectFormat ObjectReference="#Reference-4ebd099b-a0fc-4054-b1aa-7dd334dba806"><xades:MimeType>text/xml</xades:MimeType><xades:Encoding>UTF-8</xades:Encoding></xades:DataObjectFormat></xades:SignedDataObjectProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></FacturaElectronica>

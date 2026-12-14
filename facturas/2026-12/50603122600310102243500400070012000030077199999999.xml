@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?><FacturaElectronica xmlns="https://cdn.comprobanteselectronicos.go.cr/xml-schemas/v4.4/facturaElectronica" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://cdn.comprobanteselectronicos.go.cr/xml-schemas/v4.4/facturaElectronica https://www.hacienda.go.cr/ATV/ComprobanteElectronico/docs/esquemas/2024/v4.4/FacturaElectronica_V4.4.xsd">
+  <Clave>50603122600310102243500400070012000030077199999999</Clave>
+  <ProveedorSistemas>3101022435</ProveedorSistemas>
+  <CodigoActividadEmisor>2022.0</CodigoActividadEmisor>
+  <NumeroConsecutivo>00400070012000030077</NumeroConsecutivo>
+  <FechaEmision>2026-12-03T16:20:56</FechaEmision>
+  <Emisor>
+    <Nombre>SUR QUIMICA, S.A.</Nombre>
+    <Identificacion>
+      <Tipo>02</Tipo>
+      <Numero>3101022435</Numero>
+    </Identificacion>
+    <NombreComercial>SUR QUIMICA, S.A.</NombreComercial>
+    <Ubicacion>
+      <Provincia>1</Provincia>
+      <Canton>01</Canton>
+      <Distrito>07</Distrito>
+      <OtrasSenas>La Uruca, 400 Mts Sur De La Yamaha</OtrasSenas>
+    </Ubicacion>
+    <Telefono>
+      <CodigoPais>506</CodigoPais>
+      <NumTelefono>22113600</NumTelefono>
+    </Telefono>
+    <CorreoElectronico>dyn_sendmail@gruposur.com</CorreoElectronico>
+  </Emisor>
+  <Receptor>
+    <Nombre> Canavida Sociedad De Responsabilidad Limitada</Nombre>
+    <Identificacion>
+      <Tipo>02</Tipo>
+      <Numero>3102777726</Numero>
+    </Identificacion>
+    <CorreoElectronico>FACTURA@CANAVIDA.COM</CorreoElectronico>
+  </Receptor>
+  <CondicionVenta>02</CondicionVenta>
+  <PlazoCredito>1</PlazoCredito>
+  <DetalleServicio>
+    <LineaDetalle>
+      <NumeroLinea>1</NumeroLinea>
+      <CodigoCABYS>3542099990000</CodigoCABYS>
+      <CodigoComercial>
+        <Tipo>01</Tipo>
+        <Codigo>2370010014</Codigo>
+      </CodigoComercial>
+      <Cantidad>7.000</Cantidad>
+      <UnidadMedida>L</UnidadMedida>
+      <TipoTransaccion>01</TipoTransaccion>
+      <Detalle>PEGAFORTE ADHESIVO POLIURETANO D4</Detalle>
+      <PrecioUnitario>10151.7</PrecioUnitario>
+      <MontoTotal>71061.9</MontoTotal>
+      <Descuento>
+        <MontoDescuento>14212.38000</MontoDescuento>
+        <CodigoDescuento>99</CodigoDescuento>
+        <CodigoDescuentoOTRO>Acuerdos comerciales</CodigoDescuentoOTRO>
+        <NaturalezaDescuento>Otros descuentos</NaturalezaDescuento>
+      </Descuento>
+      <SubTotal>56849.52000</SubTotal>
+      <BaseImponible>56849.52</BaseImponible>
+      <Impuesto>
+        <Codigo>01</Codigo>
+        <CodigoTarifaIVA>08</CodigoTarifaIVA>
+        <Tarifa>13</Tarifa>
+        <Monto>7390.43760</Monto>
+      </Impuesto>
+      <ImpuestoAsumidoEmisorFabrica>0</ImpuestoAsumidoEmisorFabrica>
+      <ImpuestoNeto>7390.43760</ImpuestoNeto>
+      <MontoTotalLinea>64239.95760</MontoTotalLinea>
+    </LineaDetalle>
+  </DetalleServicio>
+  <ResumenFactura>
+    <CodigoTipoMoneda>
+      <CodigoMoneda>CRC</CodigoMoneda>
+      <TipoCambio>1</TipoCambio>
+    </CodigoTipoMoneda>
+    <TotalServGravados>0.00000</TotalServGravados>
+    <TotalServExentos>0</TotalServExentos>
+    <TotalServExonerado>0</TotalServExonerado>
+    <TotalServNoSujeto>0</TotalServNoSujeto>
+    <TotalMercanciasGravadas>71061.90000</TotalMercanciasGravadas>
+    <TotalMercanciasExentas>0</TotalMercanciasExentas>
+    <TotalMercExonerada>0.00000</TotalMercExonerada>
+    <TotalMercNoSujeta>0</TotalMercNoSujeta>
+    <TotalGravado>71061.90000</TotalGravado>
+    <TotalExento>0</TotalExento>
+    <TotalExonerado>0.00000</TotalExonerado>
+    <TotalNoSujeto>0</TotalNoSujeto>
+    <TotalVenta>71061.90000</TotalVenta>
+    <TotalDescuentos>14212.38000</TotalDescuentos>
+    <TotalVentaNeta>56849.52000</TotalVentaNeta>
+    <TotalDesgloseImpuesto>
+      <Codigo>01</Codigo>
+      <CodigoTarifaIVA>08</CodigoTarifaIVA>
+      <TotalMontoImpuesto>7390.43760</TotalMontoImpuesto>
+    </TotalDesgloseImpuesto>
+    <TotalImpuesto>7390.43760</TotalImpuesto>
+    <TotalImpAsumEmisorFabrica>0</TotalImpAsumEmisorFabrica>
+    <TotalIVADevuelto>0</TotalIVADevuelto>
+    <TotalOtrosCargos>0</TotalOtrosCargos>
+    <TotalComprobante>64239.96000</TotalComprobante>
+  </ResumenFactura>
+  <Otros>
+    <OtroTexto codigo="OrdenCompra">NA</OtroTexto>
+    <OtroContenido>832063087015</OtroContenido>
+  </Otros>
+<ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#" Id="Signature-f9e4b497-46b0-4640-920e-02cc858ee59d"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256" /><ds:Reference Id="Reference-9e06cb02-c20b-4686-a67d-10d07078a3e7" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>A3w0jpyLELcnyDVGK6MJI+JLOjs86fKjVy/3/1BXJ0Y=</ds:DigestValue></ds:Reference><ds:Reference Id="ReferenceKeyInfo" URI="#KeyInfoId-Signature-f9e4b497-46b0-4640-920e-02cc858ee59d"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>Q2uxz5XRK/DcLwl2lMBmw9Z15t8aquylehrexCw4Ni4=</ds:DigestValue></ds:Reference><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#SignedProperties-Signature-f9e4b497-46b0-4640-920e-02cc858ee59d"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>+J9IJ65TUvquJJez755fAc6tiov4h64u46mnT32VYLE=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="SignatureValue-f9e4b497-46b0-4640-920e-02cc858ee59d">Og/N3hyfmd4Ist4CqrjT1AJePSzsEtVXNrE0hzmVqOjsHn6HKt0tz8tXCei/tyOKZnKTHqpZnCnzbZtxgdQuk6LyyoAMr0DiN+/NyZ9UJEMNHWkuJkOCVWSJCH1dPxGsLIZdWK6Kv+wQfffPqby5mzmWQ7MNUfygNPlMkKVd+Z6O9+WJ2O4eWjC18dovmC6p5FPp3m0R1lLvTPH53lOWMBwWQeRgCASZIigEN6jRC2zDMqx6axXw8T+8NWtr63kvt4UhdEuAOGRUbCEHdZv/GiuggTrXOQ8SH2f+qRIWA8rQP7kVfjViuohRibAB6ZrG63Hm2FKe1jCZUM6Xd1GhOg==</ds:SignatureValue><ds:KeyInfo Id="KeyInfoId-Signature-f9e4b497-46b0-4640-920e-02cc858ee59d"><ds:X509Data><ds:X509Certificate>MIIFHjCCAwagAwIBAgIGAYezYfITMA0GCSqGSIb3DQEBCwUAMFoxCzAJBgNVBAYTAkNSMR8wHQYDVQQKDBZNSU5JU1RFUklPIERFIEhBQ0lFTkRBMQwwCgYDVQQLDANER1QxHDAaBgNVBAMME0NBIFBFUlNPTkEgSlVSSURJQ0EwHhcNMjMwNDI0MTMwOTEzWhcNMjcwNDIzMTMwOTEzWjB5MRkwFwYDVQQFExBDUEotMy0xMDEtMDIyNDM1MQswCQYDVQQGEwJDUjEZMBcGA1UECgwQUEVSU09OQSBKVVJJRElDQTEMMAoGA1UECwwDQ1BKMSYwJAYDVQQDDB1TVVIgUVVJTUlDQSwgU09DSUVEQUQgQU5PTklNQTCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBANEqzklfeamKP9eY9g8CdbCm6V6Q597AhHVMWVQiypBxTv0YHMQ2pRHW7g0i0Hmrufnz4glVYOtC7Ix97kdtn6ghRHK07mNntZqa5mxba4+TsuxuYf8xU/7WR6Osf5RrEz7PKMTN2X196nwAOVr//sSrHOP27i/QFyGyaOCRNClA/saG2vKKnDF3zdO2dWkwQ3sw2Lbh/BhJZFysB486ghW+xTQJqUms93Rjx8Md0efNtO2Rg+GbHSTFxNTHfyEZJVls/v7TXVCSwJevHO8j2KkRAK8ZTt4yKh9oPLV/cljX8UW/tp9RVG16Yu5+y5MMww98kKZkZY4FvLiUwZL9qDECAwEAAaOByjCBxzAfBgNVHSMEGDAWgBQ7bVf11nzpnhACIEHjvRrMz7NOlTAdBgNVHQ4EFgQU3hDw8Tyk5oL/2PuFyaqYly35WvkwCwYDVR0PBAQDAgbAMBMGA1UdJQQMMAoGCCsGAQUFBwMEMGMGCCsGAQUFBwEBBFcwVTBTBggrBgEFBQcwAoZHaHR0cHM6Ly9wa2kuY29tcHJvYmFudGVzZWxlY3Ryb25pY29zLmdvLmNyL3Byb2QvaW50ZXJtZWRpYXRlLXBqLXBlbS5jcnQwDQYJKoZIhvcNAQELBQADggIBAAgkjssvYtc6apJDCaDKNEltixV9Uf0B09rF3R972MG5fD5TxRXRck0LeDsw5QZmEvoo+D34whLgF9wQ7GDjy8JsAWTjcc9UzIv2JA9hLnL1Dh+pRn/A/FiW41LLPI5YSdRHtrDDrnSgDusKtIpWBCIL/VN57b/34pW9nn1DZ7IaLWtGPJ8MgO2q144qQPcAA12w8RRYlAWi1EtbhEltwxBY2YMLOK91AyEsSg7J6YU+d6Kjmar9IrK0buPn7R4cRE/bnbGzHIKRkWX1vnTQtF6GkHbO62kpeSTF13/lWTHhTxEEBYb7KAaV5GfUzomtmQTSUFq64u70gD320BrpJrXh6jnpoUDSjVYoZQVUKMFA8lp6oxgr1vgFs+aQYaW/YZTEjRrUhE1X5p/ZCqqIX+cWS9KuSJ2l93fQjIqWSisUQ1oPGNhlRR54uSeoNFyT79CiAIvW3CnE64ihuvWg9LunU275FcZL3ZatudM4fbW/c13rGqXd6hY88Dsd4J9M1AJf/00d5vA11vuB4KFHoPj6mU7Gzdzb05x0XQCNK/iORHWLdASB/lv/eA7yLVjuD872GpsxKuiEqQyO99RF2q0YI36tPjU0e243M3aTa9doMF3DG+Tp7xgUP8Ff9vi5FhAkKX8LPSq/+/GL0Tw5h+w4YLDe3VogTJhlKuwVmQh4</ds:X509Certificate></ds:X509Data><ds:KeyValue><ds:RSAKeyValue><ds:Modulus>0SrOSV95qYo/15j2DwJ1sKbpXpDn3sCEdUxZVCLKkHFO/RgcxDalEdbuDSLQeau5+fPiCVVg60LsjH3uR22fqCFEcrTuY2e1mprmbFtrj5Oy7G5h/zFT/tZHo6x/lGsTPs8oxM3ZfX3qfAA5Wv/+xKsc4/buL9AXIbJo4JE0KUD+xoba8oqcMXfN07Z1aTBDezDYtuH8GElkXKwHjzqCFb7FNAmpSaz3dGPHwx3R58207ZGD4ZsdJMXE1Md/IRklWWz+/tNdUJLAl68c7yPYqREArxlO3jIqH2g8tX9yWNfxRb+2n1FUbXpi7n7LkwzDD3yQpmRljgW8uJTBkv2oMQ==</ds:Modulus><ds:Exponent>AQAB</ds:Exponent></ds:RSAKeyValue></ds:KeyValue></ds:KeyInfo><ds:Object Id="XadesObjectId-1a075bf8-b99f-4a8e-8231-a8340e47ddc1"><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Id="QualifyingProperties-7238f515-dd3c-40ce-a516-a62a7b598c6f" Target="#Signature-f9e4b497-46b0-4640-920e-02cc858ee59d"><xades:SignedProperties Id="SignedProperties-Signature-f9e4b497-46b0-4640-920e-02cc858ee59d"><xades:SignedSignatureProperties><xades:SigningTime>2026-12-03T16:21:40-06:00</xades:SigningTime><xades:SigningCertificate><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>o481EmTr6ywFAaLj4b/Ojda4RQlI1tajITenlXP5ai0=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName>CN=CA PERSONA JURIDICA, OU=DGT, O=MINISTERIO DE HACIENDA, C=CR</ds:X509IssuerName><ds:X509SerialNumber>1682341753363</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert></xades:SigningCertificate><xades:SignaturePolicyIdentifier><xades:SignaturePolicyId><xades:SigPolicyId><xades:Identifier>https://tribunet.hacienda.go.cr/docs/esquemas/2016/v4/Resolucion%20Comprobantes%20Electronicos%20%20DGT-R-48-2016.pdf</xades:Identifier><xades:Description /></xades:SigPolicyId><xades:SigPolicyHash><ds:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" /><ds:DigestValue>NmI5Njk1ZThkNzI0MmIzMGJmZDAyNDc4YjUwNzkzODM2NTBiOWUxNTBkMmI2YjgzYzZjM2I5NTZlNDQ4OWQzMQ==</ds:DigestValue></xades:SigPolicyHash></xades:SignaturePolicyId></xades:SignaturePolicyIdentifier><xades:SignerRole><xades:ClaimedRoles><xades:ClaimedRole>emisor</xades:ClaimedRole></xades:ClaimedRoles></xades:SignerRole></xades:SignedSignatureProperties><xades:SignedDataObjectProperties><xades:DataObjectFormat ObjectReference="#Reference-9e06cb02-c20b-4686-a67d-10d07078a3e7"><xades:MimeType>text/xml</xades:MimeType><xades:Encoding>UTF-8</xades:Encoding></xades:DataObjectFormat></xades:SignedDataObjectProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></FacturaElectronica>

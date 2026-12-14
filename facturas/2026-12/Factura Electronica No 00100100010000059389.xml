@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FacturaElectronica xsi:schemaLocation="https://cdn.comprobanteselectronicos.go.cr/xml-schemas/v4.4/facturaElectronica https://cdn.comprobanteselectronicos.go.cr/xml-schemas/v4.4/facturaElectronica" xmlns="https://cdn.comprobanteselectronicos.go.cr/xml-schemas/v4.4/facturaElectronica" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+  <Clave>50606122600310169035300100100010000059389101648560</Clave>
+  <ProveedorSistemas>3101912274</ProveedorSistemas>
+  <CodigoActividadEmisor>4730.0</CodigoActividadEmisor>
+  <CodigoActividadReceptor>5510.1</CodigoActividadReceptor>
+  <NumeroConsecutivo>00100100010000059389</NumeroConsecutivo>
+  <FechaEmision>2026-12-06T15:51:18-06:00</FechaEmision>
+  <Emisor>
+    <Nombre>Estación de servicio GS La Colonia S.A.</Nombre>
+    <Identificacion>
+      <Tipo>02</Tipo>
+      <Numero>3101690353</Numero>
+    </Identificacion>
+    <NombreComercial>GS La Colonia</NombreComercial>
+    <Ubicacion>
+      <Provincia>6</Provincia>
+      <Canton>05</Canton>
+      <Distrito>04</Distrito>
+      <OtrasSenas>1 KM al Sur del Puente sobre el Río Uvita, diagonal a la entrada de Playa La Colonia</OtrasSenas>
+    </Ubicacion>
+    <Telefono>
+      <CodigoPais>506</CodigoPais>
+      <NumTelefono>21001581</NumTelefono>
+    </Telefono>
+    <CorreoElectronico>noreply@gslacolonia.com</CorreoElectronico>
+  </Emisor>
+  <Receptor>
+    <Nombre>canavida</Nombre>
+    <Identificacion>
+      <Tipo>02</Tipo>
+      <Numero>3102777726</Numero>
+    </Identificacion>
+    <NombreComercial>canavida</NombreComercial>
+    <Ubicacion>
+      <Provincia>1</Provincia>
+      <Canton>01</Canton>
+      <Distrito>01</Distrito>
+      <OtrasSenas>_____</OtrasSenas>
+    </Ubicacion>
+    <Telefono>
+      <CodigoPais>506</CodigoPais>
+      <NumTelefono>88888888</NumTelefono>
+    </Telefono>
+    <CorreoElectronico>factura@canavida.com</CorreoElectronico>
+  </Receptor>
+  <CondicionVenta>01</CondicionVenta>
+  <DetalleServicio>
+    <LineaDetalle>
+      <NumeroLinea>1</NumeroLinea>
+      <CodigoCABYS>3336001000200</CodigoCABYS>
+      <CodigoComercial>
+        <Tipo>01</Tipo>
+        <Codigo>3</Codigo>
+      </CodigoComercial>
+      <Cantidad>45.856</Cantidad>
+      <UnidadMedida>Unid</UnidadMedida>
+      <TipoTransaccion>01</TipoTransaccion>
+      <Detalle>Diesel - 262118</Detalle>
+      <PrecioUnitario>807.00</PrecioUnitario>
+      <MontoTotal>37006.00</MontoTotal>
+      <SubTotal>37006.00</SubTotal>
+      <BaseImponible>37006.00</BaseImponible>
+      <Impuesto>
+        <Codigo>01</Codigo>
+        <CodigoTarifaIVA>01</CodigoTarifaIVA>
+        <Tarifa>0.00</Tarifa>
+        <Monto>0.00</Monto>
+      </Impuesto>
+      <ImpuestoAsumidoEmisorFabrica>0.00</ImpuestoAsumidoEmisorFabrica>
+      <ImpuestoNeto>0.00</ImpuestoNeto>
+      <MontoTotalLinea>37006.00</MontoTotalLinea>
+    </LineaDetalle>
+  </DetalleServicio>
+  <ResumenFactura>
+    <CodigoTipoMoneda>
+      <CodigoMoneda>CRC</CodigoMoneda>
+      <TipoCambio>1.00</TipoCambio>
+    </CodigoTipoMoneda>
+    <TotalServGravados>0.00</TotalServGravados>
+    <TotalServExentos>0.00</TotalServExentos>
+    <TotalServExonerado>0.00</TotalServExonerado>
+    <TotalServNoSujeto>0.00</TotalServNoSujeto>
+    <TotalMercanciasGravadas>0.00</TotalMercanciasGravadas>
+    <TotalMercanciasExentas>0.00</TotalMercanciasExentas>
+    <TotalMercExonerada>0.00</TotalMercExonerada>
+    <TotalMercNoSujeta>37006.00</TotalMercNoSujeta>
+    <TotalGravado>0.00</TotalGravado>
+    <TotalExento>0.00</TotalExento>
+    <TotalExonerado>0.00</TotalExonerado>
+    <TotalNoSujeto>37006.00</TotalNoSujeto>
+    <TotalVenta>37006.00</TotalVenta>
+    <TotalDescuentos>0.00</TotalDescuentos>
+    <TotalVentaNeta>37006.00</TotalVentaNeta>
+    <TotalDesgloseImpuesto>
+      <Codigo>01</Codigo>
+      <CodigoTarifaIVA>01</CodigoTarifaIVA>
+      <TotalMontoImpuesto>0.00</TotalMontoImpuesto>
+    </TotalDesgloseImpuesto>
+    <TotalImpuesto>0.00</TotalImpuesto>
+    <TotalImpAsumEmisorFabrica>0.00</TotalImpAsumEmisorFabrica>
+    <MedioPago>
+      <TipoMedioPago>01</TipoMedioPago>
+      <TotalMedioPago>37006.00</TotalMedioPago>
+    </MedioPago>
+    <TotalComprobante>37006.00</TotalComprobante>
+  </ResumenFactura>
+  <InformacionReferencia>
+    <TipoDocIR>08</TipoDocIR>
+    <Numero>_</Numero>
+    <FechaEmisionIR>2026-12-06T21:52:21-06:00</FechaEmisionIR>
+    <Codigo>05</Codigo>
+    <Razon>Número Pedido Compra</Razon>
+  </InformacionReferencia>
+  <Otros>
+    <OtroTexto>Actividad Economica: 5510.1
+
+
+E/S La Colonia
+
+Factura 250761
+
+ID Despacho:262118
+Fecha:6/12/2026 03:50:05 p. m.
+Posicion:5
+Pistero:ADRIAN DELGADO ALTAMIRANO
+
+
+Cliente:canavida
+Cedula:3102777726
+
+
+Placa:.
+Chofer:
+Kilometraje: 0
+Comentario: 
+Orden De Compra:
+Modo de pago:Efectivo
+Horaje:0
+
+
+Combustible:Diesel
+Monto:¢37,006
+Volumen:45.856L
+</OtroTexto>
+  </Otros>
+<ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#" Id="Signature-5d2fe09f-e7b9-49bb-9cf2-e6504810decb"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256" /><ds:Reference Id="Reference-00c0cde8-6642-4acc-afad-879a9d78f848" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>O6atIK0BIJ2vVx275jw4PQ+khMDXZAdBmZOGlCBRVys=</ds:DigestValue></ds:Reference><ds:Reference Id="ReferenceKeyInfo" URI="#KeyInfoId-Signature-5d2fe09f-e7b9-49bb-9cf2-e6504810decb"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>ke2VbiWpJ7Odd893yhqWvA9AAWAw7TgPiweihNZ9zEU=</ds:DigestValue></ds:Reference><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#SignedProperties-Signature-5d2fe09f-e7b9-49bb-9cf2-e6504810decb"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>pjsDC8tPpWIyf3n4Tt2z0ikvwAwMe8/xUXijcyMXy+k=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="SignatureValue-5d2fe09f-e7b9-49bb-9cf2-e6504810decb">hE6fc+Na0/Hls9x9sUIOldqLMOopNQKiJlEYOwJzADofoDmNjEtatNQtZUMeKEGwniY57Lhq2N3cVITkcDlG5z/URoCL512NTwV1jyU0Cplc+OOy4lIDaDFEZtCel76Et+DbCtj/udwTDIWtYvug5sjdbHTQy4BQMTwdbimyyyAMn4lPRTxit9wNMIkmgfeWuaoYVbg6aKqOqN4c2PSKHCMLhFBx9a4CE17EEnwUPTdBQXqgzR5SJoZKnBGyd6H3R1TJqBRBwRVv2wE3vkqFPBDgKfHRJBP3tk/ctNaaImRBZdoG7ZtXP7dXbzOUr4e9fZ+LbmWTcr8opFYITgmA1A==</ds:SignatureValue><ds:KeyInfo Id="KeyInfoId-Signature-5d2fe09f-e7b9-49bb-9cf2-e6504810decb"><ds:X509Data><ds:X509Certificate>MIIFHzCCAwegAwIBAgIGAaHqPjXoMA0GCSqGSIb3DQEBCwUAMFoxCzAJBgNVBAYTAkNSMR8wHQYDVQQKDBZNSU5JU1RFUklPIERFIEhBQ0lFTkRBMQwwCgYDVQQLDANER1QxHDAaBgNVBAMME0NBIFBFUlNPTkEgSlVSSURJQ0EwHhcNMjYxMTE3MTYwMTQ4WhcNMzAxMTE2MTYwMTQ4WjB6MRkwFwYDVQQFExBDUEotMy0xMDEtNjkwMzUzMQswCQYDVQQGEwJDUjEZMBcGA1UECgwQUEVSU09OQSBKVVJJRElDQTEMMAoGA1UECwwDQ1BKMScwJQYDVQQDDB5HUyBMQSBDT0xPTklBIFNPQ0lFREFEIEFOT05JTUEwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQCsNeNhiwa9v7Bzujupqt4PuFxL17fQj8m4XwkQ1R3guIRq4r7NoqOSAKAwFpPGepQUqvFhsI93HSrHw9hmhDas6vgjzaDGEkv5CmwMt3bBb3e5U0zO4iUG0i1/6xDwusIsX1VixjziEJVjLEJR1XBeBbDYQpPLFbZuNdOaY5rx4TonYyySAL2KbZaNIJXva/mqsxe3eTge23Qaqjo/T8KNaTFfGiKBOZfjrduJlpqjtIzMAsH4VVbI3praCDb/15z65eSxfuSove9edHpoMW4qz+XlG8wqJE1iRl9Tk2nzXmP4BeCw2yHt8HhERvQBKTN0L4zk5Gb25i6E/4/GTll9AgMBAAGjgcowgccwHwYDVR0jBBgwFoAUO21X9dZ86Z4QAiBB470azM+zTpUwHQYDVR0OBBYEFD0IVASIot8Y/D5pW/ScrMkAZAvhMAsGA1UdDwQEAwIGwDATBgNVHSUEDDAKBggrBgEFBQcDBDBjBggrBgEFBQcBAQRXMFUwUwYIKwYBBQUHMAKGR2h0dHBzOi8vcGtpLmNvbXByb2JhbnRlc2VsZWN0cm9uaWNvcy5nby5jci9wcm9kL2ludGVybWVkaWF0ZS1wai1wZW0uY3J0MA0GCSqGSIb3DQEBCwUAA4ICAQCa7yW83H4Z3CKj//ugUs92brcwhlZ8fJSPjarOPSymL0aUCxYCwuEF4Ec8cur4ZLkmSnBAFNvMhfuSIS+MhckNpty/2ZDSgQjMTdjsCg0crp23KqBqiasvs5jbr9v0s/Fs8FeYYg4+7g8RJY3+bUbhZY0MUN26MOVQxljFHUJBctoIa2jZCP9RZlYZ87xXQz6+s+8YkaA/KgH9RV3HCGCOjmM6au0GWgvN0tCuj+swtQMDBtlvPNhx80imFflMpmutoG+56vhfzC/tXnnA4ZDQkc2vpgSJ/jRgpDTOqVXzG7ifFSJwrQ1f0yOL8kpan2/mFRwHSdL6kv4ZvMKzxCu4Lb6NG8xGB1hcx6PaWl4sNtG0KX70rQJpMINTGcqcGx+FDfndKHDzGQu8gCDHYFJ/ovTbs1qnCoMLrWCi+bx/ZAcHrdHdb1PmCMKixwuLMVKWyb8OsTjl6xihhSrvne97OyUikWZlZip4/f6b0mqy/fJNcIA+eRpRUjQtG7jJ4wGvfemX+5dJvsiK35VSEWmUO533EWx4MdDH7GnOACMUlC+hR2d381Oc9PI5LAX46LuNzhjRoGGVshNZh3CTrjF7Hn5HTZ5JuT7g3rqg4TYGcYrzJxCsLNseMEUjq+tWuBf/M4yMwz6v+K5yxaHl4v4oaarCXoJ8MB/+jh2cMq7m9Q==</ds:X509Certificate></ds:X509Data><ds:KeyValue><ds:RSAKeyValue><ds:Modulus>rDXjYYsGvb+wc7o7qareD7hcS9e30I/JuF8JENUd4LiEauK+zaKjkgCgMBaTxnqUFKrxYbCPdx0qx8PYZoQ2rOr4I82gxhJL+QpsDLd2wW93uVNMzuIlBtItf+sQ8LrCLF9VYsY84hCVYyxCUdVwXgWw2EKTyxW2bjXTmmOa8eE6J2MskgC9im2WjSCV72v5qrMXt3k4Htt0Gqo6P0/CjWkxXxoigTmX463biZaao7SMzALB+FVWyN6a2gg2/9ec+uXksX7kqL3vXnR6aDFuKs/l5RvMKiRNYkZfU5Np815j+AXgsNsh7fB4REb0ASkzdC+M5ORm9uYuhP+Pxk5ZfQ==</ds:Modulus><ds:Exponent>AQAB</ds:Exponent></ds:RSAKeyValue></ds:KeyValue></ds:KeyInfo><ds:Object Id="XadesObjectId-4693c50f-a838-4b1d-8387-736f923b0040"><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Id="QualifyingProperties-cbc56258-ac4c-4b2a-b62b-ec151f999e7c" Target="#Signature-5d2fe09f-e7b9-49bb-9cf2-e6504810decb"><xades:SignedProperties Id="SignedProperties-Signature-5d2fe09f-e7b9-49bb-9cf2-e6504810decb"><xades:SignedSignatureProperties><xades:SigningTime>2026-12-06T21:52:08+00:00</xades:SigningTime><xades:SigningCertificate><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>L95aEc3BkOJZ0s2DNXSuLD0P9Aml/e/gedAwP3wkMxo=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName>CN=CA PERSONA JURIDICA, OU=DGT, O=MINISTERIO DE HACIENDA, C=CR</ds:X509IssuerName><ds:X509SerialNumber>1794931308008</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert></xades:SigningCertificate><xades:SignaturePolicyIdentifier><xades:SignaturePolicyId><xades:SigPolicyId><xades:Identifier>https://tribunet.hacienda.go.cr/docs/esquemas/2016/v4.1/Resolucion_Comprobantes_Electronicos_DGT-R-48-2016.pdf</xades:Identifier><xades:Description /></xades:SigPolicyId><xades:SigPolicyHash><ds:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" /><ds:DigestValue>Ohixl6upD6av8N7pEvDABhEL6hM=</ds:DigestValue></xades:SigPolicyHash></xades:SignaturePolicyId></xades:SignaturePolicyIdentifier><xades:SignerRole><xades:ClaimedRoles><xades:ClaimedRole>Obligado Tributario</xades:ClaimedRole></xades:ClaimedRoles></xades:SignerRole></xades:SignedSignatureProperties><xades:SignedDataObjectProperties><xades:DataObjectFormat ObjectReference="#Reference-00c0cde8-6642-4acc-afad-879a9d78f848"><xades:MimeType>text/xml</xades:MimeType><xades:Encoding>UTF-8</xades:Encoding></xades:DataObjectFormat></xades:SignedDataObjectProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></FacturaElectronica>

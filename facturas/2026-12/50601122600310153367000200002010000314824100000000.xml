@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FacturaElectronica xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="https://cdn.comprobanteselectronicos.go.cr/xml-schemas/v4.4/facturaElectronica">
+  <Clave>50601122600310153367000200002010000314824100000000</Clave>
+  <ProveedorSistemas>3101769529</ProveedorSistemas>
+  <CodigoActividadEmisor>4752.1</CodigoActividadEmisor>
+  <CodigoActividadReceptor>5510.1</CodigoActividadReceptor>
+  <NumeroConsecutivo>00200002010000314824</NumeroConsecutivo>
+  <FechaEmision>2026-12-01T10:48:00</FechaEmision>
+  <Emisor>
+    <Nombre>FIXSUR CCH, S.A.</Nombre>
+    <Identificacion>
+      <Tipo>02</Tipo>
+      <Numero>3101533670</Numero>
+    </Identificacion>
+    <NombreComercial>FIXSUR CCH, S.A.</NombreComercial>
+    <Ubicacion>
+      <Provincia>1</Provincia>
+      <Canton>19</Canton>
+      <Distrito>01</Distrito>
+      <Barrio>Santa Cecilia</Barrio>
+      <OtrasSenas>600 Metros Plaza Monte General, Daniel Flores</OtrasSenas>
+    </Ubicacion>
+    <Telefono>
+      <CodigoPais>506</CodigoPais>
+      <NumTelefono>27709600</NumTelefono>
+    </Telefono>
+    <CorreoElectronico>servicio@fixur.com</CorreoElectronico>
+  </Emisor>
+  <Receptor>
+    <Nombre>CANAVIDA SRL</Nombre>
+    <Identificacion>
+      <Tipo>02</Tipo>
+      <Numero>3102777726</Numero>
+    </Identificacion>
+    <NombreComercial>CANAVIDA SRL</NombreComercial>
+    <Ubicacion>
+      <Provincia>1</Provincia>
+      <Canton>19</Canton>
+      <Distrito>01</Distrito>
+      <Barrio>Santa Cecilia</Barrio>
+      <OtrasSenas>PEREZ CENTRO</OtrasSenas>
+    </Ubicacion>
+    <CorreoElectronico>factura@canavida.com</CorreoElectronico>
+  </Receptor>
+  <CondicionVenta>01</CondicionVenta>
+  <DetalleServicio>
+    <LineaDetalle>
+      <NumeroLinea>1</NumeroLinea>
+      <CodigoCABYS>3338000999900</CodigoCABYS>
+      <CodigoComercial>
+        <Tipo>01</Tipo>
+        <Codigo>1202-00052</Codigo>
+      </CodigoComercial>
+      <Cantidad>2.000</Cantidad>
+      <UnidadMedida>Unid</UnidadMedida>
+      <TipoTransaccion>01</TipoTransaccion>
+      <UnidadMedidaComercial />
+      <Detalle>LUBRICANTE WD-40 9 OZ FLEXITAPA #52107</Detalle>
+      <RegistroMedicamento />
+      <FormaFarmaceutica />
+      <PrecioUnitario>3725.66</PrecioUnitario>
+      <MontoTotal>7451.32000</MontoTotal>
+      <SubTotal>7451.32000</SubTotal>
+      <BaseImponible>7451.32000</BaseImponible>
+      <Impuesto>
+        <Codigo>01</Codigo>
+        <CodigoTarifaIVA>08</CodigoTarifaIVA>
+        <Tarifa>13.00</Tarifa>
+        <Monto>968.67160</Monto>
+      </Impuesto>
+      <ImpuestoAsumidoEmisorFabrica>0.00000</ImpuestoAsumidoEmisorFabrica>
+      <ImpuestoNeto>968.67160</ImpuestoNeto>
+      <MontoTotalLinea>8419.99160</MontoTotalLinea>
+    </LineaDetalle>
+    <LineaDetalle>
+      <NumeroLinea>2</NumeroLinea>
+      <CodigoCABYS>4299201029900</CodigoCABYS>
+      <CodigoComercial>
+        <Tipo>01</Tipo>
+        <Codigo>0505-00165</Codigo>
+      </CodigoComercial>
+      <Cantidad>1.000</Cantidad>
+      <UnidadMedida>Unid</UnidadMedida>
+      <TipoTransaccion>01</TipoTransaccion>
+      <UnidadMedidaComercial />
+      <Detalle>CERRADURA MANIJA YALE DOVER ENTRADA #1607-US26D</Detalle>
+      <RegistroMedicamento />
+      <FormaFarmaceutica />
+      <PrecioUnitario>11836.28</PrecioUnitario>
+      <MontoTotal>11836.28000</MontoTotal>
+      <SubTotal>11836.28000</SubTotal>
+      <BaseImponible>11836.28000</BaseImponible>
+      <Impuesto>
+        <Codigo>01</Codigo>
+        <CodigoTarifaIVA>08</CodigoTarifaIVA>
+        <Tarifa>13.00</Tarifa>
+        <Monto>1538.71640</Monto>
+      </Impuesto>
+      <ImpuestoAsumidoEmisorFabrica>0.00000</ImpuestoAsumidoEmisorFabrica>
+      <ImpuestoNeto>1538.71640</ImpuestoNeto>
+      <MontoTotalLinea>13374.99640</MontoTotalLinea>
+    </LineaDetalle>
+    <LineaDetalle>
+      <NumeroLinea>3</NumeroLinea>
+      <CodigoCABYS>2732099009900</CodigoCABYS>
+      <CodigoComercial>
+        <Tipo>01</Tipo>
+        <Codigo>1201-00176</Codigo>
+      </CodigoComercial>
+      <Cantidad>4.000</Cantidad>
+      <UnidadMedida>Unid</UnidadMedida>
+      <TipoTransaccion>01</TipoTransaccion>
+      <UnidadMedidaComercial />
+      <Detalle>LINGA ELASTICA EN 5/16 X 40"</Detalle>
+      <RegistroMedicamento />
+      <FormaFarmaceutica />
+      <PrecioUnitario>632.74</PrecioUnitario>
+      <MontoTotal>2530.96000</MontoTotal>
+      <SubTotal>2530.96000</SubTotal>
+      <BaseImponible>2530.96000</BaseImponible>
+      <Impuesto>
+        <Codigo>01</Codigo>
+        <CodigoTarifaIVA>08</CodigoTarifaIVA>
+        <Tarifa>13.00</Tarifa>
+        <Monto>329.02480</Monto>
+      </Impuesto>
+      <ImpuestoAsumidoEmisorFabrica>0.00000</ImpuestoAsumidoEmisorFabrica>
+      <ImpuestoNeto>329.02480</ImpuestoNeto>
+      <MontoTotalLinea>2859.98480</MontoTotalLinea>
+    </LineaDetalle>
+    <LineaDetalle>
+      <NumeroLinea>4</NumeroLinea>
+      <CodigoCABYS>2716001019900</CodigoCABYS>
+      <CodigoComercial>
+        <Tipo>01</Tipo>
+        <Codigo>1801-00007</Codigo>
+      </CodigoComercial>
+      <Cantidad>1.000</Cantidad>
+      <UnidadMedida>Unid</UnidadMedida>
+      <TipoTransaccion>01</TipoTransaccion>
+      <UnidadMedidaComercial />
+      <Detalle>LONA REFORZADA AZUL 2X3MTS TRUPER LT-23Z #15369</Detalle>
+      <RegistroMedicamento />
+      <FormaFarmaceutica />
+      <PrecioUnitario>4163.72</PrecioUnitario>
+      <MontoTotal>4163.72000</MontoTotal>
+      <SubTotal>4163.72000</SubTotal>
+      <BaseImponible>4163.72000</BaseImponible>
+      <Impuesto>
+        <Codigo>01</Codigo>
+        <CodigoTarifaIVA>08</CodigoTarifaIVA>
+        <Tarifa>13.00</Tarifa>
+        <Monto>541.28360</Monto>
+      </Impuesto>
+      <ImpuestoAsumidoEmisorFabrica>0.00000</ImpuestoAsumidoEmisorFabrica>
+      <ImpuestoNeto>541.28360</ImpuestoNeto>
+      <MontoTotalLinea>4705.00360</MontoTotalLinea>
+    </LineaDetalle>
+  </DetalleServicio>
+  <ResumenFactura>
+    <CodigoTipoMoneda>
+      <CodigoMoneda>CRC</CodigoMoneda>
+      <TipoCambio>1.00000</TipoCambio>
+    </CodigoTipoMoneda>
+    <TotalServGravados>0.00000</TotalServGravados>
+    <TotalServExentos>0.00000</TotalServExentos>
+    <TotalServExonerado>0.00000</TotalServExonerado>
+    <TotalServNoSujeto>0.00000</TotalServNoSujeto>
+    <TotalMercanciasGravadas>25982.28000</TotalMercanciasGravadas>
+    <TotalMercanciasExentas>0.00000</TotalMercanciasExentas>
+    <TotalMercExonerada>0.00000</TotalMercExonerada>
+    <TotalMercNoSujeta>0.00000</TotalMercNoSujeta>
+    <TotalGravado>25982.28000</TotalGravado>
+    <TotalExento>0.00000</TotalExento>
+    <TotalExonerado>0.00000</TotalExonerado>
+    <TotalNoSujeto>0.00000</TotalNoSujeto>
+    <TotalVenta>25982.28000</TotalVenta>
+    <TotalDescuentos>0.00000</TotalDescuentos>
+    <TotalVentaNeta>25982.28000</TotalVentaNeta>
+    <TotalDesgloseImpuesto>
+      <Codigo>01</Codigo>
+      <CodigoTarifaIVA>08</CodigoTarifaIVA>
+      <TotalMontoImpuesto>3377.69640</TotalMontoImpuesto>
+    </TotalDesgloseImpuesto>
+    <TotalImpuesto>3377.69640</TotalImpuesto>
+    <TotalIVADevuelto>0.00000</TotalIVADevuelto>
+    <TotalOtrosCargos>0.00000</TotalOtrosCargos>
+    <MedioPago>
+      <TipoMedioPago>02</TipoMedioPago>
+      <TotalMedioPago>29359.97640</TotalMedioPago>
+    </MedioPago>
+    <TotalComprobante>29359.97640</TotalComprobante>
+  </ResumenFactura>
+<ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#" Id="Signature-2b1f5af9-3fd4-4d3b-8059-84b3887339c2"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" /><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256" /><ds:Reference Id="Reference-6fa231df-77d7-4bc1-8518-22bbb2c7bddb" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" /></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>7FRHl0OPMSs45ES/LXABvMMffFj5VdhzURt3VWnlkok=</ds:DigestValue></ds:Reference><ds:Reference Id="ReferenceKeyInfo" URI="#KeyInfoId-Signature-2b1f5af9-3fd4-4d3b-8059-84b3887339c2"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>yWgDHSB1CuDI820TuzOEVLB/0Zh8DQLfaZOBzLcZuTs=</ds:DigestValue></ds:Reference><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#SignedProperties-Signature-2b1f5af9-3fd4-4d3b-8059-84b3887339c2"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>j0RRUXu62olv0XaDUk/b7291WtmdGTNHg69oo7oTUVk=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="SignatureValue-2b1f5af9-3fd4-4d3b-8059-84b3887339c2">EU+ENvpU4yINaxE7piitDQhNeQqn6D0vqSvCSGTP+V/ot6L4iMfCkMRs9jC5yM4BVbV0e3+N3sBBBgTL3n7pHyaF/SFNiotriVKSVoESjt1drawnUR+p0X0cy+L50pHEme1HHEWIML7EJXr1EDg1+ZQBIFxHMla0DWNZ7Tt6VE1NibzhfQmqYaTO1foLVjQ8/DERcmcNnMiKSrqO06PmTpgWEGAgEio++SJVVRxN8oJqClNsuoHsPUARZQDPTyKgFJ9rBzt3bsQ3uaNTKYl1zGezaxOiM8gy/+an/FqVYyxPC3xtW+3OE14tqWlt6QUmMVJAvVVRlSPu2t/g2fTWww==</ds:SignatureValue><ds:KeyInfo Id="KeyInfoId-Signature-2b1f5af9-3fd4-4d3b-8059-84b3887339c2"><ds:X509Data><ds:X509Certificate>MIIFHDCCAwSgAwIBAgIGAYnRt+72MA0GCSqGSIb3DQEBCwUAMFoxCzAJBgNVBAYTAkNSMR8wHQYDVQQKDBZNSU5JU1RFUklPIERFIEhBQ0lFTkRBMQwwCgYDVQQLDANER1QxHDAaBgNVBAMME0NBIFBFUlNPTkEgSlVSSURJQ0EwHhcNMjMwODA3MjAzNzE5WhcNMjcwODA2MjAzNzE5WjB3MRkwFwYDVQQFExBDUEotMy0xMDEtNTMzNjcwMQswCQYDVQQGEwJDUjEZMBcGA1UECgwQUEVSU09OQSBKVVJJRElDQTEMMAoGA1UECwwDQ1BKMSQwIgYDVQQDDBtGSVhTVVIgQ0NIIFNPQ0lFREFEIEFOT05JTUEwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQCzBOk/HHyGvLw/mPiyFhWMB6oiUhAtuGsg0GoZeOvd1/TwFMK5HODRQo28f0cvgQi+8gKRsg8t8Z/Bur1y/+pYr1WGh06BSzzLvlScpl/k/pZQgXgE49td7LM41flR1CC+50Q5gi8AnNffxrc0S/kY77KYtZaWzmxsD2C9BHt6eMdAx3oLVkc+WkofYBL7JgKLfeyhssKXodfO9Ljvtr6s3YayFuAh4QW4Dlydljhx8/03ihcritFxKVh2YG7YlST11cFJn7ZUDYoB2BhyJI7Axom18zowBfKU4zTpS0dV4mstS7tVjfi3TbTZ06WriIXDE6ZHRtunNvRlHKaEGge5AgMBAAGjgcowgccwHwYDVR0jBBgwFoAUO21X9dZ86Z4QAiBB470azM+zTpUwHQYDVR0OBBYEFOhlAXCHoTTWGllf/MPDe0HHu9i8MAsGA1UdDwQEAwIGwDATBgNVHSUEDDAKBggrBgEFBQcDBDBjBggrBgEFBQcBAQRXMFUwUwYIKwYBBQUHMAKGR2h0dHBzOi8vcGtpLmNvbXByb2JhbnRlc2VsZWN0cm9uaWNvcy5nby5jci9wcm9kL2ludGVybWVkaWF0ZS1wai1wZW0uY3J0MA0GCSqGSIb3DQEBCwUAA4ICAQCEhEO1l0bVv58q14/jbtTUUNXb3m9v8p5A8jn39+exPH0s6xmg8cyoucK9YYA8uLSiPHI7ZHerhJO0vY9EaTT0qbHNme+AEvYm3PiXQXKbwzjPddG3virn2b0Oic4EA/uEQyUHhVvWJida5UxRRSY6b8Pfd63zJHD76q9+GqqXB6zt4GJKutwqBAun9MFPLmaWk7QE3wfFBzR64uee/BlyRT8+uCEnlRCvlVfcZ7+Hw8MiArkNF3ReqBBtcg3UPXryTbjzJf7Qn2/iOsDLP1nxdnTMVEKU7vCfHBfXdlnupL4/XEUckPswHC7pCJcZnzXj+2WVOwDUeCwRZt0PG9R38HZ9pgHTaPTBPojQ4WZwvh0HACyNxkdoAqGQtFlyFsy9EbR8LcEVh0xVuCojaWPGVjw1OfzxA4TSciFE9cR81lCh8V9fvklOoGE9lFX9n1pdRpTCdGypDK5m3J326gCAcpTZVY0uxxkt2xCL/JHR1BQvT5aSKj4v6UFzgE/fzrXvx9vujyYuZZuDl0Tl4q7Sw5Dq0h24rysCM3k9iyg1IcqaEXmWIWyrR0+Z54a4K8BWdEiqPLE+vudH9tVPBXTCB4BY65VoAzsM50YhiTJE5c8h77QoH2HvopDfNzr393BeW7eOvBIjEThGmmnaLuWVZVhy21/6o86FLnyO1SFltQ==</ds:X509Certificate></ds:X509Data><ds:KeyValue><ds:RSAKeyValue><ds:Modulus>swTpPxx8hry8P5j4shYVjAeqIlIQLbhrINBqGXjr3df08BTCuRzg0UKNvH9HL4EIvvICkbIPLfGfwbq9cv/qWK9VhodOgUs8y75UnKZf5P6WUIF4BOPbXeyzONX5UdQgvudEOYIvAJzX38a3NEv5GO+ymLWWls5sbA9gvQR7enjHQMd6C1ZHPlpKH2AS+yYCi33sobLCl6HXzvS477a+rN2GshbgIeEFuA5cnZY4cfP9N4oXK4rRcSlYdmBu2JUk9dXBSZ+2VA2KAdgYciSOwMaJtfM6MAXylOM06UtHVeJrLUu7VY34t0202dOlq4iFwxOmR0bbpzb0ZRymhBoHuQ==</ds:Modulus><ds:Exponent>AQAB</ds:Exponent></ds:RSAKeyValue></ds:KeyValue></ds:KeyInfo><ds:Object Id="XadesObjectId-e31377b3-a94f-41bd-b0c2-ee7ea50cc0d1"><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Id="QualifyingProperties-0851c9d7-653f-43e4-a65f-8f74b34aa312" Target="#Signature-2b1f5af9-3fd4-4d3b-8059-84b3887339c2"><xades:SignedProperties Id="SignedProperties-Signature-2b1f5af9-3fd4-4d3b-8059-84b3887339c2"><xades:SignedSignatureProperties><xades:SigningTime>2026-12-01T10:49:03-06:00</xades:SigningTime><xades:SigningCertificate><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>eSGqMP+QRu9n1UPJrDDIn7iCB6bDKuNOyDCV1jmnm/s=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName>CN=CA PERSONA JURIDICA, OU=DGT, O=MINISTERIO DE HACIENDA, C=CR</ds:X509IssuerName><ds:X509SerialNumber>1691440639734</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert></xades:SigningCertificate><xades:SignaturePolicyIdentifier><xades:SignaturePolicyId><xades:SigPolicyId><xades:Identifier>https://atv.hacienda.go.cr/ATV/ComprobanteElectronico/docs/esquemas/2024/v4.4/Resoluci%C3%B3n_General_sobre_disposiciones_t%C3%A9cnicas_comprobantes_electr%C3%B3nicos_para_efectos_tributarios.pdf</xades:Identifier><xades:Description /></xades:SigPolicyId><xades:SigPolicyHash><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256" /><ds:DigestValue>DWxin1xWOeI8OuWQXazh4VjLWAaCLAA954em7DMh0h8=</ds:DigestValue></xades:SigPolicyHash></xades:SignaturePolicyId></xades:SignaturePolicyIdentifier><xades:SignerRole><xades:ClaimedRoles><xades:ClaimedRole>emisor</xades:ClaimedRole></xades:ClaimedRoles></xades:SignerRole></xades:SignedSignatureProperties><xades:SignedDataObjectProperties><xades:DataObjectFormat ObjectReference="#Reference-6fa231df-77d7-4bc1-8518-22bbb2c7bddb"><xades:MimeType>text/xml</xades:MimeType><xades:Encoding>UTF-8</xades:Encoding></xades:DataObjectFormat></xades:SignedDataObjectProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></FacturaElectronica>

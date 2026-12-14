@@ -1,0 +1,112 @@
+<?xml version="1.0"?>
+<FacturaElectronica xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="https://cdn.comprobanteselectronicos.go.cr/xml-schemas/v4.4/facturaElectronica" xsi:schemaLocation="https://cdn.comprobanteselectronicos.go.cr/xml-schemas/v4.4/facturaElectronica https://cdn.comprobanteselectronicos.go.cr/xml-schemas/v4.4/facturaElectronica.xsd">
+  <Clave>50604122600011104055400100001010000000090116703030</Clave>
+  <ProveedorSistemas>3101509284</ProveedorSistemas>
+  <CodigoActividadEmisor>4752.2</CodigoActividadEmisor>
+  <CodigoActividadReceptor>5510.1</CodigoActividadReceptor>
+  <NumeroConsecutivo>00100001010000000090</NumeroConsecutivo>
+  <FechaEmision>2026-12-04T14:54:33-06:00</FechaEmision>
+  <Emisor>
+    <Nombre>MARIO ARIAS SEGURA</Nombre>
+    <Identificacion>
+      <Tipo>01</Tipo>
+      <Numero>111040554</Numero>
+    </Identificacion>
+    <NombreComercial>MARIO ARIAS SEGURA</NombreComercial>
+    <Ubicacion>
+      <Provincia>1</Provincia>
+      <Canton>01</Canton>
+      <Distrito>01</Distrito>
+      <OtrasSenas>San Jos&#xE9;</OtrasSenas>
+    </Ubicacion>
+    <Telefono>
+      <CodigoPais>506</CodigoPais>
+      <NumTelefono>84637379</NumTelefono>
+    </Telefono>
+    <CorreoElectronico>detodovidrios4pz@gmail.com</CorreoElectronico>
+  </Emisor>
+  <Receptor>
+    <Nombre>Canavida SRL</Nombre>
+    <Identificacion>
+      <Tipo>02</Tipo>
+      <Numero>3102777726</Numero>
+    </Identificacion>
+    <Ubicacion>
+      <Provincia>6</Provincia>
+      <Canton>05</Canton>
+      <Distrito>04</Distrito>
+      <OtrasSenas>Uvita de Osa</OtrasSenas>
+    </Ubicacion>
+    <Telefono>
+      <CodigoPais>506</CodigoPais>
+      <NumTelefono>87942201</NumTelefono>
+    </Telefono>
+    <CorreoElectronico>factura@canavida.com</CorreoElectronico>
+  </Receptor>
+  <CondicionVenta>01</CondicionVenta>
+  <DetalleServicio>
+    <LineaDetalle>
+      <NumeroLinea>1</NumeroLinea>
+      <CodigoCABYS>5471000000000</CodigoCABYS>
+      <CodigoComercial>
+        <Tipo>01</Tipo>
+        <Codigo>01</Codigo>
+      </CodigoComercial>
+      <Cantidad>1</Cantidad>
+      <UnidadMedida>Otros</UnidadMedida>
+      <TipoTransaccion>01</TipoTransaccion>
+      <UnidadMedidaComercial>Otros</UnidadMedidaComercial>
+      <Detalle>Venta de 38 vidrios de diferentes medidas y grosores para muebles</Detalle>
+      <PrecioUnitario>152492.03540</PrecioUnitario>
+      <MontoTotal>152492.03540</MontoTotal>
+      <SubTotal>152492.03540</SubTotal>
+      <BaseImponible>152492.03540</BaseImponible>
+      <Impuesto>
+        <Codigo>01</Codigo>
+        <CodigoTarifaIVA>08</CodigoTarifaIVA>
+        <Tarifa>13</Tarifa>
+        <Monto>19823.96460</Monto>
+      </Impuesto>
+      <ImpuestoAsumidoEmisorFabrica>0.00000</ImpuestoAsumidoEmisorFabrica>
+      <ImpuestoNeto>19823.96460</ImpuestoNeto>
+      <MontoTotalLinea>172316.00000</MontoTotalLinea>
+    </LineaDetalle>
+  </DetalleServicio>
+  <ResumenFactura>
+    <CodigoTipoMoneda>
+      <CodigoMoneda>CRC</CodigoMoneda>
+      <TipoCambio>1</TipoCambio>
+    </CodigoTipoMoneda>
+    <TotalServGravados>152492.03540</TotalServGravados>
+    <TotalServExentos>0.00000</TotalServExentos>
+    <TotalServExonerado>0.00000</TotalServExonerado>
+    <TotalMercanciasGravadas>0.00000</TotalMercanciasGravadas>
+    <TotalMercanciasExentas>0.00000</TotalMercanciasExentas>
+    <TotalMercExonerada>0.00000</TotalMercExonerada>
+    <TotalGravado>152492.03540</TotalGravado>
+    <TotalExento>0.00000</TotalExento>
+    <TotalExonerado>0.00000</TotalExonerado>
+    <TotalVenta>152492.03540</TotalVenta>
+    <TotalDescuentos>0.00000</TotalDescuentos>
+    <TotalVentaNeta>152492.03540</TotalVentaNeta>
+    <TotalDesgloseImpuesto>
+      <Codigo>01</Codigo>
+      <CodigoTarifaIVA>08</CodigoTarifaIVA>
+      <TotalMontoImpuesto>19823.96460</TotalMontoImpuesto>
+    </TotalDesgloseImpuesto>
+    <TotalImpuesto>19823.96460</TotalImpuesto>
+    <TotalIVADevuelto>0.00000</TotalIVADevuelto>
+    <MedioPago>
+      <TipoMedioPago>04</TipoMedioPago>
+      <TotalMedioPago>172316.00000</TotalMedioPago>
+    </MedioPago>
+    <TotalComprobante>172316.00000</TotalComprobante>
+  </ResumenFactura>
+  <Otros>
+    <OtroTexto codigo="WMNumeroVendedor">1</OtroTexto>
+    <OtroTexto codigo="WMNumeroOrden">1</OtroTexto>
+    <OtroTexto codigo="WMEnviarGLN">1</OtroTexto>
+    <OtroTexto codigo="Otros">1</OtroTexto>
+    <OtroTexto codigo="nr">.....</OtroTexto>
+  </Otros>
+<ds:Signature Id="Signature-bd41ea60-2b74-b787-316e-f8daaf323e82"><ds:SignedInfo><ds:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/><ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/><ds:Reference Id="Reference-2f46c187-f574-19ae-056c-ebb20c37427c" URI=""><ds:Transforms><ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/></ds:Transforms><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>/YnKjFAfoE4mWjWwLNapy5E4a0edywqDN1or7X9Qqc0=</ds:DigestValue></ds:Reference><ds:Reference Id="ReferenceKeyInfo" URI="#KeyInfoId-Signature-bd41ea60-2b74-b787-316e-f8daaf323e82"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>Sn+pIlDdZlX6Y431dfLm7tzZGna/KO9VprqYWwQ2fP8=</ds:DigestValue></ds:Reference><ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#SignedProperties-Signature-bd41ea60-2b74-b787-316e-f8daaf323e82"><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>WN3hYUOlDfbPzhO5AwyxQutnMMb+0qwzGcAhcoticFM=</ds:DigestValue></ds:Reference></ds:SignedInfo><ds:SignatureValue Id="SignatureValue-54200163-b627-f63c-670d-5a9523aecbb5">D6hwL3at6IGXijmyodpoYk1dwVj3Q3uCVwRwUjVT5++PFzfa8yfBjTOCFYFs4cAB7bZqWHjXe/796YvUW94+g6e7TmNGQx0jtmZ86ei/nkr7/xX8TqYr0CS7Q0IUNbxWfQ3RhdNEV6Tt2gNUIaD8T5FPsbWM8VmOEeBbfhTBbKRW5REFiX9dZNQRa/bXZTGGA8uYcqmKxjTdouRZ17H8k+RwMAT60XIQyAS4joVsQL5buGyYERDALszm3lVb1weJb2saNCSGV8stRG7p14sdNUylFx/3EL5iDzAbTwy19lQwvBS5fxfflnBvpxf8ZIfKUPDvjKZ9YeJbhClaV8dDWg==</ds:SignatureValue><ds:KeyInfo Id="KeyInfoId-Signature-bd41ea60-2b74-b787-316e-f8daaf323e82"><ds:X509Data><ds:X509Certificate>MIIFQzCCAyugAwIBAgIGAZ03Nt4nMA0GCSqGSIb3DQEBCwUAMFgxCzAJBgNVBAYTAkNSMR8wHQYDVQQKDBZNSU5JU1RFUklPIERFIEhBQ0lFTkRBMQwwCgYDVQQLDANER1QxGjAYBgNVBAMMEUNBIFBFUlNPTkEgRklTSUNBMB4XDTI2MDMyOTAxMzAzNVoXDTMwMDMyODAxMzAzNVowgZ8xGTAXBgNVBAUTEENQRi0wMS0xMTA0LTA1NTQxFTATBgNVBAQMDEFSSUFTIFNFR1VSQTEUMBIGA1UEKgwLTUFSSU8gSEVOUlkxCzAJBgNVBAYTAkNSMRcwFQYDVQQKDA5QRVJTT05BIEZJU0lDQTEMMAoGA1UECwwDQ1BGMSEwHwYDVQQDDBhNQVJJTyBIRU5SWSBBUklBUyBTRUdVUkEwggEiMA0GCSqGSIb3DQEBAQUAA4IBDwAwggEKAoIBAQCc6vGoncl2juHJesNYe02+N0+DfZVDxzW7tdc9quRB5N+t8lWbrrH9XrSKYMA4vtyxptLm4VmiholVJaXP2Wfrhcx/R0lmPi51UD9QD74Vg5Zjo2qV/PYjMZDR8dTG7fcpErmpqunvGBTQUjKG3vzTm4xJDJbtf1eNH2OzAFua88BsnjPCjQkeqh41QV6Aee0MWayjLNQs5i2eoVuzhmyavZMJvtlttYS5jVlJkHFdiAvIYBOsbqboyNSdZuwKLz5DSnZ2Sz5NPDppOWEOA1OuwiBZVeAcVFqE0+c3GfhpEYbr1eOA+k8Kb2cvL99hq3dsNnCFBWCHN9gZNLcIkfI5AgMBAAGjgcowgccwHwYDVR0jBBgwFoAUE/ZqQQ3toiRF0ciUqEGDfGIla1kwHQYDVR0OBBYEFEdOWl3zljQrgF5frJiwaHIvj1eeMAsGA1UdDwQEAwIGwDATBgNVHSUEDDAKBggrBgEFBQcDBDBjBggrBgEFBQcBAQRXMFUwUwYIKwYBBQUHMAKGR2h0dHBzOi8vcGtpLmNvbXByb2JhbnRlc2VsZWN0cm9uaWNvcy5nby5jci9wcm9kL2ludGVybWVkaWF0ZS1wZi1wZW0uY3J0MA0GCSqGSIb3DQEBCwUAA4ICAQApuI9oUmoFmUrkZ80fDNg1Mw+RwBir98cCri3TF6wYnkRnQxwY9APzNBUKyiH+GbZnTXx9LwJI+p9EJXfnp67k6NKT1lhEjHl3MzCTsIHMR1rthJ/Es3ms9LYM/dlOeon8ERP15dsAexLtCwep5PH3w63puef1GNAk0ORfFxcOzPDRx4c0vWcnjYjGDM9JjfXnz3ECwAeWNipP0gqw5NkntexRAcDGlNppNcgrOkWxFfonhJHq59vtjox7iPmWvb3c1Jo0kGsDOgm3YNzuGMwNuVBaY2u1G/ZNYxiUlfCgXzA/TSeE+9OX0vTSuqc64J3vXG1vOzpqcO+K7kjcBF0mkk8bwDrofSKxJs7tLFavlYLTQqfhR2Vgm9+x9hw0A3b7UyAOQsoDB+h4K+WCA/aFwOleYNb9Q0EfCzFUlgaVBvpeRDXW2O8vxVYIinICsNYaJ3qQbGYrQUNpLedy1auvrDnz5lHXIPfsBIZjb0dxaM4QWZp1/Od5Ls61d14vLvgERvX++y2TTtz1V0H8tXtPpQ58zOobu2DE2U5YMdbSRM5U/skBNweUO1JOb1vD8C+TzXyeXbQWblQOTk1m9rxi5Ptt90eenbYjFkfJChDO0HuYbitu2/p7ZwMFV2Q5qfeBtJllk+Uswc94j7qydj19AUirC5yt/XVDfxH1B7eyUA==</ds:X509Certificate></ds:X509Data><ds:KeyValue><ds:RSAKeyValue><ds:Modulus>nOrxqJ3Jdo7hyXrDWHtNvjdPg32VQ8c1u7XXParkQeTfrfJVm66x/V60imDAOL7csabS5uFZooaJVSWlz9ln64XMf0dJZj4udVA/UA++FYOWY6Nqlfz2IzGQ0fHUxu33KRK5qarp7xgU0FIyht7805uMSQyW7X9XjR9jswBbmvPAbJ4zwo0JHqoeNUFegHntDFmsoyzULOYtnqFbs4Zsmr2TCb7ZbbWEuY1ZSZBxXYgLyGATrG6m6MjUnWbsCi8+Q0p2dks+TTw6aTlhDgNTrsIgWVXgHFRahNPnNxn4aRGG69XjgPpPCm9nLy/fYat3bDZwhQVghzfYGTS3CJHyOQ==</ds:Modulus><ds:Exponent>AQAB</ds:Exponent></ds:RSAKeyValue></ds:KeyValue></ds:KeyInfo><ds:Object Id="XadesObjectId-623ba68e-67b4-9f91-e84a-5ca18a268b6b"><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" Id="QualifyingProperties-3bd963a1-0ca0-aa21-128c-2cd09d944806" Target="#Signature-bd41ea60-2b74-b787-316e-f8daaf323e82"><xades:SignedProperties Id="SignedProperties-Signature-bd41ea60-2b74-b787-316e-f8daaf323e82"><xades:SignedSignatureProperties><xades:SigningTime>2026-12-04T14:54:33-06:00</xades:SigningTime><xades:SigningCertificate><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>paxE1bYTnbIEVxyCwsxFtFmhmLiI818OB6+cdLihqVM=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName>CN=CA PERSONA FISICA, OU=DGT, O=MINISTERIO DE HACIENDA, C=CR</ds:X509IssuerName><ds:X509SerialNumber>1774747835943</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert></xades:SigningCertificate><xades:SignaturePolicyIdentifier><xades:SignaturePolicyId><xades:SigPolicyId><xades:Identifier>https://www.hacienda.go.cr/ATV/ComprobanteElectronico/docs/esquemas/2016/v4.3/ResolucionComprobantesElectronicosDGT-R-48-2016_4.3.pdf</xades:Identifier><xades:Description/></xades:SigPolicyId><xades:SigPolicyHash><ds:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1"/><ds:DigestValue>3gQCr0HYSdoxi0ZaRaJ4qs3mHfI=</ds:DigestValue></xades:SigPolicyHash></xades:SignaturePolicyId></xades:SignaturePolicyIdentifier></xades:SignedSignatureProperties><xades:SignedDataObjectProperties><xades:DataObjectFormat ObjectReference="#Reference-2f46c187-f574-19ae-056c-ebb20c37427c"><xades:MimeType>text/xml</xades:MimeType><xades:Encoding>UTF-8</xades:Encoding></xades:DataObjectFormat></xades:SignedDataObjectProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object></ds:Signature></FacturaElectronica>
