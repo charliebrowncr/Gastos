@@ -19,6 +19,7 @@ from reportlab.lib.styles import getSampleStyleSheet
 from reportlab.platypus import SimpleDocTemplate, Table, TableStyle, Paragraph, Spacer, PageBreak
 
 CANAVIDA_IDS = {"3102777726"}
+NO_SUMAR = ("PreFactura", "En disputa")  # tipos que no se suman ni se agregan a Gastos Diarios
 MESES = ["", "Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", "Julio", "Agosto",
          "Septiembre", "Octubre", "Noviembre", "Diciembre"]
 MEDIO = {"01": "Efectivo", "02": "Tarjeta", "03": "Transferencia / SINPE", "04": "Transferencia / SINPE",
@@ -320,7 +321,7 @@ def build_excel(facturas, plantilla, salida, tc):
         if r.get("_previo"):  # ya procesada en una corrida anterior: se conserva su estado
             continue
         r["en_gastos"] = False
-        if r["emitida_por_canavida"] or r["tipo"] == "PreFactura" or r["total"] is None or not r["fecha"]:
+        if r["emitida_por_canavida"] or r["tipo"] in NO_SUMAR or r["total"] is None or not r["fecha"]:
             continue
         num = int(r["consecutivo"][-10:]) if r["consecutivo"] and r["consecutivo"][-10:].isdigit() else None
         u = usd(r, tc)
@@ -391,7 +392,7 @@ def build_excel(facturas, plantilla, salida, tc):
                     cell.number_format = "#,##0.00"
             r_i += 1
         fs.cell(r_i, 7, "Total USD (sin pre-facturas):").font = Font(bold=True)
-        fs.cell(r_i, 8, f'=SUMIFS(H{first}:H{r_i - 1},J{first}:J{r_i - 1},"<>PreFactura",J{first}:J{r_i - 1},"<>Emitida por Canavida")').font = Font(bold=True)
+        fs.cell(r_i, 8, f'=SUMIFS(H{first}:H{r_i - 1},J{first}:J{r_i - 1},"<>PreFactura",J{first}:J{r_i - 1},"<>En disputa",J{first}:J{r_i - 1},"<>Emitida por Canavida")').font = Font(bold=True)
         fs.cell(r_i, 8).number_format = "$#,##0.00"
         r_i += 2
     for col, w in zip("ABCDEFGHIJKL", [11, 34, 26, 40, 20, 8, 14, 13, 24, 18, 16, 40]):
@@ -412,7 +413,7 @@ def build_pdf(facturas, pormes, salida, tc, max_mb=20):
     resumen = [["Mes", "Facturas", "Total USD"]]
     for (y, m), items in sorted(pormes.items()):
         resumen.append([f"{MESES[m]} {y}" if y else "Sin fecha", len(items),
-                        f"${sum(usd(f, tc) or 0 for f in items if not f['emitida_por_canavida'] and f['tipo'] != 'PreFactura'):,.2f}"])
+                        f"${sum(usd(f, tc) or 0 for f in items if not f['emitida_por_canavida'] and f['tipo'] not in NO_SUMAR):,.2f}"])
     t = Table(resumen, colWidths=[150, 70, 100])
     t.setStyle(TableStyle([("BACKGROUND", (0, 0), (-1, 0), colors.HexColor("#1F4E78")), ("TEXTCOLOR", (0, 0), (-1, 0), colors.white),
                            ("GRID", (0, 0), (-1, -1), 0.4, colors.grey), ("ALIGN", (1, 0), (-1, -1), "RIGHT")]))
@@ -472,6 +473,14 @@ def main():
     a = ap.parse_args()
     os.makedirs(a.out, exist_ok=True)
     facturas = load(a.dl)
+    # ajustes manuales por id de correo (data/ajustes.json): {"<msgid>": {"campo": valor, ...} | {"omitir": "motivo"}}
+    aj_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "ajustes.json")
+    if os.path.exists(aj_path):
+        ajustes = json.load(open(aj_path, encoding="utf-8"))
+        facturas = [f for f in facturas if not ajustes.get(f["msgid"], {}).get("omitir")]
+        for f in facturas:
+            for k, v in ajustes.get(f["msgid"], {}).items():
+                f[k] = dt.date.fromisoformat(v) if k == "fecha" else v
     if a.previo:
         previas = json.load(open(a.previo, encoding="utf-8"))
         for f in previas:
@@ -488,7 +497,7 @@ def main():
     incl = build_pdf(facturas, pormes, pdf, a.tc)
     res = {"facturas": len(facturas), "agregadas_gastos": agregadas, "pdf_incluidas": incl, "xlsx": xlsx, "pdf": pdf,
            "sin_monto": [os.path.basename(f["pdf"]) for f in facturas if f["total"] is None],
-           "por_mes": {f"{MESES[m]} {y}": [len(v), round(sum(usd(f, a.tc) or 0 for f in v if not f['emitida_por_canavida'] and f['tipo'] != 'PreFactura'), 2)]
+           "por_mes": {f"{MESES[m]} {y}": [len(v), round(sum(usd(f, a.tc) or 0 for f in v if not f['emitida_por_canavida'] and f['tipo'] not in NO_SUMAR), 2)]
                        for (y, m), v in sorted(pormes.items()) if y}}
     res["nuevas"] = [{k: str(f[k]) for k in ("fecha", "emisor", "consecutivo", "moneda", "total", "medio_pago", "categoria", "detalle", "en_gastos")}
                      for f in facturas if not f.get("_previo")]
