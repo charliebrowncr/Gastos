@@ -1,6 +1,33 @@
 {
- "1a2708ab1f351772": {"fecha": "2026-10-28", "categoria": "Software y tecnología", "consecutivo": "EBKS4FH0-0001"},
- "1a270dc6322fa13d": {"fecha": "2026-11-06", "emisor": "Breezeway", "categoria": "Software y tecnología", "consecutivo": "0MOJPKRY-0002", "tipo": "En disputa", "detalle": "Breezeway Subscription Oct 1-31, 2026 (en disputa: se solicitó crédito por octubre)"},
- "1a270e0539b142d2": {"categoria": "Alimentos y bebidas"},
- "1a2707a91c9642f5": {"omitir": "Pre-Factura 45341 CRC Accounting Group duplicada (ya registrada el 17/11)"}
+ "1a2708ab1f351772": {
+  "fecha": "2026-10-28",
+  "categoria": "Software y tecnología",
+  "consecutivo": "EBKS4FH0-0001"
+ },
+ "1a270dc6322fa13d": {
+  "fecha": "2026-11-06",
+  "emisor": "Breezeway",
+  "categoria": "Software y tecnología",
+  "consecutivo": "0MOJPKRY-0002",
+  "tipo": "En disputa",
+  "detalle": "Breezeway Subscription Oct 1-31, 2026 (en disputa: se solicitó crédito por octubre)"
+ },
+ "1a270e0539b142d2": {
+  "categoria": "Alimentos y bebidas"
+ },
+ "1a2707a91c9642f5": {
+  "omitir": "Pre-Factura 45341 CRC Accounting Group duplicada (ya registrada el 17/11)"
+ },
+ "1a27db938d55e083": {
+  "categoria": "Servicios públicos e internet"
+ },
+ "1a27aa8a47614056": {
+  "categoria": "Mantenimiento y reparaciones"
+ },
+ "1a27c4db96de0a06": {
+  "categoria": "Alimentos y bebidas"
+ },
+ "1a27c9ca8fc68d0d": {
+  "categoria": "Alimentos y bebidas"
+ }
 }

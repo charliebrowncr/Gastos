@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><FacturaElectronica xmlns="https://cdn.comprobanteselectronicos.go.cr/xml-schemas/v4.4/facturaElectronica" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://cdn.comprobanteselectronicos.go.cr/xml-schemas/v4.4/facturaElectronica https://cdn.comprobanteselectronicos.go.cr/xml-schemas/v4.4/facturaElectronica.xsd"><Clave>50616122600310162292500100082010000011348188832844</Clave><ProveedorSistemas>3101665089</ProveedorSistemas><CodigoActividadEmisor>4773.0</CodigoActividadEmisor><CodigoActividadReceptor>5510.1</CodigoActividadReceptor><NumeroConsecutivo>00100082010000011348</NumeroConsecutivo><FechaEmision>2026-12-16T13:14:49-06:00</FechaEmision><Emisor><Nombre>3101622925 S.A</Nombre><Identificacion><Tipo>02</Tipo><Numero>3101622925</Numero></Identificacion><NombreComercial>3101622925 S.A</NombreComercial><Ubicacion><Provincia>3</Provincia><Canton>01</Canton><Distrito>04</Distrito><Barrio>Cartago</Barrio><OtrasSenas>300 o y 300 n Pequeo Mundo la</OtrasSenas></Ubicacion><Telefono><CodigoPais>506</CodigoPais><NumTelefono>25737212</NumTelefono></Telefono><CorreoElectronico>confirmafacturapetro@gmail.com</CorreoElectronico></Emisor><Receptor><Nombre>CANAVIDA SRL </Nombre><Identificacion><Tipo>02</Tipo><Numero>3102777726</Numero></Identificacion><NombreComercial>JONATHAN SEGUIN</NombreComercial><Ubicacion><Provincia>6</Provincia><Canton>05</Canton><Distrito>02</Distrito><Barrio>PUNTARENAS UVITA CALLE LA UNION 300 NORTE  DE SEL</Barrio><OtrasSenas>PUNTARENAS UVITA CALLE LA UNION 300 NORTE  DE SEL</OtrasSenas></Ubicacion><Telefono><CodigoPais>506</CodigoPais><NumTelefono>87430910</NumTelefono></Telefono></Receptor><CondicionVenta>01</CondicionVenta><PlazoCredito>0</PlazoCredito><DetalleServicio><LineaDetalle><NumeroLinea>1</NumeroLinea><CodigoCABYS>3342900000000</CodigoCABYS><CodigoComercial><Tipo>04</Tipo><Codigo>CIL-25-LBS</Codigo></CodigoComercial><Cantidad>21.000</Cantidad><UnidadMedida>Unid</UnidadMedida><TipoTransaccion>01</TipoTransaccion><UnidadMedidaComercial>Unid</UnidadMedidaComercial><Detalle>CILINDROS 25 LIBRAS ROSCA</Detalle><PrecioUnitario>8533.00000</PrecioUnitario><MontoTotal>179193.00000</MontoTotal><SubTotal>179193.00000</SubTotal><BaseImponible>179193.00000</BaseImponible><Impuesto><Codigo>01</Codigo><CodigoTarifaIVA>10</CodigoTarifaIVA><Tarifa>0.00</Tarifa><Monto>0.00000</Monto></Impuesto><ImpuestoAsumidoEmisorFabrica>0.00000</ImpuestoAsumidoEmisorFabrica><ImpuestoNeto>0.00000</ImpuestoNeto><MontoTotalLinea>179193.00000</MontoTotalLinea></LineaDetalle></DetalleServicio><ResumenFactura><CodigoTipoMoneda><CodigoMoneda>CRC</CodigoMoneda><TipoCambio>1</TipoCambio></CodigoTipoMoneda><TotalServGravados>0.00000</TotalServGravados><TotalServExentos>0.00000</TotalServExentos><TotalServExonerado>0.00000</TotalServExonerado><TotalMercanciasGravadas>0.00000</TotalMercanciasGravadas><TotalMercanciasExentas>179193.00000</TotalMercanciasExentas><TotalMercExonerada>0.00000</TotalMercExonerada><TotalGravado>0.00000</TotalGravado><TotalExento>179193.00000</TotalExento><TotalExonerado>0.00000</TotalExonerado><TotalVenta>179193.00000</TotalVenta><TotalDescuentos>0.00000</TotalDescuentos><TotalVentaNeta>179193.00000</TotalVentaNeta><TotalDesgloseImpuesto><Codigo>01</Codigo><CodigoTarifaIVA>10</CodigoTarifaIVA><TotalMontoImpuesto>0.00000</TotalMontoImpuesto></TotalDesgloseImpuesto><TotalImpuesto>0.00000</TotalImpuesto><TotalImpAsumEmisorFabrica>0.00000</TotalImpAsumEmisorFabrica><MedioPago><TipoMedioPago>01</TipoMedioPago><TotalMedioPago>179193.00000</TotalMedioPago></MedioPago><TotalComprobante>179193.00000</TotalComprobante></ResumenFactura><Otros/><ds:Signature xmlns:ds="http://www.w3.org/2000/09/xmldsig#" Id="xmldsig-516ebf26-ff96-4199-bc0c-a48d21bca213">
+<ds:SignedInfo>
+<ds:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+<ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/>
+<ds:Reference Id="xmldsig-516ebf26-ff96-4199-bc0c-a48d21bca213-ref0" URI="">
+<ds:Transforms>
+<ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/>
+</ds:Transforms>
+<ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+<ds:DigestValue>ZEYYiDIvh5qSUI/rJBVLQtY9BjbikpsyoHLY81vT+X4=</ds:DigestValue>
+</ds:Reference>
+<ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#xmldsig-516ebf26-ff96-4199-bc0c-a48d21bca213-signedprops">
+<ds:Transforms>
+<ds:Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+</ds:Transforms>
+<ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+<ds:DigestValue>jOUjmoINEsraE+QD4dy3cQKwYHUzw2ikhjhsE+O4/nA=</ds:DigestValue>
+</ds:Reference>
+</ds:SignedInfo>
+<ds:SignatureValue Id="xmldsig-516ebf26-ff96-4199-bc0c-a48d21bca213-sigvalue">
+G0XPl25CdCgmX4WyrTrLGsgxVf4j1pka+WpduYNGVfBaU4+KZDi9K0OiECChyL36ZKBxXQx4zwy2&#13;
+oRSS2R4oPvu/kV0HW4TTh0tCZvRf9b++vF7FaP4FjwdSYgOv2OdnldZV85COEhFLi90/4LOzok8m&#13;
+dwPsHvFkKKdPv1wkfCF6Q/qcHb/7rOti+NJpoUeQQOoOcP3Z58CbiJqdpbfo+2KieNduKgBJ/tKB&#13;
+PyfyasCWjrecQGfoyf8gLGsz+3mYt4BCUsYwXTXtr4uY+Z/AZ9sk7EuuNFfbbe7zRw80jv3XLvSi&#13;
+mKFgXYJspksVUediatqsXnwZYM7MLwiKoCqkZw==
+</ds:SignatureValue>
+<ds:KeyInfo>
+<ds:X509Data>
+<ds:X509Certificate>
+MIIFHjCCAwagAwIBAgIGAZkGJgQWMA0GCSqGSIb3DQEBCwUAMFoxCzAJBgNVBAYTAkNSMR8wHQYD&#13;
+VQQKDBZNSU5JU1RFUklPIERFIEhBQ0lFTkRBMQwwCgYDVQQLDANER1QxHDAaBgNVBAMME0NBIFBF&#13;
+UlNPTkEgSlVSSURJQ0EwHhcNMjUwOTAxMTYzOTM4WhcNMjkwODMxMTYzOTM4WjB5MRkwFwYDVQQF&#13;
+ExBDUEotMy0xMDEtNjIyOTI1MQswCQYDVQQGEwJDUjEZMBcGA1UECgwQUEVSU09OQSBKVVJJRElD&#13;
+QTEMMAoGA1UECwwDQ1BKMSYwJAYDVQQDDB0zLTEwMS02MjI5MjUgU09DSUVEQUQgQU5PTklNQTCC&#13;
+ASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBAMLUAU6MVJQN18ZLYnNIwTHmmzMkYEfZZZ1f&#13;
+v2GM7U5N8MvNFSHEKMuq0ncY0FdyvmieL7vVzeRIZInEiRSv40VNvDlxyw+Ts2Pntcn1ua6eQ6qQ&#13;
+tBdMfrf+RCauzx77llYci9OOPNkNZsoTLKm2jP4tX3o15hglncsD9GidFGmbFO04reYZKgsVFwHf&#13;
+Vt2MvRUU/5NGjK59aNFcfAIkbsxN30rfGKaZQYYyne973/+wZzo5hKrBd7kKLpeuAL6xQNImCgxy&#13;
+O7dOqhZU5iE4aISiwfCgNkEgGcnMPxZMrJlew8F56auykn3DmTscSzMVNmdt4Qhdq/Rzekspkj6X&#13;
+CwkCAwEAAaOByjCBxzAfBgNVHSMEGDAWgBQ7bVf11nzpnhACIEHjvRrMz7NOlTAdBgNVHQ4EFgQU&#13;
+BjQjduQgq/G0BuX9gjwOGmjVHy0wCwYDVR0PBAQDAgbAMBMGA1UdJQQMMAoGCCsGAQUFBwMEMGMG&#13;
+CCsGAQUFBwEBBFcwVTBTBggrBgEFBQcwAoZHaHR0cHM6Ly9wa2kuY29tcHJvYmFudGVzZWxlY3Ry&#13;
+b25pY29zLmdvLmNyL3Byb2QvaW50ZXJtZWRpYXRlLXBqLXBlbS5jcnQwDQYJKoZIhvcNAQELBQAD&#13;
+ggIBAE/x3GHAC0F68lnjmvBq1vf8ebnuUIqBfoixC6PkskTk68PwGThKT2YOF/MU6/5SLk0BaTvr&#13;
+vR7bF1X5SaopJNHCvdhoMGRHNVqX7/69BrF+9Q0iBjNrHxi3O2v/gUSdp0fni6+gZH8FpOY6FNFC&#13;
+jSUsInaH0DeDspC8EQkqd96HnVJ8WrdBmsgRIjDSz49wvM3cQsc4GZmL4Y+KAG/G/K7aD2y/1Enw&#13;
+B/+ED9z/UaGC0/YE2jS+2N2GVhMH+EMrGzDhtj+SAKZJeFbK2uEk+iBY8AtOO2LK/1+3yy73rSa5&#13;
+bs33y7GIBsLuvsgGaRLVDLUvRYm5RM9TlYL1rIthBndzDWmO/HieE6FJ2H03TJ0r/8yIF6X50RUa&#13;
+XahwTUdAmPujp1Uksd4Vr78aufrQ9oZ1hcxZcJUHfd7QHBtcyLCj8ZQmA8MT3LPdELb70i49xkAH&#13;
+ZXBvOqIkGBbEQvnxGIG5n1GumMC6D/URzrzhgAAwnMh880OjhfhiyzMAGaUq5KFQFlh7rsZhM64N&#13;
+Xfsse6PCXVAmSZ43QJHFfdZ+dNyr8mvlimOZm8hYpiLX/xy995pZGviiSVlpXQEdD+PTjPC1u9HM&#13;
+U0+ngxgxCr+XaavzlH7Hd8Uok7IYfWCwtchLYvWEdewm4Cx11t+3RI+1at4iqY3DVHmWeN05rkEi&#13;
+Tw6F
+</ds:X509Certificate>
+</ds:X509Data>
+</ds:KeyInfo>
+<ds:Object><xades:QualifyingProperties xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" xmlns:xades141="http://uri.etsi.org/01903/v1.4.1#" Target="#xmldsig-516ebf26-ff96-4199-bc0c-a48d21bca213"><xades:SignedProperties Id="xmldsig-516ebf26-ff96-4199-bc0c-a48d21bca213-signedprops"><xades:SignedSignatureProperties><xades:SigningTime>2026-12-16T14:15:53.225-05:00</xades:SigningTime><xades:SigningCertificate><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>GBVIHiGOffBYCoJmF1/aLU1P0mzLjz3VuGGxV6uk8vI=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName>cn=CA PERSONA JURIDICA,ou=DGT,o=MINISTERIO DE HACIENDA,c=CR</ds:X509IssuerName><ds:X509SerialNumber>1756744778774</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert></xades:SigningCertificate><xades:SignaturePolicyIdentifier><xades:SignaturePolicyId><xades:SigPolicyId><xades:Identifier>https://cdn.comprobanteselectronicos.go.cr/xml-schemas/Resoluci%C3%B3n_General_sobre_disposiciones_t%C3%A9cnicas_comprobantes_electr%C3%B3nicos_para_efectos_tributarios.pdf</xades:Identifier></xades:SigPolicyId><xades:SigPolicyHash><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>nVCrSwvK8dNnGHwfLYAzNAQMe5FCQjMl2Pf+Nfu5IBw=</ds:DigestValue></xades:SigPolicyHash></xades:SignaturePolicyId></xades:SignaturePolicyIdentifier></xades:SignedSignatureProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object>
+</ds:Signature></FacturaElectronica>
