@@ -1,0 +1,329 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><FacturaElectronica xmlns="https://cdn.comprobanteselectronicos.go.cr/xml-schemas/v4.4/facturaElectronica" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" xmlns:xades141="http://uri.etsi.org/01903/v1.4.1#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://cdn.comprobanteselectronicos.go.cr/xml-schemas/v4.4/facturaElectronica https://atv.hacienda.go.cr/ATV/ComprobanteElectronico/docs/esquemas/2024/v4.4/FacturaElectronica_V4.4.xsd">
+  <Clave>50618122600300404509901500001010000189508175546257</Clave>
+  <ProveedorSistemas>3004045099</ProveedorSistemas>
+  <CodigoActividadEmisor>4620.0</CodigoActividadEmisor>
+  <CodigoActividadReceptor>5510.1</CodigoActividadReceptor>
+  <NumeroConsecutivo>01500001010000189508</NumeroConsecutivo>
+  <FechaEmision>2026-12-18T16:24:39-06:00</FechaEmision>
+  <Emisor>
+    <Nombre>CoopeAgri R.L.</Nombre>
+    <Identificacion>
+      <Tipo>02</Tipo>
+      <Numero>3004045099</Numero>
+    </Identificacion>
+    <NombreComercial>SUMINISTROS SAN ISIDRO</NombreComercial>
+    <Ubicacion>
+      <Provincia>1</Provincia>
+      <Canton>19</Canton>
+      <Distrito>01</Distrito>
+      <OtrasSenas>FRENTE VILLA HERRERA</OtrasSenas>
+    </Ubicacion>
+    <Telefono>
+      <CodigoPais>506</CodigoPais>
+      <NumTelefono>27850271</NumTelefono>
+    </Telefono>
+    <CorreoElectronico>fe_suministros@coopeagri.co.cr</CorreoElectronico>
+  </Emisor>
+  <Receptor>
+    <Nombre>CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA</Nombre>
+    <Identificacion>
+      <Tipo>02</Tipo>
+      <Numero>3102777726</Numero>
+    </Identificacion>
+    <CorreoElectronico>FACTURA@CANAVIDA.COM</CorreoElectronico>
+  </Receptor>
+  <CondicionVenta>01</CondicionVenta>
+  <DetalleServicio>
+    <LineaDetalle>
+      <NumeroLinea>1</NumeroLinea>
+      <CodigoCABYS>3465999000000</CodigoCABYS>
+      <CodigoComercial>
+        <Tipo>01</Tipo>
+        <Codigo>502004</Codigo>
+      </CodigoComercial>
+      <Cantidad>1</Cantidad>
+      <UnidadMedida>Unid</UnidadMedida>
+      <UnidadMedidaComercial>Unidad Base</UnidadMedidaComercial>
+      <Detalle>FOLIAR SUN SCREEN PROTECTOR SOLAR 25000g</Detalle>
+      <PrecioUnitario>16017.69912</PrecioUnitario>
+      <MontoTotal>16017.69912</MontoTotal>
+      <SubTotal>16017.69912</SubTotal>
+      <BaseImponible>16017.69912</BaseImponible>
+      <Impuesto>
+        <Codigo>01</Codigo>
+        <CodigoTarifaIVA>08</CodigoTarifaIVA>
+        <Tarifa>13</Tarifa>
+        <Monto>2082.30089</Monto>
+      </Impuesto>
+      <ImpuestoAsumidoEmisorFabrica>0</ImpuestoAsumidoEmisorFabrica>
+      <ImpuestoNeto>2082.30089</ImpuestoNeto>
+      <MontoTotalLinea>18100.00001</MontoTotalLinea>
+    </LineaDetalle>
+    <LineaDetalle>
+      <NumeroLinea>2</NumeroLinea>
+      <CodigoCABYS>3465999000000</CodigoCABYS>
+      <CodigoComercial>
+        <Tipo>01</Tipo>
+        <Codigo>501848</Codigo>
+      </CodigoComercial>
+      <Cantidad>1</Cantidad>
+      <UnidadMedida>Unid</UnidadMedida>
+      <UnidadMedidaComercial>Unidad Base</UnidadMedidaComercial>
+      <Detalle>ENMIENDA AGRIMEJORADOR BIOLOGICO (SOLUBILIZER) 8000g</Detalle>
+      <PrecioUnitario>111061.9469</PrecioUnitario>
+      <MontoTotal>111061.9469</MontoTotal>
+      <SubTotal>111061.9469</SubTotal>
+      <BaseImponible>111061.9469</BaseImponible>
+      <Impuesto>
+        <Codigo>01</Codigo>
+        <CodigoTarifaIVA>08</CodigoTarifaIVA>
+        <Tarifa>13</Tarifa>
+        <Monto>14438.0531</Monto>
+      </Impuesto>
+      <ImpuestoAsumidoEmisorFabrica>0</ImpuestoAsumidoEmisorFabrica>
+      <ImpuestoNeto>14438.0531</ImpuestoNeto>
+      <MontoTotalLinea>125500</MontoTotalLinea>
+    </LineaDetalle>
+    <LineaDetalle>
+      <NumeroLinea>3</NumeroLinea>
+      <CodigoCABYS>3466200999900</CodigoCABYS>
+      <CodigoComercial>
+        <Tipo>01</Tipo>
+        <Codigo>501719</Codigo>
+      </CodigoComercial>
+      <Cantidad>2</Cantidad>
+      <UnidadMedida>Unid</UnidadMedida>
+      <UnidadMedidaComercial>Unidad Base</UnidadMedidaComercial>
+      <Detalle>FUNGICIDA-BACTERICIDA TRICHOAGRI BIOLOGICO (TRICHODEX) 1000g</Detalle>
+      <PrecioUnitario>13849.55752</PrecioUnitario>
+      <MontoTotal>27699.11504</MontoTotal>
+      <SubTotal>27699.11504</SubTotal>
+      <BaseImponible>27699.11504</BaseImponible>
+      <Impuesto>
+        <Codigo>01</Codigo>
+        <CodigoTarifaIVA>08</CodigoTarifaIVA>
+        <Tarifa>13</Tarifa>
+        <Monto>3600.88496</Monto>
+      </Impuesto>
+      <ImpuestoAsumidoEmisorFabrica>0</ImpuestoAsumidoEmisorFabrica>
+      <ImpuestoNeto>3600.88496</ImpuestoNeto>
+      <MontoTotalLinea>31300</MontoTotalLinea>
+    </LineaDetalle>
+    <LineaDetalle>
+      <NumeroLinea>4</NumeroLinea>
+      <CodigoCABYS>3466200999900</CodigoCABYS>
+      <CodigoComercial>
+        <Tipo>01</Tipo>
+        <Codigo>501720</Codigo>
+      </CodigoComercial>
+      <Cantidad>2</Cantidad>
+      <UnidadMedida>Unid</UnidadMedida>
+      <UnidadMedidaComercial>Unidad Base</UnidadMedidaComercial>
+      <Detalle>FUNGICIDA-BACTERICIDA RIZOAGRI BIOLOGICO (BACTOMIX) 1000g</Detalle>
+      <PrecioUnitario>15796.46018</PrecioUnitario>
+      <MontoTotal>31592.92036</MontoTotal>
+      <SubTotal>31592.92036</SubTotal>
+      <BaseImponible>31592.92036</BaseImponible>
+      <Impuesto>
+        <Codigo>01</Codigo>
+        <CodigoTarifaIVA>08</CodigoTarifaIVA>
+        <Tarifa>13</Tarifa>
+        <Monto>4107.07965</Monto>
+      </Impuesto>
+      <ImpuestoAsumidoEmisorFabrica>0</ImpuestoAsumidoEmisorFabrica>
+      <ImpuestoNeto>4107.07965</ImpuestoNeto>
+      <MontoTotalLinea>35700.00001</MontoTotalLinea>
+    </LineaDetalle>
+    <LineaDetalle>
+      <NumeroLinea>5</NumeroLinea>
+      <CodigoCABYS>3465999000000</CodigoCABYS>
+      <CodigoComercial>
+        <Tipo>01</Tipo>
+        <Codigo>501787</Codigo>
+      </CodigoComercial>
+      <Cantidad>4</Cantidad>
+      <UnidadMedida>Unid</UnidadMedida>
+      <UnidadMedidaComercial>Unidad Base</UnidadMedidaComercial>
+      <Detalle>FOLIAR SUN SOIL ROOT 1000ml</Detalle>
+      <PrecioUnitario>4159.29204</PrecioUnitario>
+      <MontoTotal>16637.16816</MontoTotal>
+      <SubTotal>16637.16816</SubTotal>
+      <BaseImponible>16637.16816</BaseImponible>
+      <Impuesto>
+        <Codigo>01</Codigo>
+        <CodigoTarifaIVA>08</CodigoTarifaIVA>
+        <Tarifa>13</Tarifa>
+        <Monto>2162.83186</Monto>
+      </Impuesto>
+      <ImpuestoAsumidoEmisorFabrica>0</ImpuestoAsumidoEmisorFabrica>
+      <ImpuestoNeto>2162.83186</ImpuestoNeto>
+      <MontoTotalLinea>18800.00002</MontoTotalLinea>
+    </LineaDetalle>
+    <LineaDetalle>
+      <NumeroLinea>6</NumeroLinea>
+      <CodigoCABYS>3466200999900</CodigoCABYS>
+      <CodigoComercial>
+        <Tipo>01</Tipo>
+        <Codigo>501709</Codigo>
+      </CodigoComercial>
+      <Cantidad>1</Cantidad>
+      <UnidadMedida>Unid</UnidadMedida>
+      <UnidadMedidaComercial>Unidad Base</UnidadMedidaComercial>
+      <Detalle>NEMATICIDA NEMAGRI BIOLOGICO (KILL-4) 4000g</Detalle>
+      <PrecioUnitario>64247.78761</PrecioUnitario>
+      <MontoTotal>64247.78761</MontoTotal>
+      <SubTotal>64247.78761</SubTotal>
+      <BaseImponible>64247.78761</BaseImponible>
+      <Impuesto>
+        <Codigo>01</Codigo>
+        <CodigoTarifaIVA>08</CodigoTarifaIVA>
+        <Tarifa>13</Tarifa>
+        <Monto>8352.21239</Monto>
+      </Impuesto>
+      <ImpuestoAsumidoEmisorFabrica>0</ImpuestoAsumidoEmisorFabrica>
+      <ImpuestoNeto>8352.21239</ImpuestoNeto>
+      <MontoTotalLinea>72600</MontoTotalLinea>
+    </LineaDetalle>
+    <LineaDetalle>
+      <NumeroLinea>7</NumeroLinea>
+      <CodigoCABYS>4419802000300</CodigoCABYS>
+      <CodigoComercial>
+        <Tipo>01</Tipo>
+        <Codigo>532940</Codigo>
+      </CodigoComercial>
+      <Cantidad>1</Cantidad>
+      <UnidadMedida>Unid</UnidadMedida>
+      <UnidadMedidaComercial>Unidad Base</UnidadMedidaComercial>
+      <Detalle>COMEDERO TRIXIE LENTO #25032</Detalle>
+      <PrecioUnitario>3269.9115</PrecioUnitario>
+      <MontoTotal>3269.9115</MontoTotal>
+      <SubTotal>3269.9115</SubTotal>
+      <BaseImponible>3269.9115</BaseImponible>
+      <Impuesto>
+        <Codigo>01</Codigo>
+        <CodigoTarifaIVA>08</CodigoTarifaIVA>
+        <Tarifa>13</Tarifa>
+        <Monto>425.0885</Monto>
+      </Impuesto>
+      <ImpuestoAsumidoEmisorFabrica>0</ImpuestoAsumidoEmisorFabrica>
+      <ImpuestoNeto>425.0885</ImpuestoNeto>
+      <MontoTotalLinea>3695</MontoTotalLinea>
+    </LineaDetalle>
+    <LineaDetalle>
+      <NumeroLinea>8</NumeroLinea>
+      <CodigoCABYS>2921099000000</CodigoCABYS>
+      <CodigoComercial>
+        <Tipo>01</Tipo>
+        <Codigo>533139</Codigo>
+      </CodigoComercial>
+      <Cantidad>1</Cantidad>
+      <UnidadMedida>Unid</UnidadMedida>
+      <UnidadMedidaComercial>Unidad Base</UnidadMedidaComercial>
+      <Detalle>COLLAR THUR CUERO SENCILLO 5</Detalle>
+      <PrecioUnitario>2699.11504</PrecioUnitario>
+      <MontoTotal>2699.11504</MontoTotal>
+      <SubTotal>2699.11504</SubTotal>
+      <BaseImponible>2699.11504</BaseImponible>
+      <Impuesto>
+        <Codigo>01</Codigo>
+        <CodigoTarifaIVA>08</CodigoTarifaIVA>
+        <Tarifa>13</Tarifa>
+        <Monto>350.88496</Monto>
+      </Impuesto>
+      <ImpuestoAsumidoEmisorFabrica>0</ImpuestoAsumidoEmisorFabrica>
+      <ImpuestoNeto>350.88496</ImpuestoNeto>
+      <MontoTotalLinea>3050</MontoTotalLinea>
+    </LineaDetalle>
+  </DetalleServicio>
+  <ResumenFactura>
+    <CodigoTipoMoneda>
+      <CodigoMoneda>CRC</CodigoMoneda>
+      <TipoCambio>1</TipoCambio>
+    </CodigoTipoMoneda>
+    <TotalMercanciasGravadas>273225.66373</TotalMercanciasGravadas>
+    <TotalGravado>273225.66373</TotalGravado>
+    <TotalVenta>273225.66373</TotalVenta>
+    <TotalVentaNeta>273225.66373</TotalVentaNeta>
+    <TotalDesgloseImpuesto>
+      <Codigo>01</Codigo>
+      <CodigoTarifaIVA>08</CodigoTarifaIVA>
+      <TotalMontoImpuesto>35519.33631</TotalMontoImpuesto>
+    </TotalDesgloseImpuesto>
+    <TotalImpuesto>35519.33631</TotalImpuesto>
+    <MedioPago>
+      <TipoMedioPago>02</TipoMedioPago>
+      <TotalMedioPago>308745.00004</TotalMedioPago>
+    </MedioPago>
+    <TotalComprobante>308745.00004</TotalComprobante>
+  </ResumenFactura>
+  <InformacionReferencia>
+    <TipoDocIR>99</TipoDocIR>
+    <TipoDocRefOTRO>Código de documento generado por sistema interno.</TipoDocRefOTRO>
+    <Numero>FCO00379633AS01</Numero>
+    <FechaEmisionIR>2026-12-18T16:24:39</FechaEmisionIR>
+    <Codigo>99</Codigo>
+    <CodigoReferenciaOTRO>Referencia a documento generado por sistema interno.</CodigoReferenciaOTRO>
+    <Razon>Referencia a documento interno.</Razon>
+  </InformacionReferencia>
+  <Otros>
+    <OtroTexto codigo="XFAC_CODFAC">FCO00379633AS01</OtroTexto>
+  </Otros>
+<ds:Signature Id="xmldsig-fe212adf-1b6c-4aa4-beed-97b122879b2d" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+<ds:SignedInfo>
+<ds:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+<ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/>
+<ds:Reference Id="xmldsig-fe212adf-1b6c-4aa4-beed-97b122879b2d-ref0" URI="">
+<ds:Transforms>
+<ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/>
+<ds:Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+</ds:Transforms>
+<ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+<ds:DigestValue>HYXfS8Eek58K+YpW/PuaDZWFv/gf1tZ95XzkP+aT0lY=</ds:DigestValue>
+</ds:Reference>
+<ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#xmldsig-fe212adf-1b6c-4aa4-beed-97b122879b2d-signedprops">
+<ds:Transforms>
+<ds:Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+</ds:Transforms>
+<ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+<ds:DigestValue>M9iWqBeB0IlQ5ulsOWXSee8nZ67oW2FtpJpELWAIikE=</ds:DigestValue>
+</ds:Reference>
+</ds:SignedInfo>
+<ds:SignatureValue Id="xmldsig-fe212adf-1b6c-4aa4-beed-97b122879b2d-sigvalue">
+R1kC9sNQ/1rRnoCPAJfFSynKJS6PXOv/aDBhXJW3OhcN3Nn2kE4YQZIy3uy2MMGCSjL08imJZhuR&#13;
+PnW6KcfTWwhkiHIsIyX4rfih30dtjRKHkmpjiZkZ1jF43jx/CXT7fGbGaIylqBXtEN98AlYRb7Eu&#13;
+BKdLM9rU4oaXExVLYmx7X4q3/FCTwSqqchtxZNOj9GHIpNBpzISa43ljlyjrjshb5n4EcDvGyfxu&#13;
+CkMeqHcgy5dYHpLkoA0rnRJamrS5qbYepN0mI4Lmu8B7yHLplZ0fuOtGyegqSxFZL4wWyZX5ZWYG&#13;
+y6JU84hKm1LE6Bz4ODTPnAHQRWsNCoR57CVtRA==
+</ds:SignatureValue>
+<ds:KeyInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+<ds:X509Data>
+<ds:X509Certificate>
+MIIFSTCCAzGgAwIBAgIGAaD17wryMA0GCSqGSIb3DQEBCwUAMFoxCzAJBgNVBAYTAkNSMR8wHQYD&#13;
+VQQKDBZNSU5JU1RFUklPIERFIEhBQ0lFTkRBMQwwCgYDVQQLDANER1QxHDAaBgNVBAMME0NBIFBF&#13;
+UlNPTkEgSlVSSURJQ0EwHhcNMjYxMDAxMDUyNzU4WhcNMzAwOTMwMDUyNzU4WjCBozEZMBcGA1UE&#13;
+BRMQQ1BKLTMtMDA0LTA0NTA5OTELMAkGA1UEBhMCQ1IxGTAXBgNVBAoMEFBFUlNPTkEgSlVSSURJ&#13;
+Q0ExDDAKBgNVBAsMA0NQSjFQME4GA1UEAwxHQ09PUEVSQVRJVkEgQUdSSUNPTEEgSU5EVVNUUklB&#13;
+TCBZIERFIFNFUlZJQ0lPUyBNVUxUSVBMRVMgRUwgR0VORVJBTCBSIEwwggEiMA0GCSqGSIb3DQEB&#13;
+AQUAA4IBDwAwggEKAoIBAQCfxiDHkk7KKHR8DBj1u6+93Jyo2WBX9tGaEBGBzkoF/qMFtcSs/Urh&#13;
+FWoJZ6zuwVSrtRttNdbyFAuIwD+dsjGZ9UW2UEz/tnW3vjZ0UH6y9Va3wYNQMKsSalH71hscJZKU&#13;
++43ytOP7xX7SVDrgCkkudEaob50X9dvZ8x9mhvWYHQf0UxevoJuKOu2DifdgbNvMwNQK9eNVahAZ&#13;
+0Jb7YRxoFefTzTUTckHOg4+njd0cadkQkVcTOKvoYunDR8KkOPD53Ow+f2nTuR5kC4gPhmLvMbr0&#13;
+eLvMfkPtonjfkhcmcwRLuPLgFcHKZcJYoOrjlANZcdw/LdPoDIGN9QO4ObdTAgMBAAGjgcowgccw&#13;
+HwYDVR0jBBgwFoAUO21X9dZ86Z4QAiBB470azM+zTpUwHQYDVR0OBBYEFLPkSxCnj8i08ZqOAw0V&#13;
+ykMMUywUMAsGA1UdDwQEAwIGwDATBgNVHSUEDDAKBggrBgEFBQcDBDBjBggrBgEFBQcBAQRXMFUw&#13;
+UwYIKwYBBQUHMAKGR2h0dHBzOi8vcGtpLmNvbXByb2JhbnRlc2VsZWN0cm9uaWNvcy5nby5jci9w&#13;
+cm9kL2ludGVybWVkaWF0ZS1wai1wZW0uY3J0MA0GCSqGSIb3DQEBCwUAA4ICAQCiXwjm6q8juzCa&#13;
+lgW1r5kwqynUJm4sddEiaYEcrdalWEKqsQ7MO4TG+em+9ktQE76e0j9vaRUneSbFCW/066+BRuHX&#13;
+JtvflWrOKyswVs1di+7NOrlRCaR5ZpBcrbfq0E9atlW01eszt4gtHzCS2341QEkzN37KasvUHNXm&#13;
+IdkbtzF+7Tmcu/n3CJy//hkM2KYxukY0GyeHYd0q8LMUCUo6gB4Z9Gv7Bd2/MDi4zsb7Xj2veo3T&#13;
+nTB+Hz1u61GlfcvfJ4hRKZJ1qHFtURNcBUx16/77OqnqC/Y/ZH67mXc2he+7dI+3nKhOHpoQMa7C&#13;
+v77CjWrx4tOsh/O8+SRMvpcaySKs2WZsB6rWM7swZk8ZFW5j2ddCBmIHkIvgR0KwFAIeFj027NB/&#13;
+jMxwvWOF6h8ABGkvSNTC5w5V/UpOirWKQBrdvtqqRBocYZoa9sVIMmwJqkuDz4bTw4FduMUoeuLW&#13;
+bjHtX+8+W3nYD5q+cTMnq+ZBjTw5gj3t5EX7xxuowv1uGIEfq9w0cOC9YSLZBCnlMeDNfCIrcrTS&#13;
+Wi+r3l2p1b7BHl84GC/PXysXVJ1UGNMSd0wf7ndiY00jNUbjV7ttzpLt+1+5Y3/3FEjHuCjKQcCE&#13;
+GEmx+jxJSwI17X6nMaiYyUyrMMupBsXgtPaPXsmWKlw0jDlK+TaJT2DFGhKS4g==
+</ds:X509Certificate>
+</ds:X509Data>
+</ds:KeyInfo>
+<ds:Object><xades:QualifyingProperties Target="#xmldsig-fe212adf-1b6c-4aa4-beed-97b122879b2d" xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" xmlns:xades141="http://uri.etsi.org/01903/v1.4.1#"><xades:SignedProperties Id="xmldsig-fe212adf-1b6c-4aa4-beed-97b122879b2d-signedprops"><xades:SignedSignatureProperties><xades:SigningTime>2026-12-18T16:25:00.307-06:00</xades:SigningTime><xades:SigningCertificate><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>zxZD03oDE9d71rRQvauA1HV0nefnQE08uHWqW1GIhp4=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName>cn=CA PERSONA JURIDICA,ou=DGT,o=MINISTERIO DE HACIENDA,c=CR</ds:X509IssuerName><ds:X509SerialNumber>1790832478962</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert></xades:SigningCertificate><xades:SignaturePolicyIdentifier><xades:SignaturePolicyId><xades:SigPolicyId><xades:Identifier>https://cdn.comprobanteselectronicos.go.cr/xml-schemas/Resoluci%C3%B3n_General_sobre_disposiciones_t%C3%A9cnicas_comprobantes_electr%C3%B3nicos_para_efectos_tributarios.pdf</xades:Identifier></xades:SigPolicyId><xades:SigPolicyHash><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>DWxin1xWOeI8OuWQXazh4VjLWAaCLAA954em7DMh0h8=</ds:DigestValue></xades:SigPolicyHash></xades:SignaturePolicyId></xades:SignaturePolicyIdentifier></xades:SignedSignatureProperties><xades:SignedDataObjectProperties><xades:DataObjectFormat ObjectReference="#xmldsig-fe212adf-1b6c-4aa4-beed-97b122879b2d-ref0"><xades:MimeType>application/octet-stream</xades:MimeType><xades:Encoding>UTF-8</xades:Encoding></xades:DataObjectFormat></xades:SignedDataObjectProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object>
+</ds:Signature></FacturaElectronica>
