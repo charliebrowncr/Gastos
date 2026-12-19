@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><FacturaElectronica xmlns="https://cdn.comprobanteselectronicos.go.cr/xml-schemas/v4.4/facturaElectronica" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" xmlns:xades141="http://uri.etsi.org/01903/v1.4.1#" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://cdn.comprobanteselectronicos.go.cr/xml-schemas/v4.4/facturaElectronica https://atv.hacienda.go.cr/ATV/ComprobanteElectronico/docs/esquemas/2024/v4.4/FacturaElectronica_V4.4.xsd">
+  <Clave>50619122600300404509903500002010000012726126260714</Clave>
+  <ProveedorSistemas>3004045099</ProveedorSistemas>
+  <CodigoActividadEmisor>4730.0</CodigoActividadEmisor>
+  <CodigoActividadReceptor>5510.1</CodigoActividadReceptor>
+  <NumeroConsecutivo>03500002010000012726</NumeroConsecutivo>
+  <FechaEmision>2026-12-19T16:08:08-06:00</FechaEmision>
+  <Emisor>
+    <Nombre>CoopeAgri R.L.</Nombre>
+    <Identificacion>
+      <Tipo>02</Tipo>
+      <Numero>3004045099</Numero>
+    </Identificacion>
+    <NombreComercial>SERVICENTRO UVITA</NombreComercial>
+    <Ubicacion>
+      <Provincia>1</Provincia>
+      <Canton>19</Canton>
+      <Distrito>01</Distrito>
+      <OtrasSenas>BAHIA BALLENA</OtrasSenas>
+    </Ubicacion>
+    <Telefono>
+      <CodigoPais>506</CodigoPais>
+      <NumTelefono>27438002</NumTelefono>
+    </Telefono>
+    <CorreoElectronico>servicentrouvita@coopeagri.co.cr</CorreoElectronico>
+  </Emisor>
+  <Receptor>
+    <Nombre>CANAVIDA SOCIEDAD DE RESPONSABILIDAD LIMITADA</Nombre>
+    <Identificacion>
+      <Tipo>02</Tipo>
+      <Numero>3102777726</Numero>
+    </Identificacion>
+    <CorreoElectronico>FACTURA@CANAVIDA.COM</CorreoElectronico>
+  </Receptor>
+  <CondicionVenta>01</CondicionVenta>
+  <DetalleServicio>
+    <LineaDetalle>
+      <NumeroLinea>1</NumeroLinea>
+      <CodigoCABYS>3336001000200</CodigoCABYS>
+      <CodigoComercial>
+        <Tipo>01</Tipo>
+        <Codigo>410003</Codigo>
+      </CodigoComercial>
+      <Cantidad>42.612</Cantidad>
+      <UnidadMedida>Unid</UnidadMedida>
+      <UnidadMedidaComercial>Unidad Base</UnidadMedidaComercial>
+      <Detalle>COMBUSTIBLE DIESEL LITRO</Detalle>
+      <PrecioUnitario>798</PrecioUnitario>
+      <MontoTotal>34004.376</MontoTotal>
+      <SubTotal>34004.376</SubTotal>
+      <BaseImponible>34004.376</BaseImponible>
+      <Impuesto>
+        <Codigo>01</Codigo>
+        <CodigoTarifaIVA>10</CodigoTarifaIVA>
+        <Tarifa>0</Tarifa>
+        <Monto>0</Monto>
+      </Impuesto>
+      <ImpuestoAsumidoEmisorFabrica>0</ImpuestoAsumidoEmisorFabrica>
+      <ImpuestoNeto>0</ImpuestoNeto>
+      <MontoTotalLinea>34004.376</MontoTotalLinea>
+    </LineaDetalle>
+  </DetalleServicio>
+  <ResumenFactura>
+    <CodigoTipoMoneda>
+      <CodigoMoneda>CRC</CodigoMoneda>
+      <TipoCambio>1</TipoCambio>
+    </CodigoTipoMoneda>
+    <TotalMercanciasExentas>34004.376</TotalMercanciasExentas>
+    <TotalGravado>0</TotalGravado>
+    <TotalExento>34004.376</TotalExento>
+    <TotalVenta>34004.376</TotalVenta>
+    <TotalVentaNeta>34004.376</TotalVentaNeta>
+    <TotalDesgloseImpuesto>
+      <Codigo>01</Codigo>
+      <CodigoTarifaIVA>10</CodigoTarifaIVA>
+      <TotalMontoImpuesto>0</TotalMontoImpuesto>
+    </TotalDesgloseImpuesto>
+    <TotalImpuesto>0</TotalImpuesto>
+    <MedioPago>
+      <TipoMedioPago>02</TipoMedioPago>
+      <TotalMedioPago>34004.376</TotalMedioPago>
+    </MedioPago>
+    <TotalComprobante>34004.376</TotalComprobante>
+  </ResumenFactura>
+  <InformacionReferencia>
+    <TipoDocIR>99</TipoDocIR>
+    <TipoDocRefOTRO>Código de documento generado por sistema interno.</TipoDocRefOTRO>
+    <Numero>FCO00048704EU02</Numero>
+    <FechaEmisionIR>2026-12-19T16:08:08</FechaEmisionIR>
+    <Codigo>99</Codigo>
+    <CodigoReferenciaOTRO>Referencia a documento generado por sistema interno.</CodigoReferenciaOTRO>
+    <Razon>Referencia a documento interno.</Razon>
+  </InformacionReferencia>
+  <Otros>
+    <OtroTexto codigo="XFAC_CODFAC">FCO00048704EU02</OtroTexto>
+    <OtroTexto codigo="Observacion">Placa: 471906
+Kilometraje: 72669
+</OtroTexto>
+    <OtroTexto codigo="combustibles">410003</OtroTexto>
+    <OtroContenido codigo="coopeagri.detalleCombustible"><![CDATA[<DetalleServicio xmlns="http://www.coopeagri.co.cr/detalleServicio"><LineaDetalle><NumeroLinea>1</NumeroLinea><Codigo>410003</Codigo><Cantidad>42.612</Cantidad><Detalle>COMBUSTIBLE DIESEL LITRO</Detalle><PrecioUnitario>798.00</PrecioUnitario><MontoTotalLinea>34004.00</MontoTotalLinea></LineaDetalle></DetalleServicio>]]></OtroContenido>
+  </Otros>
+<ds:Signature Id="xmldsig-19b41022-d5c2-46f7-a7ac-d4ed3631bc15" xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+<ds:SignedInfo>
+<ds:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+<ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"/>
+<ds:Reference Id="xmldsig-19b41022-d5c2-46f7-a7ac-d4ed3631bc15-ref0" URI="">
+<ds:Transforms>
+<ds:Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature"/>
+<ds:Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+</ds:Transforms>
+<ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+<ds:DigestValue>DGHcM26WnhzGk1scWbs0A0ICCs1x0l7cguIAOjBls5w=</ds:DigestValue>
+</ds:Reference>
+<ds:Reference Type="http://uri.etsi.org/01903#SignedProperties" URI="#xmldsig-19b41022-d5c2-46f7-a7ac-d4ed3631bc15-signedprops">
+<ds:Transforms>
+<ds:Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"/>
+</ds:Transforms>
+<ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/>
+<ds:DigestValue>x3/WQ/h0MHLfaudmx10qU0R+Dl8OFKHImlrRe+6SuoA=</ds:DigestValue>
+</ds:Reference>
+</ds:SignedInfo>
+<ds:SignatureValue Id="xmldsig-19b41022-d5c2-46f7-a7ac-d4ed3631bc15-sigvalue">
+VnzwfLqtWyeb5Mq1L71L2+USI14OaEvpGF8bo0n0wlU3nWUd7wmc+zidz4UGHz2DAqOBM3vVCBYg&#13;
+hSKuFx25c0PQ6ZHshLpRP7VTatSNu+x4PntDbkbtZg/vrdK3MLeSTsD2hOdGHvSRlm78aM9LkPxE&#13;
+ljKrMrXB4+032P3FG85+130TvwjIp/qv9iitCCkiPHXMWH+nOCEEkdZoAS38RYTwxzh3NcW2M9yg&#13;
+819dxSPCttjfgUpN2Gd9P0Ux8zImKJ9NhPzDXqnpHOJzaBhJxolMJr7Q1ZOLqOttu6NQRxeU6FlL&#13;
+7wwtnICtHAXipAxZ6sIK4qM25KRNY8sJl+nE2g==
+</ds:SignatureValue>
+<ds:KeyInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+<ds:X509Data>
+<ds:X509Certificate>
+MIIFSTCCAzGgAwIBAgIGAaD17wryMA0GCSqGSIb3DQEBCwUAMFoxCzAJBgNVBAYTAkNSMR8wHQYD&#13;
+VQQKDBZNSU5JU1RFUklPIERFIEhBQ0lFTkRBMQwwCgYDVQQLDANER1QxHDAaBgNVBAMME0NBIFBF&#13;
+UlNPTkEgSlVSSURJQ0EwHhcNMjYxMDAxMDUyNzU4WhcNMzAwOTMwMDUyNzU4WjCBozEZMBcGA1UE&#13;
+BRMQQ1BKLTMtMDA0LTA0NTA5OTELMAkGA1UEBhMCQ1IxGTAXBgNVBAoMEFBFUlNPTkEgSlVSSURJ&#13;
+Q0ExDDAKBgNVBAsMA0NQSjFQME4GA1UEAwxHQ09PUEVSQVRJVkEgQUdSSUNPTEEgSU5EVVNUUklB&#13;
+TCBZIERFIFNFUlZJQ0lPUyBNVUxUSVBMRVMgRUwgR0VORVJBTCBSIEwwggEiMA0GCSqGSIb3DQEB&#13;
+AQUAA4IBDwAwggEKAoIBAQCfxiDHkk7KKHR8DBj1u6+93Jyo2WBX9tGaEBGBzkoF/qMFtcSs/Urh&#13;
+FWoJZ6zuwVSrtRttNdbyFAuIwD+dsjGZ9UW2UEz/tnW3vjZ0UH6y9Va3wYNQMKsSalH71hscJZKU&#13;
++43ytOP7xX7SVDrgCkkudEaob50X9dvZ8x9mhvWYHQf0UxevoJuKOu2DifdgbNvMwNQK9eNVahAZ&#13;
+0Jb7YRxoFefTzTUTckHOg4+njd0cadkQkVcTOKvoYunDR8KkOPD53Ow+f2nTuR5kC4gPhmLvMbr0&#13;
+eLvMfkPtonjfkhcmcwRLuPLgFcHKZcJYoOrjlANZcdw/LdPoDIGN9QO4ObdTAgMBAAGjgcowgccw&#13;
+HwYDVR0jBBgwFoAUO21X9dZ86Z4QAiBB470azM+zTpUwHQYDVR0OBBYEFLPkSxCnj8i08ZqOAw0V&#13;
+ykMMUywUMAsGA1UdDwQEAwIGwDATBgNVHSUEDDAKBggrBgEFBQcDBDBjBggrBgEFBQcBAQRXMFUw&#13;
+UwYIKwYBBQUHMAKGR2h0dHBzOi8vcGtpLmNvbXByb2JhbnRlc2VsZWN0cm9uaWNvcy5nby5jci9w&#13;
+cm9kL2ludGVybWVkaWF0ZS1wai1wZW0uY3J0MA0GCSqGSIb3DQEBCwUAA4ICAQCiXwjm6q8juzCa&#13;
+lgW1r5kwqynUJm4sddEiaYEcrdalWEKqsQ7MO4TG+em+9ktQE76e0j9vaRUneSbFCW/066+BRuHX&#13;
+JtvflWrOKyswVs1di+7NOrlRCaR5ZpBcrbfq0E9atlW01eszt4gtHzCS2341QEkzN37KasvUHNXm&#13;
+IdkbtzF+7Tmcu/n3CJy//hkM2KYxukY0GyeHYd0q8LMUCUo6gB4Z9Gv7Bd2/MDi4zsb7Xj2veo3T&#13;
+nTB+Hz1u61GlfcvfJ4hRKZJ1qHFtURNcBUx16/77OqnqC/Y/ZH67mXc2he+7dI+3nKhOHpoQMa7C&#13;
+v77CjWrx4tOsh/O8+SRMvpcaySKs2WZsB6rWM7swZk8ZFW5j2ddCBmIHkIvgR0KwFAIeFj027NB/&#13;
+jMxwvWOF6h8ABGkvSNTC5w5V/UpOirWKQBrdvtqqRBocYZoa9sVIMmwJqkuDz4bTw4FduMUoeuLW&#13;
+bjHtX+8+W3nYD5q+cTMnq+ZBjTw5gj3t5EX7xxuowv1uGIEfq9w0cOC9YSLZBCnlMeDNfCIrcrTS&#13;
+Wi+r3l2p1b7BHl84GC/PXysXVJ1UGNMSd0wf7ndiY00jNUbjV7ttzpLt+1+5Y3/3FEjHuCjKQcCE&#13;
+GEmx+jxJSwI17X6nMaiYyUyrMMupBsXgtPaPXsmWKlw0jDlK+TaJT2DFGhKS4g==
+</ds:X509Certificate>
+</ds:X509Data>
+</ds:KeyInfo>
+<ds:Object><xades:QualifyingProperties Target="#xmldsig-19b41022-d5c2-46f7-a7ac-d4ed3631bc15" xmlns:xades="http://uri.etsi.org/01903/v1.3.2#" xmlns:xades141="http://uri.etsi.org/01903/v1.4.1#"><xades:SignedProperties Id="xmldsig-19b41022-d5c2-46f7-a7ac-d4ed3631bc15-signedprops"><xades:SignedSignatureProperties><xades:SigningTime>2026-12-19T16:08:30.746-06:00</xades:SigningTime><xades:SigningCertificate><xades:Cert><xades:CertDigest><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>zxZD03oDE9d71rRQvauA1HV0nefnQE08uHWqW1GIhp4=</ds:DigestValue></xades:CertDigest><xades:IssuerSerial><ds:X509IssuerName>cn=CA PERSONA JURIDICA,ou=DGT,o=MINISTERIO DE HACIENDA,c=CR</ds:X509IssuerName><ds:X509SerialNumber>1790832478962</ds:X509SerialNumber></xades:IssuerSerial></xades:Cert></xades:SigningCertificate><xades:SignaturePolicyIdentifier><xades:SignaturePolicyId><xades:SigPolicyId><xades:Identifier>https://cdn.comprobanteselectronicos.go.cr/xml-schemas/Resoluci%C3%B3n_General_sobre_disposiciones_t%C3%A9cnicas_comprobantes_electr%C3%B3nicos_para_efectos_tributarios.pdf</xades:Identifier></xades:SigPolicyId><xades:SigPolicyHash><ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/><ds:DigestValue>DWxin1xWOeI8OuWQXazh4VjLWAaCLAA954em7DMh0h8=</ds:DigestValue></xades:SigPolicyHash></xades:SignaturePolicyId></xades:SignaturePolicyIdentifier></xades:SignedSignatureProperties><xades:SignedDataObjectProperties><xades:DataObjectFormat ObjectReference="#xmldsig-19b41022-d5c2-46f7-a7ac-d4ed3631bc15-ref0"><xades:MimeType>application/octet-stream</xades:MimeType><xades:Encoding>UTF-8</xades:Encoding></xades:DataObjectFormat></xades:SignedDataObjectProperties></xades:SignedProperties></xades:QualifyingProperties></ds:Object>
+</ds:Signature></FacturaElectronica>
