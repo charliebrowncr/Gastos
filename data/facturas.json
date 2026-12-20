@@ -5852,6 +5852,28 @@
   "en_gastos": true
  },
  {
+  "msgid": "1a290e086f8b9815",
+  "pdf": "/tmp/claude-0/-home-user-Gastos/7a0b644c-84f4-5a19-9a73-ae7ce2cb2aa4/scratchpad/dl/1a290e086f8b9815__Factura Electronica No 00100100010000061132.pdf",
+  "asunto": "RV: Factura Electronica No 00100100010000061132",
+  "fecha_correo": "2026-12-20T00:35:59Z",
+  "fuente": "XML",
+  "clave": "50619122600310169035300100100010000061132121362531",
+  "consecutivo": "00100100010000061132",
+  "fecha": "2026-12-19",
+  "emisor": "GS La Colonia",
+  "emisor_id": "3101690353",
+  "receptor_id": "3102777726",
+  "moneda": "CRC",
+  "tipo_cambio": 1.0,
+  "total": 52116.0,
+  "medio_pago": "Efectivo",
+  "detalle": "Diesel - 269772",
+  "tipo": "FacturaElectronica",
+  "categoria": "Combustible y transporte",
+  "emitida_por_canavida": false,
+  "en_gastos": true
+ },
+ {
   "msgid": "1a2905a9da1bd5ee",
   "pdf": "facturas/2026-12/50619122600300404509903500002010000012726126260714.pdf",
   "asunto": "RV: Factura electrónica 03500002010000012726",
